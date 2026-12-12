@@ -1,6 +1,6 @@
 ---
-- title: "Task-Aligned Indirect Prompt Injection in Multilingual RAG"
-  authors: Mubashir Hussain Shah, Kiho Choi*
+- title: "Injection Detectors Miss Task-Aligned Prompt Injection in Multilingual RAG"
+  authors: Aymen Fatima, Mubashir Hussain Shah, Daehee Jang, and Kiho Choi
   journal: Proceedings of the 3rd International Conference on Artificial Intelligence and Computing Systems (AICompS 2026)
   pages: To appear
   year: 2026
