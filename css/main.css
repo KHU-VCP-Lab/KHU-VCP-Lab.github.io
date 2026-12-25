@@ -534,3 +534,33 @@ h1, h2, h3, h4 {
   border: 1px solid var(--border);
   object-fit: cover;
 }
+
+/* ---------- Language switch ---------- */
+.lang-switch {
+  display: inline-flex;
+  flex-shrink: 0;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  overflow: hidden;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+.lang-switch a { padding: 0.3rem 0.6rem; color: var(--navy); white-space: nowrap; }
+.lang-switch a:hover { color: var(--accent); text-decoration: none; }
+.lang-switch a.active { background: var(--navy); color: var(--white); }
+
+@media (max-width: 359.98px) {
+  .lang-switch { font-size: 0.72rem; }
+  .lang-switch a { padding: 0.25rem 0.35rem; }
+  .navbar-logo { height: 32px; }
+}
+
+/* Room for the full menu and the switch on small desktop screens */
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+  #mainNav .nav-link { font-size: 0.8rem; letter-spacing: 0; padding: 0.5rem 0.42rem !important; }
+}
+
+/* ---------- Korean pages ---------- */
+html[lang="ko"] body { font-family: 'Source Sans 3', 'Noto Sans KR', sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+html[lang="ko"] :is(h1, h2, h3, h4, .hero-title) { font-family: 'Source Sans 3', 'Noto Sans KR', sans-serif; font-weight: 700; }
+html[lang="ko"] #mainNav .nav-link { font-size: 0.95rem; letter-spacing: 0; padding: 0.5rem 0.7rem !important; }

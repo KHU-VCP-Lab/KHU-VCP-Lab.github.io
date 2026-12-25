@@ -1,0 +1,11 @@
+          <ul class="news-list">
+            {% for item in site.data.news limit:12 %}
+            <li>
+              <span class="badge-dot {{ item.category }}"></span>
+              <div>
+                <span class="news-date">[{{ item.date }}]</span>
+                {% if lang == 'ko' and item.headline_ko %}{{ item.headline_ko | markdownify | remove: '<p>' | remove: '</p>' }}{% else %}{{ item.headline | markdownify | remove: '<p>' | remove: '</p>' }}{% endif %}
+              </div>
+            </li>
+            {% endfor %}
+          </ul>

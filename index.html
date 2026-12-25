@@ -3,6 +3,7 @@ layout: default
 title: Home
 permalink: /
 ---
+{% assign lang = page.lang | default: 'en' %}{% assign t = site.data.i18n[lang] %}
 
 <!-- Hero / Slider -->
 <section class="hero-section">
@@ -81,20 +82,10 @@ permalink: /
       <!-- Right: News -->
       <div class="col-lg-4">
         <div class="section-card h-100">
-          <h3>News</h3>
-          <ul class="news-list">
-            {% for item in site.data.news limit:12 %}
-            <li>
-              <span class="badge-dot {{ item.category }}"></span>
-              <div>
-                <span class="news-date">[{{ item.date }}]</span>
-                {{ item.headline | markdownify | remove: '<p>' | remove: '</p>' }}
-              </div>
-            </li>
-            {% endfor %}
-          </ul>
+          <h3>{{ t.news }}</h3>
+          {% include home_news.html %}
           <div class="mt-3">
-            <a href="{{ site.baseurl }}/news/" style="font-size:0.88rem;">All news →</a>
+            <a href="{{ site.baseurl }}/news/" style="font-size:0.88rem;">{{ t.all_news }}</a>
           </div>
         </div>
       </div>

@@ -1,13 +1,19 @@
 - title: "The 3rd International Conference on Artificial Intelligence and Computing Systems (AICompS 2026)"
+  title_ko: "제3회 인공지능 및 컴퓨팅 시스템 국제학술대회(AICompS 2026)"
   date: "Dec. 2-5, 2026"
+  date_ko: "2026.12.02 ~ 05"
   venue: "Osaka, Japan"
+  venue_ko: "일본 오사카"
   images:
     - "AICompS26-1.jpg"
     - "AICompS26-2.jpg"
 
 - title: "ISO/IEC JTC 1/SC 156ˢᵗMPEG 44ᵗʰJVET meeting"
+  title_ko: "제156차 ISO/IEC JTC 1/SC 29(MPEG)·제44차 JVET 회의"
   date: "Oct. 17-Oct. 23"
+  date_ko: "2026.10.17 ~ 23"
   venue: "Hangzhou Blossom Water Museum Hotel, Hangzhou China"
+  venue_ko: "중국 항저우"
   images:
     - "JVET-26-1.jpeg"
     - "JVET-26-2.jpg"
@@ -16,8 +22,11 @@
     - "JVET-26-5.jpg"
 
 - title: "The Korean Institute of Broadcast and Media Engineers Summer Conference 2026"
+  title_ko: "한국방송·미디어공학회 2026년 하계학술대회"
   date: "Jun. 18-20, 2026"
+  date_ko: "2026.06.18 ~ 20"
   venue: "Lotte Hotel, Jeju Korea"
+  venue_ko: "제주 롯데호텔"
   images:
     - "SumCon26-4.jpg"
     - "SumCon26-3.jpg"
@@ -26,27 +35,39 @@
     - "SumCon26.jpg"
 
 - title: "Lab lunch party"
+  title_ko: "연구실 점심 회식"
   date: "Apr. 9, 2026"
+  date_ko: "2026.04.09"
   venue: "Kyung Hee University"
+  venue_ko: "경희대학교"
   images:
     - "Labdinner26.jpg"
 
 - title: "Lab dinner party"
+  title_ko: "연구실 저녁 회식"
   date: "Sep. 17, 2025"
+  date_ko: "2025.09.17"
   venue: "Kyung Hee University"
+  venue_ko: "경희대학교"
   images:
     - "Labdinner25.jpg"
 
 - title: "Graduation of Woowon and Xilong"
+  title_ko: "Woowon, Xilong 졸업식"
   date: "Aug. 21, 2025"
+  date_ko: "2025.08.21"
   venue: "Kyung Hee University"
+  venue_ko: "경희대학교"
   images:
     - "Grad.jpg"
     - "Grad1.jpg"
 
 - title: "ISO/IEC JTC 1/SC 151ˢᵗMPEG 39ᵗʰJVET meeting"
+  title_ko: "제151차 ISO/IEC JTC 1/SC 29(MPEG)·제39차 JVET 회의"
   date: "Jun. 30-Jul. 6"
+  date_ko: "2025.06.30 ~ 07.06"
   venue: "Daejeon Convention Center, Daejeon Korea"
+  venue_ko: "대전컨벤션센터"
   images:
     - "JVET-1.jpg"
     - "JVET-2.jpg"
@@ -56,62 +77,90 @@
     - "JVET.jpg"
 
 - title: "The Korean Institute of Broadcast and Media Engineers Summer Conference 2025"
+  title_ko: "한국방송·미디어공학회 2025년 하계학술대회"
   date: "Jun. 22-24 , 2025"
+  date_ko: "2025.06.22 ~ 24"
   venue: "Lotte Hotel, Jeju Korea"
+  venue_ko: "제주 롯데호텔"
   images:
     - "SumCon25-1.jpg"
     - "SumCon25.jpg"
 
 - title: "Ph.D. Defense of Woowon Kwon"
+  title_ko: "Woowon Kwon 박사학위 논문 심사"
   date: "May 8, 2025"
+  date_ko: "2025.05.08"
   venue: "Kyung Hee University"
+  venue_ko: "경희대학교"
   images:
     - "PHDDefense.jpg"
 
 - title: "Korea-China Joint Seminar"
+  title_ko: "한중 공동 세미나"
   date: "Feb. 24 -28, 2025"
+  date_ko: "2025.02.24 ~ 28"
   venue: "Tianjin Pan Pacific Hotel, Tianjin China"
+  venue_ko: "중국 톈진 Pan Pacific Hotel"
   images:
     - "Ko-CnSem.jpg"
 
 - title: "KICS Fall Conference 2024"
+  title_ko: "한국통신학회 2024년 추계종합학술발표회"
   date: "Nov. 20 - 22, 2024"
+  date_ko: "2024.11.20 ~ 22"
   venue: "Lahan Select Hotel, Gyeongju Korea"
+  venue_ko: "경주 라한셀렉트"
   images:
     - "KICS24.jpg"
 
 - title: "Lab dinner party"
+  title_ko: "연구실 저녁 회식"
   date: "Oct. 24, 2024"
+  date_ko: "2024.10.24"
   venue: "Kyung Hee University"
+  venue_ko: "경희대학교"
   images:
     - "Labdinner24.jpg"
 
 - title: "Meeting for LG target lab"
+  title_ko: "LG 타겟랩 미팅"
   date: "Sep. 23, 2024"
+  date_ko: "2024.09.23"
   venue: "Kyung Hee University"
+  venue_ko: "경희대학교"
   description: "Dr. Lim visited the VCP Lab and gave an introduction to the LG CTO role and its work."
+  description_ko: "LG 임 박사가 연구실을 방문하여 LG CTO 부문의 역할과 업무를 소개했습니다."
   images:
     - "LGLab-1.jpg"
     - "LGLab.jpg"
 
 - title: "The Korean Institute of Broadcast and Media Engineers Summer Conference 2024"
+  title_ko: "한국방송·미디어공학회 2024년 하계학술대회"
   date: "Jun. 25 - 28, 2024"
+  date_ko: "2024.06.25 ~ 28"
   venue: "Maison Glad Hotel, Jeju Korea"
+  venue_ko: "제주 메종글래드호텔"
   images:
     - "SumCon24-1.jpg"
     - "SumCon24-2.jpg"
     - "SumCon24.jpg"
 
 - title: "Tanni Das, Master's graduation ceremony"
+  title_ko: "Tanni Das 석사 졸업식"
   date: "Feb. 23, 2024"
+  date_ko: "2024.02.23"
   venue: "Gachon University, Korea"
+  venue_ko: "가천대학교"
   images:
     - "TanniGrad-1.jpg"
     - "TanniGrad.jpg"
 
 - title: "KICS Fall Conference 2023"
+  title_ko: "한국통신학회 2023년 추계종합학술발표회"
   date: "Nov. 22 - 24, 2023"
+  date_ko: "2023.11.22 ~ 24"
   venue: "Lahan Select Hotel, Gyeongju Korea"
+  venue_ko: "경주 라한셀렉트"
   images:
     - "KICS23-1.jpg"
     - "KICS23.jpg"

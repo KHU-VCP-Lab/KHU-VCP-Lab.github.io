@@ -1,0 +1,22 @@
+{% assign lang = page.lang | default: 'en' %}{% assign t = site.data.i18n[lang] %}
+<div class="page-header">
+  <div class="container">
+    <h1>{{ t.news }}</h1>
+  </div>
+</div>
+
+<div class="content-section">
+  <div class="container" style="max-width:860px;">
+    <ul class="news-list">
+      {% for item in site.data.news %}
+      <li>
+        <span class="badge-dot {{ item.category }}"></span>
+        <div>
+          <span class="news-date">[{{ item.date }}]</span>
+          {% if lang == 'ko' and item.headline_ko %}{{ item.headline_ko | markdownify | remove: '<p>' | remove: '</p>' }}{% else %}{{ item.headline | markdownify | remove: '<p>' | remove: '</p>' }}{% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</div>

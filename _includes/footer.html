@@ -2,12 +2,12 @@
   <div class="container">
     <div class="row align-items-center">
       <div class="col-md-6">
-        <p class="footer-lab">Video Coding and Processing Lab</p>
-        <p class="footer-affil">Department of Electronics and Information Convergence Engineering<br>
-          <a href="https://www.khu.ac.kr" target="_blank">Kyung Hee University</a>, South Korea
+        <p class="footer-lab">{{ t.site_name }}</p>
+        <p class="footer-affil">{{ t.footer.department }}<br>
+          <a href="https://www.khu.ac.kr" target="_blank">{{ t.footer.university }}</a>{{ t.footer.country }}
         </p>
         <p class="footer-contact">
-          Contact: <a href="mailto:aikiho@khu.ac.kr">aikiho@khu.ac.kr</a>
+          {{ t.footer.contact }}: <a href="mailto:aikiho@khu.ac.kr">aikiho@khu.ac.kr</a>
         </p>
       </div>
       <div class="col-md-6 text-md-end mt-3 mt-md-0">

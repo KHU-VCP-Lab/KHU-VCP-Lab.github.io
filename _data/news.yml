@@ -1,259 +1,324 @@
 - date: "2026.12.02 ~ 05"
   headline: "Outstanding Paper Award: *Injection Detectors Miss Task-Aligned Prompt Injection in Multilingual RAG* (Aymen Fatima, Mubashir Hussain Shah, Daehee Jang, and Kiho Choi) at **AICompS 2026**, Osaka, Japan. Congratulations!"
+  headline_ko: "**AICompS 2026** (일본 오사카) 우수논문상 수상: *Injection Detectors Miss Task-Aligned Prompt Injection in Multilingual RAG* (Aymen Fatima, Mubashir Hussain Shah, Daehee Jang, Kiho Choi). 축하합니다!"
   category: news1
 
 - date: "2026.10.17 ~ 23"
   headline: "VCP-Lab contributed four input documents to the **44th JVET meeting** in Hangzhou, China."
+  headline_ko: "중국 항저우에서 열린 **제44차 JVET 회의**에 기고서 4건을 제출했습니다."
   category: news2
 
 - date: "2026.07"
   headline: "VCP-Lab contributed two input documents to the **43rd JVET meeting** in Geneva, Switzerland."
+  headline_ko: "스위스 제네바에서 열린 **제43차 JVET 회의**에 기고서 2건을 제출했습니다."
   category: news2
 
 - date: "2026.07"
   headline: "Paper accepted: *Tie-Calibrated COMETKiwi for Speech Translation Quality Estimation: IWSLT2026 Metrics Track* published in **Proceedings of the 23rd International Conference on Spoken Language Translation (IWSLT 2026)**."
+  headline_ko: "논문 게재 승인: *Tie-Calibrated COMETKiwi for Speech Translation Quality Estimation: IWSLT2026 Metrics Track* (**Proceedings of the 23rd International Conference on Spoken Language Translation (IWSLT 2026)**)"
   category: news2
 
 - date: "2026.06.18 ~ 20"
   headline: "Lab members participated in **The Korean Institute of Broadcast and Media Engineers Summer Conference 2026**."
+  headline_ko: "연구실 구성원들이 **한국방송·미디어공학회 2026년 하계학술대회**에 참가했습니다."
   category: news2
 
 - date: "2026.05"
   headline: "Paper published: *Swin–YOLOv12: A Hybrid Transformer-Based Deep Learning Approach for Enhanced Real-Time Brain Tumor Detection in MRI Images* in **Mathematics**."
+  headline_ko: "논문 게재: *Swin–YOLOv12: A Hybrid Transformer-Based Deep Learning Approach for Enhanced Real-Time Brain Tumor Detection in MRI Images* (**Mathematics**)"
   category: news2
 
 - date: "2026.03.01"
   headline: "Dr. Woowon Kwon, currently a postdoctoral researcher and a Ph.D. graduate from our laboratory, has been hired by **Qualcomm** in the United States. Congratulations!"
+  headline_ko: "우리 연구실에서 박사학위를 받고 박사후연구원으로 재직 중인 Woowon Kwon 박사가 미국 **Qualcomm**에 채용되었습니다. 축하합니다!"
   category: news1
 
 - date: "2025.12.01"
   headline: "Congratulations to Xilong, a recent master's graduate, on being hired by **Hikvision**."
+  headline_ko: "최근 석사과정을 졸업한 Xilong Liang이 **Hikvision**에 채용되었습니다. 축하합니다!"
   category: news1
 
 - date: "2025.08.06"
   headline: "Paper accepted: *GHMSA-Net: Gated Hierarchical Multi-Scale Self-Attention for Perceptually-Guided AV1 Post-Processing* published in **IEEE Access**."
+  headline_ko: "논문 게재 승인: *GHMSA-Net: Gated Hierarchical Multi-Scale Self-Attention for Perceptually-Guided AV1 Post-Processing* (**IEEE Access**)"
   category: news2
 
 - date: "2025.06.26 ~ 07.04"
   headline: "Tanni, Xilong, and Junghyun presented four contributions at the **JVET meeting**."
+  headline_ko: "Tanni, Xilong, Junghyun이 **JVET 회의**에서 기고서 4건을 발표했습니다."
   category: news2
 
 - date: "2025.06.22 ~ 24"
   headline: "Lab members presented four papers at **The Korean Institute of Broadcast and Media Engineers Summer Conference 2025**."
+  headline_ko: "연구실 구성원들이 **한국방송·미디어공학회 2025년 하계학술대회**에서 논문 4편을 발표했습니다."
   category: news2
 
 - date: "2025.06.15"
   headline: "Paper accepted: *DRGNet: Enhanced VVC Reconstructed Frames Using Dual-Path Residual Gating for High-Resolution Video* published in **Sensors**."
+  headline_ko: "논문 게재 승인: *DRGNet: Enhanced VVC Reconstructed Frames Using Dual-Path Residual Gating for High-Resolution Video* (**Sensors**)"
   category: news2
 
 - date: "2025.05.27"
   headline: "Paper accepted: *Multi-Scale Self-Attention-Based Convolutional-Neural-Network Post-Filtering for AV1 Codec: Towards Enhanced Visual Quality and Overall Coding Performance* published in **Mathematics**."
+  headline_ko: "논문 게재 승인: *Multi-Scale Self-Attention-Based Convolutional-Neural-Network Post-Filtering for AV1 Codec: Towards Enhanced Visual Quality and Overall Coding Performance* (**Mathematics**)"
   category: news2
 
 - date: "2025.05.14"
   headline: "Paper accepted: *DREFNet: Deep Residual Enhanced Feature GAN for VVC Compressed Video Quality Improvement* published in **Mathematics**."
+  headline_ko: "논문 게재 승인: *DREFNet: Deep Residual Enhanced Feature GAN for VVC Compressed Video Quality Improvement* (**Mathematics**)"
   category: news2
 
 - date: "2025.04.25"
   headline: "Paper accepted: *YOLO11-Driven Deep Learning Approach for Enhanced Detection and Visualization of Wrist Fractures in X-Ray Images* published in **Mathematics**."
+  headline_ko: "논문 게재 승인: *YOLO11-Driven Deep Learning Approach for Enhanced Detection and Visualization of Wrist Fractures in X-Ray Images* (**Mathematics**)"
   category: news2
 
 - date: "2025.04.01"
   headline: "Mubashir and Marine joined as intern. Welcome!"
+  headline_ko: "Mubashir와 Marine이 인턴으로 합류했습니다. 환영합니다!"
   category: news2
 
 - date: "2025.03.01"
   headline: "Junghyun joined as master student. Welcome!"
+  headline_ko: "Junghyun이 석사과정으로 합류했습니다. 환영합니다!"
   category: news2
 
 - date: "2025.01.18"
   headline: "Xilong Liang presented three contributions at the **JVET meeting**."
+  headline_ko: "Xilong Liang이 **JVET 회의**에서 기고서 3건을 발표했습니다."
   category: news2
 
 - date: "2024.09.23"
   headline: "VCP-Lab has been selected as **LG Electronics' Target Lab**."
+  headline_ko: "VCP-Lab이 **LG전자 타겟랩(Target Lab)**으로 선정되었습니다."
   category: news1
 
 - date: "2024.09.15"
   headline: "Paper accepted: *Multi-Type Self-Attention-Based Convolutional-Neural-Network Post-Filtering for AV1 Codec* published in **Mathematics**."
+  headline_ko: "논문 게재 승인: *Multi-Type Self-Attention-Based Convolutional-Neural-Network Post-Filtering for AV1 Codec* (**Mathematics**)"
   category: news2
 
 - date: "2024.09.14"
   headline: "Paper accepted: *Versatile Video Coding-Post Processing Feature Fusion: A Post-Processing Convolutional Neural Network with Progressive Feature Fusion for Efficient Video Enhancement* published in **Applied Sciences**."
+  headline_ko: "논문 게재 승인: *Versatile Video Coding-Post Processing Feature Fusion: A Post-Processing Convolutional Neural Network with Progressive Feature Fusion for Efficient Video Enhancement* (**Applied Sciences**)"
   category: news2
 
 - date: "2024.09.01"
   headline: "Zezhen Gai and Zhao Bopu joined as master students. Welcome!"
+  headline_ko: "Zezhen Gai와 Zhao Bopu가 석사과정으로 합류했습니다. 환영합니다!"
   category: news2
 
 - date: "2024.06.25 ~ 28"
   headline: "Xilong Liang and Seoyeon Jang presented papers at **The Korean Institute of Broadcast and Media Engineers Summer Conference 2024**."
+  headline_ko: "Xilong Liang과 Seoyeon Jang이 **한국방송·미디어공학회 2024년 하계학술대회**에서 논문을 발표했습니다."
   category: news2
 
 - date: "2024.03.01"
   headline: "Tanni and Mubashir joined as Ph.D. students. Welcome!"
+  headline_ko: "Tanni와 Mubashir가 박사과정으로 합류했습니다. 환영합니다!"
   category: news2
 
 - date: "2024.02.19"
   headline: "Paper accepted: *Block Partitioning Information-Based CNN Post-Filtering for EVC Baseline Profile* published in **Sensors**."
+  headline_ko: "논문 게재 승인: *Block Partitioning Information-Based CNN Post-Filtering for EVC Baseline Profile* (**Sensors**)"
   category: news2
 
 - date: "2023.11.22"
   headline: "Xilong Liang presented *Introduction to Video Coding Compression Technology for Machines: FCVCM Standard* at the **Conference of the Korean Institute of Communication and Information Sciences**."
+  headline_ko: "Xilong Liang이 **한국통신학회 학술대회**에서 *Introduction to Video Coding Compression Technology for Machines: FCVCM Standard*를 발표했습니다."
   category: news2
 
 - date: "2023.10.16 ~ 20"
   headline: "Prof. Choi participated in **MPEG Standard meeting** and presented an input contribution."
+  headline_ko: "최기호 교수가 **MPEG 표준화 회의**에 참가하여 기고서 1건을 발표했습니다."
   category: news2
 
 - date: "2023.09.01"
   headline: "Seoyeon Jang joined as Research Assistant. Welcome!"
+  headline_ko: "Seoyeon Jang이 연구원으로 합류했습니다. 환영합니다!"
   category: news2
 
 - date: "2023.09.01"
   headline: "Xilong Liang joined as master student. Welcome!"
+  headline_ko: "Xilong Liang이 석사과정으로 합류했습니다. 환영합니다!"
   category: news2
 
 - date: "2023.07.17 ~ 21"
   headline: "Prof. Choi participated in **MPEG Standard meeting** and presented two input contributions."
+  headline_ko: "최기호 교수가 **MPEG 표준화 회의**에 참가하여 기고서 2건을 발표했습니다."
   category: news2
 
 - date: "2023.07.06"
   headline: "VCP-Lab initiated an advisory service project with **Samsung Electronics** on MPEG video coding standards."
+  headline_ko: "**삼성전자**와 MPEG 비디오 코딩 표준 자문 과제를 시작했습니다."
   category: news1
 
 - date: "2023.06.14"
   headline: "VP-Lab (Video Processing Lab.) has been officially renamed to **VCP-Lab** (Video Coding and Processing Lab)."
+  headline_ko: "연구실 이름을 VP-Lab(Video Processing Lab)에서 **VCP-Lab**(Video Coding and Processing Lab)으로 변경했습니다."
   category: news1
 
 - date: "2023.05.25"
   headline: "Paper accepted: *High Quality Video Frames from VVC: A Deep Neural Network Approach* published in **IEEE Access**."
+  headline_ko: "논문 게재 승인: *High Quality Video Frames from VVC: A Deep Neural Network Approach* (**IEEE Access**)"
   category: news2
 
 - date: "2023.04.18"
   headline: "Paper accepted: *Efficient Feature Coding Based on Performance Analysis of Versatile Video Coding (VVC) in Video Coding for Machines (VCM)* published in **Multimedia Tools and Applications**."
+  headline_ko: "논문 게재 승인: *Efficient Feature Coding Based on Performance Analysis of Versatile Video Coding (VVC) in Video Coding for Machines (VCM)* (**Multimedia Tools and Applications**)"
   category: news2
 
 - date: "2023.04.12"
   headline: "VCP-Lab has been selected for the **IITP project**: Development of Standard Technologies on next-generation media compression for transmission and storage of Metaverse contents."
+  headline_ko: "메타버스 콘텐츠의 전송과 저장을 위한 차세대 미디어 압축 표준기술 개발을 주제로 한 **IITP 과제**에 선정되었습니다."
   category: news1
 
 - date: "2023.03.01"
   headline: "Video Processing Lab has moved to **Kyung Hee University**."
+  headline_ko: "연구실이 **경희대학교**로 이전했습니다."
   category: news1
 
 - date: "2022.12.01"
   headline: "Paper accepted: *Neural Network based Video Coding in JVET* published in **Journal of Broadcast Engineering**."
+  headline_ko: "논문 게재 승인: *Neural Network based Video Coding in JVET* (**Journal of Broadcast Engineering**)"
   category: news2
 
 - date: "2022.11.20"
   headline: "Paper accepted: *A Study on Fast and Low-Complexity Algorithms for Versatile Video Coding* published in **Sensors**."
+  headline_ko: "논문 게재 승인: *A Study on Fast and Low-Complexity Algorithms for Versatile Video Coding* (**Sensors**)"
   category: news2
 
 - date: "2022.10.24 ~ 28"
   headline: "Prof. Choi participated in **MPEG Standard meeting**."
+  headline_ko: "최기호 교수가 **MPEG 표준화 회의**에 참가했습니다."
   category: news2
 
 - date: "2022.07.18 ~ 22"
   headline: "Prof. Choi participated in **MPEG Standard meeting**."
+  headline_ko: "최기호 교수가 **MPEG 표준화 회의**에 참가했습니다."
   category: news2
 
 - date: "2022.04.29"
   headline: "Prof. Choi received the **Excellence Award from ISO and IEC** in recognition of outstanding service to ISO/IEC JTC1/SC29."
+  headline_ko: "최기호 교수가 ISO/IEC JTC1/SC29 활동에 기여한 공로로 **ISO·IEC Excellence Award**를 수상했습니다."
   category: news1
 
 - date: "2022.04.05"
   headline: "Paper accepted: *Super-Resolution based Video Coding Scheme* accepted for presentation at **Challenge on Learned Image Compression Workshop, CVPR 2022**."
+  headline_ko: "논문 발표 승인: *Super-Resolution based Video Coding Scheme* (**Challenge on Learned Image Compression Workshop, CVPR 2022**)"
   category: news2
 
 - date: "2022.03.23"
   headline: "Paper accepted: *Depth-wise Split Unit Coding Order for Video Compression* published in **IEEE Transactions on Circuits and Systems for Video Technology**."
+  headline_ko: "논문 게재 승인: *Depth-wise Split Unit Coding Order for Video Compression* (**IEEE Transactions on Circuits and Systems for Video Technology**)"
   category: news2
 
 - date: "2022.01.19"
   headline: "Paper accepted: *Low-Complexity Intra Coding in Versatile Video Coding* published in **IEEE Transactions on Consumer Electronics**."
+  headline_ko: "논문 게재 승인: *Low-Complexity Intra Coding in Versatile Video Coding* (**IEEE Transactions on Consumer Electronics**)"
   category: news2
 
 - date: "2022.01.17 ~ 21"
   headline: "Prof. Choi participated in **MPEG Standard meeting**."
+  headline_ko: "최기호 교수가 **MPEG 표준화 회의**에 참가했습니다."
   category: news2
 
 - date: "2022.01.06"
   headline: "Paper presented: *A study on impact of VVC coding tools for Video Coding for Machine* at **2022 International Workshop on Advanced Image Technology (IWAIT)**."
+  headline_ko: "논문 발표: *A study on impact of VVC coding tools for Video Coding for Machine* (**2022 International Workshop on Advanced Image Technology (IWAIT)**)"
   category: news2
 
 - date: "2022.01.03"
   headline: "Paper accepted: *Low-Complexity Two-Step Lossless Depth Coding Using Coarse Lossy Coding* published in **Multimedia Tools and Applications**."
+  headline_ko: "논문 게재 승인: *Low-Complexity Two-Step Lossless Depth Coding Using Coarse Lossy Coding* (**Multimedia Tools and Applications**)"
   category: news2
 
 - date: "2021.12.21"
   headline: "Hyunmin Cho joined as Research Assistant. Welcome!"
+  headline_ko: "Hyunmin Cho가 연구원으로 합류했습니다. 환영합니다!"
   category: news2
 
 - date: "2021.11.01"
   headline: "Hyeong Jong Go joined as Research Assistant. Welcome!"
+  headline_ko: "Hyeong Jong Go가 연구원으로 합류했습니다. 환영합니다!"
   category: news2
 
 - date: "2021.10.11 ~ 15"
   headline: "Prof. Choi participated in **MPEG Standard meeting** as Chairman of Ad Hoc Group on **Essential Video Coding** standard."
+  headline_ko: "최기호 교수가 **Essential Video Coding** 표준 애드혹 그룹 의장으로 **MPEG 표준화 회의**에 참가했습니다."
   category: news2
 
 - date: "2021.08.17 ~ 18"
   headline: "Prof. Choi gave a lecture at **MPEG New Media Forum workshop**."
+  headline_ko: "최기호 교수가 **MPEG 뉴미디어포럼 워크숍**에서 강연했습니다."
   category: news2
 
 - date: "2021.08.03"
   headline: "Prof. Choi participated in a panel discussion at **SPIE 2021** conference."
+  headline_ko: "최기호 교수가 **SPIE 2021** 학술대회 패널 토론에 참여했습니다."
   category: news2
 
 - date: "2021.07.30"
   headline: "VP-Lab started **IITP project** on Next-Generation AI for Multi-Purpose Video Search."
+  headline_ko: "다목적 비디오 검색을 위한 차세대 AI를 주제로 **IITP 과제**를 시작했습니다."
   category: news1
 
 - date: "2021.07.26"
   headline: "VP-Lab started **ETRI's project** for the SW development of Video Coding for Machines (VCM)."
+  headline_ko: "기계를 위한 비디오 코딩(VCM) 소프트웨어 개발을 위한 **ETRI 과제**를 시작했습니다."
   category: news1
 
 - date: "2021.07.19"
   headline: "Yong-ho Bae and Min-jung Cho joined as Research Assistants. Welcome!"
+  headline_ko: "Yong-ho Bae와 Min-jung Cho가 연구원으로 합류했습니다. 환영합니다!"
   category: news2
 
 - date: "2021.07.12 ~ 16"
   headline: "Prof. Choi participated in **MPEG Standard meeting** as Chairman of Ad Hoc Group on **Essential Video Coding** standard."
+  headline_ko: "최기호 교수가 **Essential Video Coding** 표준 애드혹 그룹 의장으로 **MPEG 표준화 회의**에 참가했습니다."
   category: news2
 
 - date: "2021.07.05"
   headline: "Paper published at **IEEE International Conference on Multimedia (ICME) 2021**."
+  headline_ko: "**IEEE International Conference on Multimedia (ICME) 2021**에 논문이 게재되었습니다."
   category: news2
 
 - date: "2021.06.01"
   headline: "A proposal to the **National Research Foundation of Korea** was selected."
+  headline_ko: "**한국연구재단** 과제에 선정되었습니다."
   category: news1
 
 - date: "2021.05.23"
   headline: "Prof. Choi gave a lecture on the development of AI-based video coding tools at the **New Media Forum workshop**."
+  headline_ko: "최기호 교수가 **뉴미디어포럼 워크숍**에서 AI 기반 비디오 코딩 도구 개발에 대해 강연했습니다."
   category: news2
 
 - date: "2021.05.23"
   headline: "Prof. Choi gave a lecture on standards and trends on AI-based video coding at **Hanyang University**."
+  headline_ko: "최기호 교수가 **한양대학교**에서 AI 기반 비디오 코딩의 표준과 동향에 대해 강연했습니다."
   category: news2
 
 - date: "2021.05.01"
   headline: "A proposal to the **KISTI National Super Computing Center** was selected."
+  headline_ko: "**KISTI 국가슈퍼컴퓨팅센터** 과제에 선정되었습니다."
   category: news1
 
 - date: "2021.05.01"
   headline: "Paper accepted at **SPIE Optical Engineering + Applications conference 2021**."
+  headline_ko: "**SPIE Optical Engineering + Applications conference 2021**에 논문이 채택되었습니다."
   category: news2
 
 - date: "2021.05.01"
   headline: "Paper published in **SMPTE Motion Imaging Journal**."
+  headline_ko: "**SMPTE Motion Imaging Journal**에 논문이 게재되었습니다."
   category: news2
 
 - date: "2021.04.26 ~ 30"
   headline: "Prof. Choi participated in **MPEG Standard meeting** as Chairman of Ad Hoc Group on **Essential Video Coding** standard."
+  headline_ko: "최기호 교수가 **Essential Video Coding** 표준 애드혹 그룹 의장으로 **MPEG 표준화 회의**에 참가했습니다."
   category: news2
 
 - date: "2021.04.01"
   headline: "Paper accepted at **IEEE International Conference on Multimedia (ICME) 2021**."
+  headline_ko: "**IEEE International Conference on Multimedia (ICME) 2021**에 논문이 채택되었습니다."
   category: news2

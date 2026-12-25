@@ -1,23 +1,23 @@
+{% if lang == 'ko' %}{% assign root = '/ko' %}{% else %}{% assign root = '' %}{% endif %}
 <nav class="navbar navbar-expand-xl navbar-dark sticky-top" id="mainNav">
   <div class="container">
-    <a class="navbar-brand d-flex align-items-center gap-2" href="{{ site.baseurl }}/">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="{{ root | append: '/' | relative_url }}">
       <img src="{{ site.baseurl }}/images/logopic/vcp_logo.png" alt="VCP-Lab Logo" class="navbar-logo">
     </a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+    <div class="lang-switch ms-auto ms-xl-3 me-2 me-xl-0 order-xl-last" role="group" aria-label="Language / 언어">
+      <a href="{{ en_url | relative_url }}" lang="en" hreflang="en"{% if lang == 'en' %} class="active" aria-current="true"{% endif %}>English</a>
+      <a href="{{ ko_url | relative_url }}" lang="ko" hreflang="ko"{% if lang == 'ko' %} class="active" aria-current="true"{% endif %}>한국어</a>
+    </div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="{{ t.menu }}">
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarNav">
       <ul class="navbar-nav ms-auto">
-        <li class="nav-item"><a class="nav-link" href="{{ '/' | relative_url }}">Home</a></li>
-        <li class="nav-item"><a class="nav-link" href="{{ '/professor/' | relative_url }}">Professor</a></li>
-        <li class="nav-item"><a class="nav-link" href="{{ '/members/' | relative_url }}">Members</a></li>
-        <li class="nav-item"><a class="nav-link" href="{{ '/projects/' | relative_url }}">Projects</a></li>
-        <li class="nav-item"><a class="nav-link" href="{{ '/publications/' | relative_url }}">Publications</a></li>
-        <li class="nav-item"><a class="nav-link" href="{{ '/patents/' | relative_url }}">Patents</a></li>
-        <li class="nav-item"><a class="nav-link" href="{{ '/standardization/' | relative_url }}">Standardization</a></li>
-        <li class="nav-item"><a class="nav-link" href="{{ '/media/' | relative_url }}">Media</a></li>
-        <li class="nav-item"><a class="nav-link" href="{{ '/album/' | relative_url }}">Album</a></li>
-        <li class="nav-item"><a class="nav-link" href="{{ '/openings/' | relative_url }}">Openings</a></li>
+        <li class="nav-item"><a class="nav-link" href="{{ root | append: '/' | relative_url }}">{{ t.nav.home }}</a></li>
+        {% assign nav_pages = "professor,members,projects,publications,patents,standardization,media,album,openings" | split: "," %}
+        {% for p in nav_pages %}
+        <li class="nav-item"><a class="nav-link" href="{{ root | append: '/' | append: p | append: '/' | relative_url }}">{{ t.nav[p] }}</a></li>
+        {% endfor %}
       </ul>
     </div>
   </div>
