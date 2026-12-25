@@ -26,7 +26,7 @@ permalink: /album/
         <div class="row album-photos">
           {% for image in event.images %}
           <div class="{% if event.images.size > 2 %}col-sm-4{% else %}col-sm-6{% endif %} col-xs-12">
-            <img src="{{ site.baseurl }}/images/album/{{ image }}" alt="{{ event.title }}">
+            <img src="{{ site.baseurl }}/images/album/{{ image }}" alt="{{ event.title }}" loading="lazy">
           </div>
           {% endfor %}
         </div>
