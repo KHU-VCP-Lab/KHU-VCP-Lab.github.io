@@ -70,10 +70,10 @@ h1, h2, h3, h4 {
 
 #mainNav .nav-link {
   color: var(--navy) !important;
-  font-size: 0.88rem;
+  font-size: 0.84rem;
   font-weight: 600;
-  letter-spacing: 0.03em;
-  padding: 0.5rem 0.85rem !important;
+  letter-spacing: 0.02em;
+  padding: 0.5rem 0.55rem !important;
   text-transform: uppercase;
   transition: color 0.2s;
 }

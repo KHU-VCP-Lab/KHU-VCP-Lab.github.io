@@ -1,5 +1,25 @@
+- date: "2026.12.02 ~ 05"
+  headline: "Outstanding Paper Award: *Injection Detectors Miss Task-Aligned Prompt Injection in Multilingual RAG* (Aymen Fatima, Mubashir Hussain Shah, Daehee Jang, and Kiho Choi) at **AICompS 2026**, Osaka, Japan. Congratulations!"
+  category: news1
+
+- date: "2026.10.17 ~ 23"
+  headline: "VCP-Lab contributed four input documents to the **44th JVET meeting** in Hangzhou, China."
+  category: news2
+
+- date: "2026.07"
+  headline: "VCP-Lab contributed two input documents to the **43rd JVET meeting** in Geneva, Switzerland."
+  category: news2
+
 - date: "2026.07"
   headline: "Paper accepted: *Tie-Calibrated COMETKiwi for Speech Translation Quality Estimation: IWSLT2026 Metrics Track* published in **Proceedings of the 23rd International Conference on Spoken Language Translation (IWSLT 2026)**."
+  category: news2
+
+- date: "2026.06.18 ~ 20"
+  headline: "Lab members participated in **The Korean Institute of Broadcast and Media Engineers Summer Conference 2026**."
+  category: news2
+
+- date: "2026.05"
+  headline: "Paper published: *Swin–YOLOv12: A Hybrid Transformer-Based Deep Learning Approach for Enhanced Real-Time Brain Tumor Detection in MRI Images* in **Mathematics**."
   category: news2
 
 - date: "2026.03.01"
