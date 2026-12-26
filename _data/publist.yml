@@ -6,6 +6,89 @@
   year: 2026
   category: International Conference
   id: IC20
+- title: 'Practical Learned Image Compression: A Review'
+  authors: Mubashir Hussain Shah, Mubashar Tariq, and Kiho Choi*
+  journal: Journal of Broadcast Engineering
+  volume: '31'
+  pages: 1492-1512
+  year: 2026
+  category: Domestic Journal
+  id: DJ11
+  url: https://www.kibme.org/resources/journal/20261221140523054.pdf  # switch to https://doi.org/10.5909/JBE.2026.31.7.1492 once it is registered
+  pdf: https://www.kibme.org/resources/journal/20261221140523054.pdf
+  description: |-
+    Learned image compression (LIC) now matches or exceeds the best hand-designed intra codecs in rate-distortion (RD) performance, yet it remains almost absent from deployed imaging pipelines. Compression efficiency alone does not establish deployment readiness: a codec that leads an RD benchmark may still decode too slowly on consumer hardware, encounter cross-platform decoding failures, or accumulate quality loss during repeated re-encoding. We argue that readiness should therefore be judged against deployment requirements rather than RD curves alone. We define a practical learned image codec through twelve measurable requirements, spanning efficiency, system constraints, functionality, reliability, and ecosystem support, derived from the JPEG AI requirements and from the design goals of recent deployment-oriented codecs. For each requirement, we review the barriers and the solution families published between 2017 and 2026: parallel entropy models and lightweight transforms, integer entropy-parameter paths for cross-platform determinism, variable-rate coding, robustness to re-encoding, adversarial perturbation, and packet loss, evaluation practice, and the JPEG AI standard (i.e., ISO/IEC 6048-1:2025). Published measurements show that, at HEVC-level efficiency, a 2026 codec needs about 20 times fewer decoder operations than the 2018 mean-scale hyperprior and decodes a 1080p image in 126 ms on one CPU thread, while a perceptual codec decodes 12-megapixel images in 150 ms on a smartphone. The reviewed evidence demonstrates solutions for reducing decoding complexity, ensuring entropy-decoding determinism, supporting variable-rate coding, and enabling execution on selected hardware platforms. However, the extent to which individual codecs jointly satisfy these requirements remains uneven, and evidence on content generalization, re-encoding stability, robustness, machine consumption, and ecosystem integration is still limited. These advances support the feasibility of LIC in selected controlled ecosystems, while broader interoperability requires further progress in reliability, implementation support, and efficiency under practical constraints.
+  bibtex: |-
+    @article{DJ11,
+      author={Mubashir Hussain Shah and Mubashar Tariq and Kiho Choi},
+      title={Practical Learned Image Compression: A Review},
+      journal={Journal of Broadcast Engineering},
+      year={2026},
+      volume={31},
+      number={7},
+      pages={1492-1512},
+      doi={10.5909/JBE.2026.31.7.1492}
+    }
+- title: 'Self-Supervised CT Denoising Without Clean Targets: A Review'
+  authors: Qingran He and Kiho Choi*
+  journal: Journal of Broadcast Engineering
+  volume: '31'
+  pages: 1513-1531
+  year: 2026
+  category: Domestic Journal
+  id: DJ10
+  url: https://www.kibme.org/resources/journal/20261221140034090.pdf  # switch to https://doi.org/10.5909/JBE.2026.31.7.1513 once it is registered
+  pdf: https://www.kibme.org/resources/journal/20261221140034090.pdf
+  description: |-
+    Computed tomography (CT) denoising improves image quality under reduced-dose and other noise-limited acquisition conditions, but supervised deep networks commonly require aligned low-dose and high-quality reference images that are difficult to obtain. Self-supervised methods construct learning signals from available CT measurements, related observations, or individual noisy images. Existing studies differ in data domain, target construction, noise assumptions, and evaluation protocols, which complicates comparison across methods. This review examines primary studies on self-supervised CT denoising published from 2019 to 2026 and introduces an observation-oriented taxonomy with two method families. Paired observation methods derive regression targets from measurement partitions or related views, frames, slices, and image regions. Single observation methods construct targets or constraints within one noisy measurement set, projection set, image, or volume. Physical models, statistical noise models, reconstruction operators, and consistency constraints are analyzed as mechanisms that occur across both families. The reviewed studies show that paired observation methods depend on shared image content and suitable noise relationships, whereas single observation methods depend on internal predictability and the separation of image details from noise. Current evaluations mainly use simulated CT data and image similarity metrics. Tests with acquired noise and data from different scanners and protocols remain limited. Future studies should place greater emphasis on realistic noise, fine structure preservation, and generalization across acquisition conditions.
+  bibtex: |-
+    @article{DJ10,
+      author={Qingran He and Kiho Choi},
+      title={Self-Supervised CT Denoising Without Clean Targets: A Review},
+      journal={Journal of Broadcast Engineering},
+      year={2026},
+      volume={31},
+      number={7},
+      pages={1513-1531},
+      doi={10.5909/JBE.2026.31.7.1513}
+    }
+- title: 'Picture Characteristic-Based Dynamic Lambda Reconstruction for RD-Cost Optimization in VVC'
+  authors: Marine Jeon and Kiho Choi*
+  journal: Journal of Broadcast Engineering
+  volume: '31'
+  pages: 1282-1293
+  year: 2026
+  category: Domestic Journal
+  id: DJ09
+  url: https://doi.org/10.5909/JBE.2026.31.6.1282
+  pdf: https://www.kibme.org/resources/journal/20261130111057688.pdf
+  description: |-
+    This paper proposes a method that selectively reconstructs the λ used for rate-distortion optimization in VVC according to video characteristics. The proposed reconstruction model adjusts the slope of the λ–QP curve relative to the existing λ values. To determine when to apply the model, the encoder first codes the first 16 pictures using the existing λ values and extracts three CU statistics: the average CU area, the proportion of 4×4 CUs relative to the average CU area, and the ratio of average CU areas between temporal layers. Based on these statistics, the encoder decides whether to apply the reconstruction model for each sequence and QP, avoiding the coding efficiency losses observed for some sequences under uniform application. Evaluation on the JVET common test sequences using VTM-23.11 under the Random Access Main10 configuration yielded average BD-rate reductions of 0.25%, 2.58%, and 2.31% for the Y, U, and V components, respectively.
+  bibtex: |-
+    @article{DJ09,
+      author={Marine Jeon and Kiho Choi},
+      title={Picture Characteristic-Based Dynamic Lambda Reconstruction for RD-Cost Optimization in VVC},
+      journal={Journal of Broadcast Engineering},
+      year={2026},
+      volume={31},
+      number={6},
+      pages={1282-1293},
+      doi={10.5909/JBE.2026.31.6.1282}
+    }
+- title: 'A Multi-Metric Evaluation of VVC/H.266 and Neural Network-Based Video Coding'
+  authors: Qingran He, Kiho Choi*
+  journal: 2026 The Korean Institute of Broadcast and Media Engineers Fall Conference
+  year: 2026
+  category: Domestic Conference
+  id: DC17
+  description: null
+  bibtex: |-
+    @inproceedings{DC17,
+      author={Qingran He and Kiho Choi},
+      title={A Multi-Metric Evaluation of VVC/H.266 and Neural Network-Based Video Coding},
+      booktitle={2026 The Korean Institute of Broadcast and Media Engineers Fall Conference},
+      year={2026}
+    }
 - title: "Tie-Calibrated COMETKiwi for Speech Translation Quality Estimation: IWSLT2026 Metrics Track"
   authors: Mubashir Hussain Shah, Aymen Fatima, Kiho Choi*, and Daehee Jang
   journal: Proceedings of the 23rd International Conference on Spoken Language Translation (IWSLT 2026)
@@ -28,6 +111,48 @@
       publisher={Association for Computational Linguistics},
       doi={10.18653/v1/2026.iwslt-1.36},
       url={https://aclanthology.org/2026.iwslt-1.36/}
+    }
+- title: 'Zero-Shot Perceptual Metrics for Learned Image Compression: An Empirical Study'
+  authors: Mubashir Hussain Shah, Kiho Choi*
+  journal: 2026 The Korean Institute of Broadcast and Media Engineers Summer Conference
+  year: 2026
+  category: Domestic Conference
+  id: DC16
+  description: null
+  bibtex: |-
+    @inproceedings{DC16,
+      author={Mubashir Hussain Shah and Kiho Choi},
+      title={Zero-Shot Perceptual Metrics for Learned Image Compression: An Empirical Study},
+      booktitle={2026 The Korean Institute of Broadcast and Media Engineers Summer Conference},
+      year={2026}
+    }
+- title: 'Deep Nuero Intelligence: A Web-Based YOLOv12 Framework for Brain Tumor Detection, Classification, and Visualization in MRI Images'
+  authors: Mubashar Tariq, Kiho Choi*
+  journal: 2026 The Korean Institute of Broadcast and Media Engineers Summer Conference
+  year: 2026
+  category: Domestic Conference
+  id: DC15
+  description: null
+  bibtex: |-
+    @inproceedings{DC15,
+      author={Mubashar Tariq and Kiho Choi},
+      title={Deep Nuero Intelligence: A Web-Based YOLOv12 Framework for Brain Tumor Detection, Classification, and Visualization in MRI Images},
+      booktitle={2026 The Korean Institute of Broadcast and Media Engineers Summer Conference},
+      year={2026}
+    }
+- title: 'Optimization of Hierarchical Temporal Layer-wise QP Offsets for Enhancing Coding Efficiency in VVC'
+  authors: Marine Jeon, Kiho Choi*
+  journal: 2026 The Korean Institute of Broadcast and Media Engineers Summer Conference
+  year: 2026
+  category: Domestic Conference
+  id: DC14
+  description: null
+  bibtex: |-
+    @inproceedings{DC14,
+      author={Marine Jeon and Kiho Choi},
+      title={Optimization of Hierarchical Temporal Layer-wise QP Offsets for Enhancing Coding Efficiency in VVC},
+      booktitle={2026 The Korean Institute of Broadcast and Media Engineers Summer Conference},
+      year={2026}
     }
 - title: Adaptive Planar Weighting Strategy for Enhanced DIMD Performance
   authors: Jeonghyun Lee and Kiho Choi*
