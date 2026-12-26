@@ -53,7 +53,7 @@ en:
     prev: Previous
     next: Next
     close: Close
-    countries: {US: United States, CN: China, AU: Australia, EP: Europe, JP: Japan, ES: Spain, CA: Canada, RU: Russia}
+    countries: {US: United States, CN: China, AU: Australia, EP: Europe, JP: Japan, ES: Spain, CA: Canada, RU: Russia, VN: Vietnam, TW: Taiwan, PL: Poland}
     patent: "Patent"
     standard: "Standard"
     chart: "Results by year"
@@ -174,7 +174,7 @@ ko:
     prev: 이전
     next: 다음
     close: 닫기
-    countries: {US: 미국, CN: 중국, AU: 호주, EP: 유럽, JP: 일본, ES: 스페인, CA: 캐나다, RU: 러시아}
+    countries: {US: 미국, CN: 중국, AU: 호주, EP: 유럽, JP: 일본, ES: 스페인, CA: 캐나다, RU: 러시아, VN: 베트남, TW: 대만, PL: 폴란드}
     patent: "특허"
     standard: "표준"
     chart: "연도별 실적"

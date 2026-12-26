@@ -1,525 +1,1221 @@
 # Newest first. region: international | domestic
 - region: international
-  no: "152"
+  no: "268"
+  number: "VN1-0063292"
+  title: "Method for encoding and decoding video by using motion vector differential value, and apparatus for encoding and decoding motion information"
+  date: "Dec. 2026"
+  year: 2026
+- region: international
+  no: "267"
+  number: "VN1-0063143"
+  title: "Method and apparatus for image encoding, and method and apparatus for image decoding"
+  date: "Dec. 2026"
+  year: 2026
+- region: international
+  no: "266"
+  number: "VN1-0063137"
+  title: "Method and apparatus for image encoding, and method and apparatus for image decoding"
+  date: "Dec. 2026"
+  year: 2026
+- region: international
+  no: "265"
+  number: "AU2025271038"
+  title: "Apparatus and method for encoding and decoding motion information by using neighboring motion information"
+  date: "Dec. 2026"
+  year: 2026
+- region: international
+  no: "264"
+  number: "US12826320"
+  title: "Image decoding device using tool set and image decoding method thereby, and image coding device and image coding method thereby"
+  date: "Dec. 2026"
+  year: 2026
+- region: international
+  no: "263"
+  number: "VN1-0062847"
+  title: "Method and apparatus for image encoding, and method and apparatus for image decoding"
+  date: "Dec. 2026"
+  year: 2026
+- region: international
+  no: "262"
+  number: "US12812169"
+  title: "Encoding method and device thereof, and decoding method and device thereof"
+  date: "Nov. 2026"
+  year: 2026
+- region: international
+  no: "261"
+  number: "JP7949141"
+  title: "Video encoding method and device and video decoding method and device"
+  date: "Nov. 2026"
+  year: 2026
+- region: international
+  no: "260"
+  number: "US12795148"
+  title: "Method for encoding and decoding video by using motion vector differential value, and apparatus for encoding and decoding motion information"
+  date: "Nov. 2026"
+  year: 2026
+- region: international
+  no: "259"
+  number: "JP7940696"
+  title: "Video encoding method and device and video decoding method and device"
+  date: "Oct. 2026"
+  year: 2026
+- region: international
+  no: "258"
+  number: "US12764286"
+  title: "Image encoding method and apparatus and image decoding method and apparatus"
+  date: "Oct. 2026"
+  year: 2026
+- region: international
+  no: "257"
+  number: "US12756841"
+  title: "Video decoding method and apparatus, and video encoding method and apparatus"
+  date: "Oct. 2026"
+  year: 2026
+- region: international
+  no: "256"
+  number: "VN1-0061289"
+  title: "Video decoding method and device, and video encoding method and device"
+  date: "Oct. 2026"
+  year: 2026
+- region: international
+  no: "255"
+  number: "JP7922866"
+  title: "Video encoding method and device and video decoding method and device"
+  date: "Sep. 2026"
+  year: 2026
+- region: international
+  no: "254"
+  number: "JP7922865"
+  title: "Video encoding method and device and video decoding method and device"
+  date: "Sep. 2026"
+  year: 2026
+- region: international
+  no: "253"
+  number: "VN1-0060968"
+  title: "Video decoding method and device, and video encoding method and device"
+  date: "Sep. 2026"
+  year: 2026
+- region: international
+  no: "252"
+  number: "VN1-0060925"
+  title: "Video decoding method and device, and video encoding method and device"
+  date: "Sep. 2026"
+  year: 2026
+- region: international
+  no: "251"
+  number: "JP7914291"
+  title: "Video decoding method and apparatus for obtaining quantization parameter, and video encoding method and apparatus for transmitting quantization parameter"
+  date: "Sep. 2026"
+  year: 2026
+- region: international
+  no: "250"
+  number: "US12720106"
+  title: "Apparatus and method for encoding and decoding motion information by using neighboring motion information"
+  date: "Aug. 2026"
+  year: 2026
+- region: international
+  no: "249"
+  number: "US12713059"
+  title: "Apparatus and method for encoding and decoding motion information by using neighboring motion information"
+  date: "Aug. 2026"
+  year: 2026
+- region: international
+  no: "248"
+  number: "CN116170591"
+  title: "Method and device for entropy encoding coefficient level, and method and device for entropy decoding coefficient level"
+  date: "Aug. 2026"
+  year: 2026
+- region: international
+  no: "247"
+  number: "VN1-0059841"
+  title: "Encoding method and apparatus therefor, and decoding method and apparatus therefor"
+  date: "Aug. 2026"
+  year: 2026
+- region: international
+  no: "246"
+  number: "VN1-0059833"
+  title: "Encoding method and apparatus therefor, and decoding method and apparatus therefor"
+  date: "Aug. 2026"
+  year: 2026
+- region: international
+  no: "245"
+  number: "VN1-0059778"
+  title: "Encoding method and apparatus therefor, and decoding method and apparatus therefor"
+  date: "Aug. 2026"
+  year: 2026
+- region: international
+  no: "244"
+  number: "US12695912"
+  title: "Video encoding method and device, and video decoding method and device"
+  date: "Jul. 2026"
+  year: 2026
+- region: international
+  no: "243"
+  number: "US12695874"
+  title: "Image encoding method and apparatus, and image decoding method and apparatus"
+  date: "Jul. 2026"
+  year: 2026
+- region: international
+  no: "242"
+  number: "JP7893841"
+  title: "Image segmentation method and apparatus for image encoding and decoding"
+  date: "Jul. 2026"
+  year: 2026
+- region: international
+  no: "241"
+  number: "VN1-0058883"
+  title: "Apparatuses for encoding and decoding image, and methods for encoding and decoding image thereby"
+  date: "Jul. 2026"
+  year: 2026
+- region: international
+  no: "240"
+  number: "US12671840"
+  title: "Video encoding method and device, and video decoding method and device"
+  date: "Jun. 2026"
+  year: 2026
+- region: international
+  no: "239"
+  number: "US12666082"
+  title: "Video encoding method and device, and video decoding method and device"
+  date: "Jun. 2026"
+  year: 2026
+- region: international
+  no: "238"
+  number: "US12666081"
+  title: "Video encoding method and device, and video decoding method and device"
+  date: "Jun. 2026"
+  year: 2026
+- region: international
+  no: "237"
+  number: "US12666055"
+  title: "Video decoding method and apparatus, and video encoding method and apparatus"
+  date: "Jun. 2026"
+  year: 2026
+- region: international
+  no: "236"
+  number: "US12666054"
+  title: "Video decoding method and apparatus, and video encoding method and apparatus"
+  date: "Jun. 2026"
+  year: 2026
+- region: international
+  no: "235"
+  number: "US12666053"
+  title: "Video decoding method and apparatus, and video encoding method and apparatus"
+  date: "Jun. 2026"
+  year: 2026
+- region: international
+  no: "234"
+  number: "US12666052"
+  title: "Video decoding method and apparatus, and video encoding method and apparatus"
+  date: "Jun. 2026"
+  year: 2026
+- region: international
+  no: "233"
+  number: "AU2025202061"
+  title: "Video decoding method and apparatus, and video encoding method and apparatus"
+  date: "May 2026"
+  year: 2026
+- region: international
+  no: "232"
+  number: "AU2025202060"
+  title: "Video decoding method and apparatus, and video encoding method and apparatus"
+  date: "May 2026"
+  year: 2026
+- region: international
+  no: "231"
+  number: "AU2025202059"
+  title: "Video decoding method and apparatus, and video encoding method and apparatus"
+  date: "May 2026"
+  year: 2026
+- region: international
+  no: "230"
+  number: "AU2025202054"
+  title: "Video decoding method and apparatus, and video encoding method and apparatus"
+  date: "May 2026"
+  year: 2026
+- region: international
+  no: "229"
+  number: "AU2025200678"
+  title: "Device and method for encoding motion vector, and device and method for decoding motion vector"
+  date: "May 2026"
+  year: 2026
+- region: international
+  no: "228"
+  number: "US12627791"
+  title: "Video encoding and decoding method for predicting chroma component, and video encoding and decoding device for predicting chroma component"
+  date: "May 2026"
+  year: 2026
+- region: international
+  no: "227"
+  number: "CN116132677"
+  title: "Method and device for entropy encoding coefficient level, and method and device for entropy decoding coefficient level"
+  date: "May 2026"
+  year: 2026
+- region: international
+  no: "226"
+  number: "VN1-0057794"
+  title: "Video encoding and decoding method for predicting chroma component, and video encoding and decoding device for predicting chroma component"
+  date: "Apr. 2026"
+  year: 2026
+- region: international
+  no: "225"
+  number: "VN1-0057773"
+  title: "Video decoding method and device, and video encoding method and device"
+  date: "Apr. 2026"
+  year: 2026
+- region: international
+  no: "224"
+  number: "VN1-0057771"
+  title: "Method and apparatus for image encoding, and method and apparatus for image decoding"
+  date: "Apr. 2026"
+  year: 2026
+- region: international
+  no: "223"
+  number: "VN1-0057080"
+  title: "Encoding method and device thereof, and decoding method and device thereof"
+  date: "Apr. 2026"
+  year: 2026
+- region: international
+  no: "222"
+  number: "VN1-0057034"
+  title: "Video decoding method and apparatus, and video encoding method and apparatus"
+  date: "Apr. 2026"
+  year: 2026
+- region: international
+  no: "221"
+  number: "CN116132675"
+  title: "Method and device for entropy encoding coefficient level, and method and device for entropy decoding coefficient level"
+  date: "Apr. 2026"
+  year: 2026
+- region: international
+  no: "220"
+  number: "CN116132676"
+  title: "Method and device for entropy encoding coefficient level, and method and device for entropy decoding coefficient level"
+  date: "Mar. 2026"
+  year: 2026
+- region: international
+  no: "219"
+  number: "US12581088"
+  title: "Image encoding and decoding of chroma block using luma block"
+  date: "Mar. 2026"
+  year: 2026
+- region: international
+  no: "218"
+  number: "US12568221"
+  title: "Method and device for entropy encoding coefficient level, and method and device for entropy decoding coefficient level"
+  date: "Mar. 2026"
+  year: 2026
+- region: international
+  no: "217"
+  number: "US12568207"
+  title: "Device and method for encoding and decoding motion information by means of neighboring motion information"
+  date: "Mar. 2026"
+  year: 2026
+- region: international
+  no: "216"
+  number: "CN113508590"
+  title: "Apparatuses for encoding and decoding image, and methods for encoding and decoding image thereby"
+  date: "Mar. 2026"
+  year: 2026
+- region: international
+  no: "215"
+  number: "VN1-0056084"
+  title: "Video encoding method and device, and video decoding method and device"
+  date: "Feb. 2026"
+  year: 2026
+- region: international
+  no: "214"
+  number: "PL3893509"
+  title: "Video decoding method and device, and video encoding method and device"
+  date: "Feb. 2026"
+  year: 2026
+- region: international
+  no: "213"
+  number: "ES3055413"
+  title: "Video decoding method and device, and video encoding method and device"
+  date: "Feb. 2026"
+  year: 2026
+- region: international
+  no: "212"
+  number: "VN1-0054941"
+  title: "Method and device for encoding video on basis of video size, and method and device for decoding video on basis of video size"
+  date: "Jan. 2026"
+  year: 2026
+- region: international
+  no: "211"
   number: "US12537935"
   title: "Video decoding/encoding of references lines with largest coding unit boundary"
   date: "Jan. 2026"
   year: 2026
 - region: international
-  no: "151"
+  no: "210"
   number: "US12531974"
   title: "Video decoding/encoding of references lines with largest coding unit boundary"
   date: "Jan. 2026"
   year: 2026
 - region: international
-  no: "150"
+  no: "209"
+  number: "VN1-0054611"
+  title: "Method and device for entropy encoding coefficient level, and method and device for entropy decoding coefficient level"
+  date: "Dec. 2025"
+  year: 2025
+- region: international
+  no: "208"
+  number: "AU2021206074"
+  title: "Video decoding method and apparatus for obtaining quantization parameter, and video encoding method and apparatus for transmitting quantization parameter"
+  date: "Dec. 2025"
+  year: 2025
+- region: international
+  no: "207"
   number: "JP7779963"
   title: "Video encoding method and apparatus, video decoding method and apparatus"
   date: "Dec. 2025"
   year: 2025
 - region: international
-  no: "149"
+  no: "206"
   number: "JP7789870"
   title: "Motion vector encoding device and method, and motion vector decoding device and method"
   date: "Dec. 2025"
   year: 2025
 - region: international
-  no: "148"
+  no: "205"
+  number: "EP3893509"
+  title: "Video decoding method and device, and video encoding method and device"
+  date: "Nov. 2025"
+  year: 2025
+- region: international
+  no: "204"
+  number: "VN1-0054017"
+  title: "Apparatus and method for encoding and decoding motion information by using neighboring motion information"
+  date: "Nov. 2025"
+  year: 2025
+- region: international
+  no: "203"
+  number: "VN1-0052955"
+  title: "Method and device for video decoding, and method and device for video encoding"
+  date: "Nov. 2025"
+  year: 2025
+- region: international
+  no: "202"
   number: "US12477100"
   title: "Method and device for encoding video on basis of video size, and method and device for decoding video on basis of video size"
   date: "Nov. 2025"
   year: 2025
 - region: international
-  no: "147"
+  no: "201"
   number: "US12464129"
   title: "Encoding method and apparatus therefor, and decoding method and apparatus therefor"
   date: "Nov. 2025"
   year: 2025
 - region: international
-  no: "146"
+  no: "200"
+  number: "VN1-0052186"
+  title: "Video decoding method and apparatus for obtaining quantization parameter, and video encoding method and apparatus for transmitting quantization parameter"
+  date: "Oct. 2025"
+  year: 2025
+- region: international
+  no: "199"
+  number: "VN1-0052177"
+  title: "Device and method for encoding motion vector, and device and method for decoding motion vector"
+  date: "Oct. 2025"
+  year: 2025
+- region: international
+  no: "198"
+  number: "VN1-0052120"
+  title: "Video decoding method and device, and video coding method and device"
+  date: "Oct. 2025"
+  year: 2025
+- region: international
+  no: "197"
+  number: "CN115280773"
+  title: "Video decoding method and apparatus for obtaining quantization parameter, and video encoding method and apparatus for transmitting quantization parameter"
+  date: "Oct. 2025"
+  year: 2025
+- region: international
+  no: "196"
   number: "US12457341"
   title: "Video encoding method and video decoding method"
   date: "Oct. 2025"
   year: 2025
 - region: international
-  no: "145"
+  no: "195"
   number: "US12457339"
   title: "Encoding method and apparatus therefor, and decoding method and apparatus therefor"
   date: "Oct. 2025"
   year: 2025
 - region: international
-  no: "144"
+  no: "194"
   number: "US12457340"
   title: "Encoding method and apparatus therefor, and decoding method and apparatus therefor"
   date: "Oct. 2025"
   year: 2025
 - region: international
-  no: "143"
+  no: "193"
   number: "US12439027"
   title: "Apparatuses for encoding and decoding image, and methods for encoding and decoding image thereby"
   date: "Oct. 2025"
   year: 2025
 - region: international
-  no: "142"
+  no: "192"
   number: "US12445600"
   title: "Method and device for video decoding, and method and device for video encoding"
   date: "Oct. 2025"
   year: 2025
 - region: international
-  no: "141"
+  no: "191"
+  number: "TWI898943"
+  title: "Apparatus and method for encoding and decoding motion information by using neighboring motion information"
+  date: "Sep. 2025"
+  year: 2025
+- region: international
+  no: "190"
+  number: "TWI897865"
+  title: "Apparatus and method for encoding and decoding motion information by using neighboring motion information"
+  date: "Sep. 2025"
+  year: 2025
+- region: international
+  no: "189"
+  number: "AU2020297835"
+  title: "Apparatus and method for encoding and decoding motion information by using neighboring motion information"
+  date: "Sep. 2025"
+  year: 2025
+- region: international
+  no: "188"
+  number: "CN113994667"
+  title: "Apparatus and method for encoding and decoding motion information by using neighboring motion information"
+  date: "Sep. 2025"
+  year: 2025
+- region: international
+  no: "187"
   number: "US12413761"
   title: "Video decoding method and apparatus using multi-core transform, and video encoding method and apparatus using multi-core transform"
   date: "Sep. 2025"
   year: 2025
 - region: international
-  no: "140"
+  no: "186"
   number: "US12425614"
   title: "Method and apparatus for image encoding, and method and apparatus for image decoding"
   date: "Sep. 2025"
   year: 2025
 - region: international
-  no: "139"
+  no: "185"
+  number: "TWI893921"
+  title: "Image encoding method and apparatus, and image decoding method and apparatus"
+  date: "Aug. 2025"
+  year: 2025
+- region: international
+  no: "184"
   number: "US12395659"
   title: "Video decoding method and apparatus using multi-core transform, and video encoding method and apparatus using multi-core transform"
   date: "Aug. 2025"
   year: 2025
 - region: international
-  no: "138"
+  no: "183"
   number: "US12401816"
   title: "Video decoding method and apparatus using multi-core transform, and video encoding method and apparatus using multi-core transform"
   date: "Aug. 2025"
   year: 2025
 - region: international
-  no: "137"
+  no: "182"
   number: "US12382044"
   title: "Video decoding method and apparatus for obtaining quantization parameter, and video encoding method and apparatus for transmitting quantization parameter"
   date: "Aug. 2025"
   year: 2025
 - region: international
-  no: "136"
+  no: "181"
+  number: "CN114026856"
+  title: "Image encoding method and apparatus, and image decoding method and apparatus"
+  date: "Jul. 2025"
+  year: 2025
+- region: international
+  no: "180"
   number: "US12368843"
   title: "Method and device for video decoding, and method and device for video encoding"
   date: "Jul. 2025"
   year: 2025
 - region: international
-  no: "135"
+  no: "179"
   number: "US12355988"
   title: "Video encoding method and decoding method using tiles and slices, and video encoding device and decoding device using tiles and slices"
   date: "Jul. 2025"
   year: 2025
 - region: international
-  no: "134"
+  no: "178"
+  number: "PL3823283"
+  title: "Method and device for video decoding, and method and device for video encoding"
+  date: "Jun. 2025"
+  year: 2025
+- region: international
+  no: "177"
+  number: "VN1-0047719"
+  title: "Video decoding method and apparatus, and video encoding method and apparatus"
+  date: "Jun. 2025"
+  year: 2025
+- region: international
+  no: "176"
+  number: "VN1-0047592"
+  title: "Encoding method and apparatus therefor, and decoding method and apparatus therefor"
+  date: "Jun. 2025"
+  year: 2025
+- region: international
+  no: "175"
+  number: "VN1-0047195"
+  title: "Method for encoding and decoding motion information, and apparatus for encoding and decoding motion information"
+  date: "Jun. 2025"
+  year: 2025
+- region: international
+  no: "174"
+  number: "VN1-0047110"
+  title: "Method and apparatus for image encoding, and method and apparatus for image decoding"
+  date: "Jun. 2025"
+  year: 2025
+- region: international
+  no: "173"
   number: "ES3028094"
   title: "Method and device for video decoding, and method and device for video encoding"
   date: "Jun. 2025"
   year: 2025
 - region: international
-  no: "133"
+  no: "172"
   number: "US12328447"
   title: "Encoding method and device thereof, and decoding method and device thereof"
   date: "Jun. 2025"
   year: 2025
 - region: international
-  no: "132"
+  no: "171"
   number: "US12335513"
   title: "Video decoding method and device, and video encoding method and device"
   date: "Jun. 2025"
   year: 2025
 - region: international
-  no: "131"
+  no: "170"
   number: "US12335519"
   title: "Encoding method and device thereof, and decoding method and device thereof"
   date: "Jun. 2025"
   year: 2025
 - region: international
-  no: "130"
+  no: "169"
   number: "US12328446"
   title: "Encoding method and device thereof, and decoding method and device thereof"
   date: "Jun. 2025"
   year: 2025
 - region: international
-  no: "129"
+  no: "168"
+  number: "JP7684311"
+  title: "Video decoding method and apparatus for obtaining quantization parameter, and video encoding method and apparatus for transmitting quantization parameter"
+  date: "May 2025"
+  year: 2025
+- region: international
+  no: "167"
+  number: "VN1-0045788"
+  title: "Method and apparatus for image encoding, and method and apparatus for image decoding"
+  date: "May 2025"
+  year: 2025
+- region: international
+  no: "166"
+  number: "VN1-0045544"
+  title: "Video encoding method and apparatus, and video decoding method and apparatus"
+  date: "May 2025"
+  year: 2025
+- region: international
+  no: "165"
   number: "US12309373"
   title: "Image encoding method and device, and image decoding method and device"
   date: "May 2025"
   year: 2025
 - region: international
-  no: "128"
+  no: "164"
   number: "US12316840"
   title: "Method and device for encoding video having block size set for each block shape, and method and device for decoding video"
   date: "May 2025"
   year: 2025
 - region: international
-  no: "127"
+  no: "163"
   number: "US12316856"
   title: "Device and method for encoding motion vector, and device and method for decoding motion vector"
   date: "May 2025"
   year: 2025
 - region: international
-  no: "126"
+  no: "162"
   number: "US12309375"
   title: "Image encoding method and device, and image decoding method and device"
   date: "May 2025"
   year: 2025
 - region: international
-  no: "125"
+  no: "161"
   number: "US12309374"
   title: "Image encoding method and device, and image decoding method and device"
   date: "May 2025"
   year: 2025
 - region: international
-  no: "124"
+  no: "160"
   number: "US12309362"
   title: "Video encoding method and device and video decoding method and device"
   date: "May 2025"
   year: 2025
 - region: international
-  no: "123"
+  no: "159"
+  number: "VN1-0045091"
+  title: "Video encoding method and decoding method using tiles and slices, and video encoding device and decoding device using tiles and slices"
+  date: "Apr. 2025"
+  year: 2025
+- region: international
+  no: "158"
+  number: "VN1-0045088"
+  title: "Method and device for encoding video having block size set for each block shape, and method and device for decoding video"
+  date: "Apr. 2025"
+  year: 2025
+- region: international
+  no: "157"
   number: "US12273517"
   title: "Image segmentation method and apparatus for image encoding and decoding"
   date: "Apr. 2025"
   year: 2025
 - region: international
-  no: "122"
+  no: "156"
   number: "EP3823283"
   title: "Method and device for video decoding, and method and device for video encoding"
   date: "Apr. 2025"
   year: 2025
 - region: international
-  no: "121"
+  no: "155"
   number: "US12278988"
   title: "Method for encoding and decoding motion information in skip mode or merge mode with motion vector difference, and apparatus for encoding and decoding motion information in skip mode or merge mode with motion vector difference"
   date: "Apr. 2025"
   year: 2025
 - region: international
-  no: "120"
+  no: "154"
+  number: "VN1-0044378"
+  title: "Image segmentation method and apparatus for image encoding and decoding"
+  date: "Mar. 2025"
+  year: 2025
+- region: international
+  no: "153"
   number: "US12262039"
   title: "Image decoding device using tool set and image decoding method thereby, and image encoding device and image encoding method thereby"
   date: "Mar. 2025"
   year: 2025
 - region: international
-  no: "119"
+  no: "152"
   number: "US12244799"
   title: "Image encoding method and apparatus and image decoding method and apparatus"
   date: "Mar. 2025"
   year: 2025
 - region: international
-  no: "118"
+  no: "151"
+  number: "CN112840656"
+  title: "Method and apparatus for image encoding, and method and apparatus for image decoding"
+  date: "Feb. 2025"
+  year: 2025
+- region: international
+  no: "150"
+  number: "VN1-0042930"
+  title: "Video decoding method and apparatus and video encoding method and apparatus"
+  date: "Feb. 2025"
+  year: 2025
+- region: international
+  no: "149"
+  number: "VN1-0042914"
+  title: "Encoding method and apparatus therefor, and decoding method and apparatus therefor"
+  date: "Feb. 2025"
+  year: 2025
+- region: international
+  no: "148"
+  number: "VN1-0042888"
+  title: "Video encoding method and device and video decoding method and device"
+  date: "Feb. 2025"
+  year: 2025
+- region: international
+  no: "147"
   number: "US12231689"
   title: "Video encoding method and device, and video decoding method and device"
   date: "Feb. 2025"
   year: 2025
 - region: international
-  no: "117"
+  no: "146"
   number: "US12219174"
   title: "Encoding method and device thereof, and decoding method and device thereof"
   date: "Feb. 2025"
   year: 2025
 - region: international
-  no: "116"
+  no: "145"
+  number: "CN115398908"
+  title: "Device and method for encoding motion vector, and device and method for decoding motion vector"
+  date: "Jan. 2025"
+  year: 2025
+- region: international
+  no: "144"
+  number: "JP7614414"
+  title: "Video encoding and decoding method for predicting chroma component, and video encoding and decoding device for predicting chroma component"
+  date: "Jan. 2025"
+  year: 2025
+- region: international
+  no: "143"
+  number: "CN113455004"
+  title: "Video encoding method and device, and video decoding method and device"
+  date: "Jan. 2025"
+  year: 2025
+- region: international
+  no: "142"
   number: "US12200261"
   title: "Image decoding device using tool set and image decoding method thereby, and image coding device and image coding method thereby"
   date: "Jan. 2025"
   year: 2025
 - region: international
-  no: "115"
+  no: "141"
   number: "US12192512"
   title: "Apparatus and method for encoding and decoding motion information by using neighboring motion information"
   date: "Jan. 2025"
   year: 2025
 - region: international
-  no: "114"
+  no: "140"
   number: "AU2023270341"
   title: "Video decoding method and apparatus, and video encoding method and apparatus"
   date: "Jan. 2025"
   year: 2025
 - region: international
-  no: "113"
+  no: "139"
+  number: "CN113545059"
+  title: "Video encoding and decoding method for predicting chroma component, and video encoding and decoding device for predicting chroma component"
+  date: "Dec. 2024"
+  year: 2024
+- region: international
+  no: "138"
   number: "AU2024200680"
   title: "Video decoding method and apparatus using multi-core transform, and video encoding method and apparatus using multi-core transform"
   date: "Dec. 2024"
   year: 2024
 - region: international
-  no: "112"
+  no: "137"
   number: "AU2024200679"
   title: "Video decoding method and apparatus using multi-core transform, and video encoding method and apparatus using multi-core transform"
   date: "Dec. 2024"
   year: 2024
 - region: international
-  no: "111"
+  no: "136"
   number: "AU2024200678"
   title: "Video decoding method and apparatus using multi-core transform, and video encoding method and apparatus using multi-core transform"
   date: "Dec. 2024"
   year: 2024
 - region: international
-  no: "110"
+  no: "135"
   number: "US12167020"
   title: "Method for encoding and decoding video by using motion vector differential value, and apparatus for encoding and decoding motion information"
   date: "Dec. 2024"
   year: 2024
 - region: international
-  no: "109"
+  no: "134"
+  number: "CN112655206"
+  title: "Video decoding method and apparatus, and video encoding method and apparatus"
+  date: "Nov. 2024"
+  year: 2024
+- region: international
+  no: "133"
   number: "AU2023263467"
   title: "Device and method for encoding motion vector, and device and method for decoding motion vector"
   date: "Nov. 2024"
   year: 2024
 - region: international
-  no: "108"
+  no: "132"
+  number: "CN113170127"
+  title: "Video encoding method and decoding method using tiles and slices, and video encoding device and decoding device using tiles and slices"
+  date: "Oct. 2024"
+  year: 2024
+- region: international
+  no: "131"
+  number: "PL3793197"
+  title: "Image segmentation method and apparatus for image decoding"
+  date: "Oct. 2024"
+  year: 2024
+- region: international
+  no: "130"
+  number: "CN114641999"
+  title: "Image decoding device using tool set and image decoding method thereby, and image coding device and image coding method thereby"
+  date: "Oct. 2024"
+  year: 2024
+- region: international
+  no: "129"
   number: "ES2984681"
   title: "Method and device for encoding video having a set block size for each block shape, and method and device for decoding video"
   date: "Oct. 2024"
   year: 2024
 - region: international
-  no: "107"
+  no: "128"
   number: "ES2983839"
   title: "Image segmentation method and image decoding apparatus"
   date: "Oct. 2024"
   year: 2024
 - region: international
-  no: "106"
+  no: "127"
   number: "US12132914"
   title: "Video decoding method and apparatus, and video encoding method and apparatus"
   date: "Oct. 2024"
   year: 2024
 - region: international
-  no: "105"
+  no: "126"
   number: "US12113965"
   title: "Image encoding and decoding method using bidirectional prediction, and image encoding and decoding apparatus"
   date: "Oct. 2024"
   year: 2024
 - region: international
-  no: "104"
+  no: "125"
   number: "US12113964"
   title: "Image encoding and decoding method using bidirectional prediction, and image encoding and decoding apparatus"
   date: "Oct. 2024"
   year: 2024
 - region: international
-  no: "103"
+  no: "124"
   number: "US12108034"
   title: "Image encoding and decoding method using bidirectional prediction, and image encoding and decoding apparatus"
   date: "Oct. 2024"
   year: 2024
 - region: international
-  no: "102"
+  no: "123"
+  number: "CN114097226"
+  title: "Method and device for encoding video on basis of video size, and method and device for decoding video on basis of video size"
+  date: "Sep. 2024"
+  year: 2024
+- region: international
+  no: "122"
+  number: "CN113056919"
+  title: "Image encoding and decoding method using bidirectional prediction, and image encoding and decoding apparatus"
+  date: "Sep. 2024"
+  year: 2024
+- region: international
+  no: "121"
+  number: "JP7556979"
+  title: "Device and method for encoding motion vector, and device and method for decoding motion vector"
+  date: "Sep. 2024"
+  year: 2024
+- region: international
+  no: "120"
   number: "US12095986"
   title: "Image encoding and decoding method using bidirectional prediction, and image encoding and decoding apparatus"
   date: "Sep. 2024"
   year: 2024
 - region: international
-  no: "101"
+  no: "119"
   number: "US12081772"
   title: "Video decoding method and apparatus, and video encoding method and apparatus"
   date: "Sep. 2024"
   year: 2024
 - region: international
-  no: "100"
+  no: "118"
+  number: "CN112889289"
+  title: "Method for encoding and decoding video by using motion vector differential value, and apparatus for encoding and decoding motion information"
+  date: "Aug. 2024"
+  year: 2024
+- region: international
+  no: "117"
+  number: "CN112930681"
+  title: "Encoding method and apparatus therefor, and decoding method and apparatus therefor"
+  date: "Aug. 2024"
+  year: 2024
+- region: international
+  no: "116"
+  number: "CN112514402"
+  title: "Method and apparatus for image encoding, and method and apparatus for image decoding"
+  date: "Aug. 2024"
+  year: 2024
+- region: international
+  no: "115"
+  number: "US12047569"
+  title: "Encoding method and apparatus therefor, and decoding method and apparatus therefor"
+  date: "Jul. 2024"
+  year: 2024
+- region: international
+  no: "114"
+  number: "CN113016188"
+  title: "Video decoding method and device, and video encoding method and device"
+  date: "Jul. 2024"
+  year: 2024
+- region: international
+  no: "113"
+  number: "US12034924"
+  title: "Encoding method and apparatus therefor, and decoding method and apparatus therefor"
+  date: "Jul. 2024"
+  year: 2024
+- region: international
+  no: "112"
+  number: "US12028518"
+  title: "Encoding method and apparatus therefor, and decoding method and apparatus therefor"
+  date: "Jul. 2024"
+  year: 2024
+- region: international
+  no: "111"
   number: "JP7522151"
   title: "Method and apparatus for dividing video for encoding and decoding video"
   date: "Jul. 2024"
   year: 2024
 - region: international
-  no: "099"
+  no: "110"
   number: "US12047580"
   title: "Video decoding method and apparatus, and video encoding method and apparatus"
   date: "Jul. 2024"
   year: 2024
 - region: international
-  no: "098"
+  no: "109"
   number: "US12028514"
   title: "Device and method for encoding and decoding motion information by means of neighboring motion information"
   date: "Jul. 2024"
   year: 2024
 - region: international
-  no: "097"
+  no: "108"
+  number: "US12022071"
+  title: "Encoding method and apparatus therefor, and decoding method and apparatus therefor"
+  date: "Jun. 2024"
+  year: 2024
+- region: international
+  no: "107"
+  number: "CN113170189"
+  title: "Video decoding method and device, and video encoding method and device"
+  date: "Jun. 2024"
+  year: 2024
+- region: international
+  no: "106"
+  number: "EP3609184"
+  title: "Image encoding method and apparatus, and image decoding method and apparatus"
+  date: "Jun. 2024"
+  year: 2024
+- region: international
+  no: "105"
+  number: "CN111758259"
+  title: "Video decoding method and apparatus and video encoding method and apparatus"
+  date: "Jun. 2024"
+  year: 2024
+- region: international
+  no: "104"
   number: "EP3890319"
   title: "Method and device for encoding video having block size set for each block shape, and method and device for decoding video"
   date: "Jun. 2024"
   year: 2024
 - region: international
-  no: "096"
+  no: "103"
   number: "EP3793197"
   title: "Image segmentation method and apparatus for image decoding"
   date: "Jun. 2024"
   year: 2024
 - region: international
-  no: "095"
+  no: "102"
   number: "US12022060"
   title: "Video encoding and decoding method for predicting chroma component, and video encoding and decoding device for predicting chroma component"
   date: "Jun. 2024"
   year: 2024
 - region: international
-  no: "094"
+  no: "101"
   number: "US12015781"
   title: "Image encoding and decoding of chroma block using luma block"
   date: "Jun. 2024"
   year: 2024
 - region: international
-  no: "093"
+  no: "100"
   number: "US12010331"
   title: "Method and apparatus for image encoding, and method and apparatus for image decoding"
   date: "Jun. 2024"
   year: 2024
 - region: international
-  no: "092"
+  no: "099"
   number: "US12003750"
   title: "Video decoding method and apparatus using multi-core transform, and video encoding method and apparatus using multi-core transform"
   date: "Jun. 2024"
   year: 2024
 - region: international
-  no: "091"
+  no: "098"
   number: "US11997286"
   title: "Device and method for encoding motion vector, and device and method for decoding motion vector"
   date: "May 2024"
   year: 2024
 - region: international
-  no: "090"
+  no: "097"
   number: "US11979576"
   title: "Video decoding method and apparatus, and video encoding method and apparatus"
   date: "May 2024"
   year: 2024
 - region: international
-  no: "089"
+  no: "096"
   number: "US11979569"
   title: "Method and device for encoding video having block size set for each block shape, and method and device for decoding video"
   date: "May 2024"
   year: 2024
 - region: international
-  no: "088"
+  no: "095"
+  number: "US11956422"
+  title: "Method and device for encoding or decoding image by using blocks determined by means of adaptive order"
+  date: "Apr. 2024"
+  year: 2024
+- region: international
+  no: "094"
+  number: "US11956419"
+  title: "Method and device for encoding or decoding image by using blocks determined by means of adaptive order"
+  date: "Apr. 2024"
+  year: 2024
+- region: international
+  no: "093"
+  number: "CN112889278"
+  title: "Method for encoding and decoding motion information, and apparatus for encoding and decoding motion information"
+  date: "Apr. 2024"
+  year: 2024
+- region: international
+  no: "092"
+  number: "CN112335239"
+  title: "Video decoding method and apparatus, and video encoding method and apparatus"
+  date: "Apr. 2024"
+  year: 2024
+- region: international
+  no: "091"
   number: "CN112690001"
   title: "Method and apparatus for video decoding and method and apparatus for video encoding"
   date: "Apr. 2024"
   year: 2024
 - region: international
-  no: "087"
+  no: "090"
   number: "CN112385219"
   title: "Method and apparatus for image encoding and method and apparatus for image decoding"
   date: "Apr. 2024"
   year: 2024
 - region: international
-  no: "086"
+  no: "089"
   number: "US11973941"
   title: "Video encoding method and apparatus, and video decoding method and apparatus"
   date: "Apr. 2024"
   year: 2024
 - region: international
-  no: "085"
+  no: "088"
   number: "US11973935"
   title: "Method and device for encoding or decoding image by using blocks determined by means of adaptive order"
   date: "Apr. 2024"
   year: 2024
 - region: international
-  no: "084"
+  no: "087"
   number: "US11973934"
   title: "Method and device for encoding or decoding image by using blocks determined by means of adaptive order"
   date: "Apr. 2024"
   year: 2024
 - region: international
-  no: "083"
+  no: "086"
   number: "US11968370"
   title: "Video decoding method and apparatus, and video encoding method and apparatus"
   date: "Apr. 2024"
   year: 2024
 - region: international
-  no: "082"
+  no: "085"
   number: "US11962800"
   title: "Encoding method and device thereof, and decoding method and device thereof"
   date: "Apr. 2024"
   year: 2024
 - region: international
-  no: "081"
+  no: "084"
   number: "US11962785"
   title: "Video encoding method and decoding method using tiles and slices, and video encoding device and decoding device using tiles and slices"
   date: "Apr. 2024"
   year: 2024
 - region: international
-  no: "080"
+  no: "083"
   number: "US11962780"
   title: "Video decoding method and apparatus, and video encoding method and apparatus"
   date: "Apr. 2024"
   year: 2024
 - region: international
-  no: "079"
+  no: "082"
   number: "US11962752"
   title: "Method and device for encoding or decoding image by using blocks determined by means of adaptive order"
   date: "Apr. 2024"
   year: 2024
 - region: international
-  no: "078"
+  no: "081"
   number: "US11956468"
   title: "Method for encoding and decoding motion information, and apparatus for encoding and decoding motion information"
   date: "Apr. 2024"
   year: 2024
 - region: international
-  no: "077"
+  no: "080"
   number: "CN112438045"
   title: "Encoding method and apparatus thereof, and decoding method and apparatus thereof"
   date: "Apr. 2024"
   year: 2024
 - region: international
-  no: "076"
+  no: "079"
+  number: "CN111567050"
+  title: "Encoding method and apparatus therefor, and decoding method and apparatus therefor"
+  date: "Mar. 2024"
+  year: 2024
+- region: international
+  no: "078"
   number: "US11943472"
   title: "Encoding method and device therefor, and decoding method and device therefor"
   date: "Mar. 2024"
   year: 2024
 - region: international
-  no: "075"
+  no: "077"
   number: "US11943471"
   title: "Encoding method and device therefor, and decoding method and device therefor"
   date: "Mar. 2024"
   year: 2024
 - region: international
-  no: "074"
+  no: "076"
   number: "US11943469"
   title: "Video decoding method and device, and video encoding method and device"
   date: "Mar. 2024"
   year: 2024
 - region: international
-  no: "073"
+  no: "075"
   number: "US11936870"
   title: "Image encoding method and device, and image decoding method and device"
   date: "Mar. 2024"
   year: 2024
 - region: international
-  no: "072"
+  no: "074"
   number: "CA3119608"
   title: "Method and device for entropy encoding coefficient level, and method and device for entropy decoding coefficient level"
   date: "Feb. 2024"
   year: 2024
 - region: international
-  no: "071"
+  no: "073"
   number: "US11917151"
   title: "Image segmentation method and apparatus for image encoding and decoding"
   date: "Feb. 2024"
   year: 2024
 - region: international
-  no: "070"
+  no: "072"
   number: "US11917139"
   title: "Video encoding method and apparatus, and video decoding method and apparatus"
   date: "Feb. 2024"
   year: 2024
 - region: international
-  no: "069"
+  no: "071"
   number: "US11917138"
   title: "Video encoding method and apparatus, and video decoding method and apparatus"
   date: "Feb. 2024"
   year: 2024
 - region: international
-  no: "068"
+  no: "070"
   number: "US11910008"
   title: "Encoding method and device therefor, and decoding method and device therefor"
   date: "Feb. 2024"
   year: 2024
 - region: international
-  no: "067"
+  no: "069"
   number: "US11910007"
   title: "Encoding method and device therefor, and decoding method and device therefor"
   date: "Feb. 2024"
   year: 2024
 - region: international
-  no: "066"
+  no: "068"
   number: "US11902513"
   title: "Video encoding method and apparatus, and video decoding method and apparatus"
   date: "Feb. 2024"
+  year: 2024
+- region: international
+  no: "067"
+  number: "JP7425080"
+  title: "Video encoding and decoding method for predicting chroma component, and video encoding and decoding device for predicting chroma component"
+  date: "Jan. 2024"
+  year: 2024
+- region: international
+  no: "066"
+  number: "VN1-0038078"
+  title: "Image decoding device using tool set and image decoding method thereby, and image coding device and image coding method thereby"
+  date: "Jan. 2024"
   year: 2024
 - region: international
   no: "065"
@@ -912,16 +1608,142 @@
   date: "Apr. 2016"
   year: 2016
 - region: domestic
-  no: "104"
+  no: "125"
+  number: "10-3067527"
+  title: "영상 부호화 방법 및 장치, 영상 복호화 방법 및 장치"
+  date: "Dec. 2026"
+  year: 2026
+- region: domestic
+  no: "124"
+  number: "10-3054524"
+  title: "비디오 복호화 방법 및 장치, 비디오 부호화 방법 및 장치"
+  date: "Nov. 2026"
+  year: 2026
+- region: domestic
+  no: "123"
+  number: "10-3053156"
+  title: "영상의 부호화 및 복호화를 위한 영상의 분할 방법 및 장치"
+  date: "Nov. 2026"
+  year: 2026
+- region: domestic
+  no: "122"
+  number: "10-3034911"
+  title: "작은 크기의 인트라 블록을 방지하기 위한 비디오 부호화 방법 및 장치, 비디오 복호화 방법 및 장치"
+  date: "Oct. 2026"
+  year: 2026
+- region: domestic
+  no: "121"
+  number: "10-3032068"
+  title: "양자화 파라미터를 획득하기 위한 비디오 복호화 방법 및 장치, 양자화 파라미터를 전송하기 위한 비디오 부호화 방법 및 장치"
+  date: "Oct. 2026"
+  year: 2026
+- region: domestic
+  no: "120"
+  number: "10-3018156"
+  title: "비디오 복호화 방법 및 장치, 비디오 부호화 방법 및 장치"
+  date: "Sep. 2026"
+  year: 2026
+- region: domestic
+  no: "119"
+  number: "10-2992666"
+  title: "부호화 방법 및 그 장치, 복호화 방법 및 그 장치"
+  date: "Jul. 2026"
+  year: 2026
+- region: domestic
+  no: "118"
+  number: "10-2982323"
+  title: "다중 코어 변환에 의한 비디오 복호화 방법 및 장치, 다중 코어 변환에 의한 비디오 부호화 방법 및 장치"
+  date: "Jun. 2026"
+  year: 2026
+- region: domestic
+  no: "117"
+  number: "10-2980102"
+  title: "계수 레벨의 엔트로피 부호화 방법 및 장치, 엔트로피 복호화 방법 및 장치"
+  date: "Jun. 2026"
+  year: 2026
+- region: domestic
+  no: "116"
+  number: "10-2980096"
+  title: "툴 세트를 이용하는 영상 복호화 장치 및 이에 의한 영상 복호화 방법, 및 영상 부호화 장치 및 이에 의한 영상 부호화 방법"
+  date: "Jun. 2026"
+  year: 2026
+- region: domestic
+  no: "115"
+  number: "10-2977776"
+  title: "툴 세트를 이용하는 영상 복호화 장치 및 이에 의한 영상 복호화 방법, 및 영상 부호화 장치 및 이에 의한 영상 부호화 방법"
+  date: "Jun. 2026"
+  year: 2026
+- region: domestic
+  no: "114"
+  number: "10-2956343"
+  title: "영상의 부호화 및 복호화 장치, 및 이에 의한 영상의 부호화 및 복호화 방법"
+  date: "Apr. 2026"
+  year: 2026
+- region: domestic
+  no: "113"
+  number: "10-2954152"
+  title: "영상 부호화 방법 및 장치, 영상 복호화 방법 및 장치"
+  date: "Apr. 2026"
+  year: 2026
+- region: domestic
+  no: "112"
+  number: "10-2948200"
+  title: "영상 부호화 방법 및 장치, 영상 복호화 방법 및 장치"
+  date: "Mar. 2026"
+  year: 2026
+- region: domestic
+  no: "111"
+  number: "10-2929034"
+  title: "영상 크기에 기반한 영상의 부호화 방법 및 장치, 영상의 복호화 방법 및 장치"
+  date: "Feb. 2026"
+  year: 2026
+- region: domestic
+  no: "110"
+  number: "10-2877088"
+  title: "비디오 부호화 방법 및 장치, 비디오 복호화 방법 및 장치"
+  date: "Oct. 2025"
+  year: 2025
+- region: domestic
+  no: "109"
+  number: "10-2871363"
+  title: "크로마 성분을 예측하는 비디오 부호화 및 복호화 방법, 및 크로마 성분을 예측하는 비디오 부호화 및 복호화 장치"
+  date: "Oct. 2025"
+  year: 2025
+- region: domestic
+  no: "108"
   number: "10-2877089"
   title: "움직임 벡터의 부호화 장치 및 방법, 및 움직임 벡터의 복호화 장치 및 방법"
   date: "Oct. 2025"
   year: 2025
 - region: domestic
-  no: "103"
+  no: "107"
+  number: "10-2859935"
+  title: "크로마 다중 변환에 의한 비디오 복호화 방법 및 장치, 크로마 다중 변환에 의한 비디오 부호화 방법 및 장치"
+  date: "Sep. 2025"
+  year: 2025
+- region: domestic
+  no: "106"
+  number: "10-2843212"
+  title: "비디오 복호화 방법 및 장치, 비디오 부호화 방법 및 장치"
+  date: "Aug. 2025"
+  year: 2025
+- region: domestic
+  no: "105"
+  number: "10-2842207"
+  title: "부호화 방법 및 그 장치, 복호화 방법 및 그 장치"
+  date: "Jul. 2025"
+  year: 2025
+- region: domestic
+  no: "104"
   number: "10-2817086"
   title: "양자화 파라미터를 획득하기 위한 비디오 복호화 방법 및 장치, 양자화 파라미터를 전송하기 위한 비디오 부호화 방법 및 장치"
   date: "May 2025"
+  year: 2025
+- region: domestic
+  no: "103"
+  number: "10-2799313"
+  title: "비디오 복호화 방법 및 장치, 비디오 부호화 방법 및 장치"
+  date: "Apr. 2025"
   year: 2025
 - region: domestic
   no: "102"
