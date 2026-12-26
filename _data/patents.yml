@@ -229,7 +229,7 @@
   year: 2025
 - region: international
   no: "114"
-  number: "AU2023270341-B2"
+  number: "AU2023270341"
   title: "Video decoding method and apparatus, and video encoding method and apparatus"
   date: "Jan. 2025"
   year: 2025
@@ -259,19 +259,19 @@
   year: 2024
 - region: international
   no: "109"
-  number: "AU2023263467-B2"
+  number: "AU2023263467"
   title: "Device and method for encoding motion vector, and device and method for decoding motion vector"
   date: "Nov. 2024"
   year: 2024
 - region: international
   no: "108"
-  number: "ES2984681-T3"
+  number: "ES2984681"
   title: "Method and device for encoding video having a set block size for each block shape, and method and device for decoding video"
   date: "Oct. 2024"
   year: 2024
 - region: international
   no: "107"
-  number: "ES2983839-T3"
+  number: "ES2983839"
   title: "Image segmentation method and image decoding apparatus"
   date: "Oct. 2024"
   year: 2024
@@ -331,13 +331,13 @@
   year: 2024
 - region: international
   no: "097"
-  number: "EP3890319-B1"
+  number: "EP3890319"
   title: "Method and device for encoding video having block size set for each block shape, and method and device for decoding video"
   date: "Jun. 2024"
   year: 2024
 - region: international
   no: "096"
-  number: "EP3793197-B1"
+  number: "EP3793197"
   title: "Image segmentation method and apparatus for image decoding"
   date: "Jun. 2024"
   year: 2024
@@ -1413,19 +1413,19 @@
   no: "021"
   number: "10-2269036"
   title: "부호화 방법 및 그 장치, 복호화 방법 및 그 장치"
-  date: "June 2021"
+  date: "Jun. 2021"
   year: 2021
 - region: domestic
   no: "020"
   number: "10-2268089"
   title: "비디오 복호화 방법 및 장치, 비디오 부호화 방법 및 장치"
-  date: "June 2021"
+  date: "Jun. 2021"
   year: 2021
 - region: domestic
   no: "019"
   number: "10-2264680"
   title: "영상을 부호화/복호화 하는 방법 및 그 장치"
-  date: "June 2021"
+  date: "Jun. 2021"
   year: 2021
 - region: domestic
   no: "018"
