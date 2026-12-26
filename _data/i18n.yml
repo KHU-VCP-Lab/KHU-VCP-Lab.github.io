@@ -38,7 +38,7 @@ en:
     contact: "Contact"
   # Draft B
   b:
-    nav: {research: Research, results: Results, members: People, news: News, openings: Join}
+    nav: {research: Research, members: People, projects: Projects, results: Results, news: News, openings: Join}
     lead: "We research video, image and media technologies aligned with international standards."
     search: "Search papers, patents and contributions"
     search_btn: "Search"
@@ -66,7 +66,7 @@ en:
     demo_note: "The demos were made to explain each area and are not results from the lab’s papers or projects."
     demo_source: "Demo footage: Netflix Open Content, cropped, resized, color-adjusted and annotated. License:"
     related: "Related papers"
-    more_research: "Research and projects"
+    more_research: "About our research"
     key_papers: "Selected papers"
     all_results: "All results"
     all_news: "All news"
@@ -148,7 +148,7 @@ ko:
     contact: "문의"
   # Draft B
   b:
-    nav: {research: 연구, results: 실적, members: 구성원, news: 소식, openings: 학생 모집}
+    nav: {research: 연구, members: 구성원, projects: 연구 과제, results: 연구실적, news: 소식, openings: 학생 모집}
     lead: "국제 표준과 연계된 비디오, 영상, 미디어 기술을 연구합니다."
     search: "논문, 특허, 표준 기고서 검색"
     search_btn: "검색"
@@ -176,7 +176,7 @@ ko:
     demo_note: "데모는 연구 분야를 설명하려고 만든 것으로, 연구실의 논문이나 과제 결과가 아닙니다."
     demo_source: "데모 영상 출처: Netflix Open Content. 자르기, 크기 조정, 색 보정과 설명 표시를 더했습니다. 라이선스:"
     related: "관련 논문"
-    more_research: "연구 분야와 과제 보기"
+    more_research: "연구 분야 자세히 보기"
     key_papers: "주요 논문"
     all_results: "전체 실적 보기"
     all_news: "전체 소식 보기"

@@ -1,6 +1,6 @@
 {%- include vars.html -%}
 <div class="band title"><h1>{{ t.b.nav.research }}</h1><p>{{ t.b.research_intro }}</p>
-<nav class="jump" aria-label="{{ t.b.areas }}">{% for a in site.data.research %}<a href="{{ root | append: '/research/' | relative_url }}#{{ a.id }}">{% if lang == 'ko' %}{{ a.title_ko }}{% else %}{{ a.title }}{% endif %}</a>{% endfor %}<a href="{{ root | append: '/research/' | relative_url }}#projects">{{ t.projects }}</a></nav></div>
+<nav class="jump" aria-label="{{ t.b.areas }}">{% for a in site.data.research %}<a href="{{ root | append: '/research/' | relative_url }}#{{ a.id }}">{% if lang == 'ko' %}{{ a.title_ko }}{% else %}{{ a.title }}{% endif %}</a>{% endfor %}</nav></div>
 {%- for a in site.data.research %}
 {%- if lang == 'ko' %}{% assign title = a.title_ko %}{% assign text = a.text_ko %}{% assign topics = a.topics_ko %}{% assign caption = a.caption_ko %}{% else %}{% assign title = a.title %}{% assign text = a.text %}{% assign topics = a.topics %}{% assign caption = a.caption %}{% endif %}
 <section class="band area rule" id="{{ a.id }}">
@@ -16,9 +16,3 @@
 </section>
 {%- endfor %}
 <div class="band credits"><p class="note">{% include demo_note.html %}</p></div>
-<section class="band rule" id="projects">
-  <h2>{{ t.projects_active }}</h2>
-  <ul class="projects">{% assign ps = site.data.projects | where: 'status', 'in_progress' %}{% for p in ps %}{% include project.html p=p %}{% endfor %}</ul>
-  <h2>{{ t.projects_done }}</h2>
-  <ul class="projects">{% assign ps = site.data.projects | where: 'status', 'completed' %}{% for p in ps %}{% include project.html p=p %}{% endfor %}</ul>
-</section>

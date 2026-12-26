@@ -19,7 +19,7 @@
 <header class="band top">
   <a class="logo" href="{{ root | append: '/' | relative_url }}"><img src="{{ '/images/logopic/vcp_logo.png' | relative_url }}" alt="VCP-Lab" width="1171" height="402"></a>
   <nav aria-label="{{ t.menu }}">
-    {%- assign items = 'research,results,members,news,openings' | split: ',' -%}
+    {%- assign items = 'research,members,projects,results,news,openings' | split: ',' -%}
     {%- for p in items %}
     <a href="{{ root | append: '/' | append: p | append: '/' | relative_url }}"{% if page.section == p %} aria-current="page"{% endif %}>{{ t.b.nav[p] }}</a>
     {%- endfor %}

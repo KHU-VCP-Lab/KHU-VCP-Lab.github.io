@@ -1,0 +1,9 @@
+{%- include vars.html -%}
+<div class="band title"><h1>{{ t.b.nav.projects }}</h1></div>
+{%- assign states = 'in_progress,completed' | split: ',' %}
+{%- for s in states %}{% assign list = site.data.projects | where: 'status', s %}
+<section class="band grants">
+  <h2>{% if s == 'in_progress' %}{{ t.projects_active }}{% else %}{{ t.projects_done }}{% endif %}</h2>
+  <ul class="projects{% if s == 'in_progress' %} now{% endif %}">{% for p in list %}{% include project.html p=p %}{% endfor %}</ul>
+</section>
+{%- endfor %}
