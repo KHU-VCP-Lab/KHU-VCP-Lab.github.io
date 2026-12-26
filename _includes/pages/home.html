@@ -1,23 +1,19 @@
 {%- include vars.html -%}
-<section class="band hero">
+<section class="band start">
   <div class="intro">
     <h1>{{ t.site_name }}</h1>
-    <div>
-      <p>{{ t.b.lead }}</p>
-      <form class="find" action="{{ root | append: '/results/' | relative_url }}" role="search">
-        <label class="sr" for="hq">{{ t.b.search }}</label>
-        <input id="hq" name="q" type="search" placeholder="{{ t.b.search }}"><button>{{ t.b.search_btn }}</button>
-      </form>
-    </div>
+    <p>{{ t.b.research_intro }}</p>
   </div>
-  <div class="totals">
-    <a class="a" href="{{ root | append: '/results/' | relative_url }}#papers"><b>{{ site.data.publist | size }}</b>{{ t.b.papers }}</a>
-    <a class="p" href="{{ root | append: '/results/' | relative_url }}#patents"><b>{{ site.data.patents | size }}</b>{{ t.b.patents }}</a>
-    <a class="s" href="{{ root | append: '/results/' | relative_url }}#standards"><b>{{ site.data.standardization | size }}</b>{{ t.b.standards }}</a>
+  <div class="head"><h2>{{ t.b.areas }}</h2><a href="{{ root | append: '/research/' | relative_url }}">{{ t.b.more_research }}</a></div>
+  <div class="areas">
+  {%- for a in site.data.research %}{% if lang == 'ko' %}{% assign title = a.title_ko %}{% assign topics = a.topics_ko %}{% else %}{% assign title = a.title %}{% assign topics = a.topics %}{% endif %}
+    <a href="{{ root | append: '/research/' | relative_url }}#{{ a.id }}"><img src="{{ '/images/research/' | append: a.id | append: '-card.jpg' | relative_url }}" alt="" width="640" height="320"><div><h3>{{ title }}</h3><ul>{% for x in topics %}<li>{{ x }}</li>{% endfor %}</ul></div></a>
+  {%- endfor %}
   </div>
-  {% include chart.html %}
-  <p class="note">{{ t.b.chart_note }}</p>
+  <p class="note">{% include demo_note.html %}</p>
 </section>
+
+<section class="band rule">{% include digest.html news=5 media=2 events=3 %}</section>
 
 <section class="band sky join">
   <div><h2>{{ t.b.join_title }}</h2><p>{{ t.b.join_who }}</p>
@@ -26,34 +22,19 @@
   <div><h3>{{ t.b.support2_t }}</h3><p>{{ t.b.support2 }}</p></div>
 </section>
 
-<section class="band">
-  <div class="head"><h2>{{ t.b.areas }}</h2><a href="{{ root | append: '/research/' | relative_url }}">{{ t.b.more_research }}</a></div>
-  <p class="lead">{{ t.b.research_intro }}</p>
-  <div class="areas">
-  {%- for a in site.data.research %}{% if lang == 'ko' %}{% assign title = a.title_ko %}{% assign topics = a.topics_ko %}{% else %}{% assign title = a.title %}{% assign topics = a.topics %}{% endif %}
-    <a href="{{ root | append: '/research/' | relative_url }}#{{ a.id }}"><img src="{{ '/images/research/' | append: a.id | append: '-card.jpg' | relative_url }}" alt="" loading="lazy" width="640" height="320"><div><h3>{{ title }}</h3><ul>{% for x in topics %}<li>{{ x }}</li>{% endfor %}</ul></div></a>
-  {%- endfor %}
+<section class="band record">
+  <div class="intro">
+    <h2>{{ t.b.nav.results }}</h2>
+    <form class="find" action="{{ root | append: '/results/' | relative_url }}" role="search">
+      <label class="sr" for="hq">{{ t.b.search }}</label>
+      <input id="hq" name="q" type="search" placeholder="{{ t.b.search }}"><button>{{ t.b.search_btn }}</button>
+    </form>
   </div>
-  <p class="note">{% include demo_note.html %}</p>
-</section>
-
-<section class="band two rule">
-  <div>
-    <div class="head"><h2>{{ t.news }}</h2><a href="{{ root | append: '/news/' | relative_url }}">{{ t.b.all_news }}</a></div>
-    {% include news_list.html limit=5 %}
+  <div class="totals">
+    <a class="a" href="{{ root | append: '/results/' | relative_url }}#papers"><b>{{ site.data.publist | size }}</b>{{ t.b.papers }}</a>
+    <a class="p" href="{{ root | append: '/results/' | relative_url }}#patents"><b>{{ site.data.patents | size }}</b>{{ t.b.patents }}</a>
+    <a class="s" href="{{ root | append: '/results/' | relative_url }}#standards"><b>{{ site.data.standardization | size }}</b>{{ t.b.standards }}</a>
   </div>
-  <div>
-    <div class="head"><h2>{{ t.b.key_papers }}</h2><a href="{{ root | append: '/results/' | relative_url }}#papers">{{ t.b.all_results }}</a></div>
-    {%- assign key = site.data.publist | where_exp: 'p', 'p.highlight' -%}
-    {%- for p in key limit: 5 %}{% include paper.html p=p %}{% endfor %}
-  </div>
-</section>
-
-<section class="band rule">
-  <div class="head"><h2>{{ t.b.nav.members }}</h2><a href="{{ root | append: '/members/' | relative_url }}">{{ t.b.all_people }}</a></div>
-  <div class="crew">
-    <div><div class="prof"><img src="{{ '/images/member/Prof.jpg' | relative_url }}" alt="{{ t.b.prof_name }}" width="596" height="640" loading="lazy"><div><h3>{{ t.b.prof_name }}</h3><p>{{ t.b.prof_line }}</p><ul>{% for f in t.b.prof_facts %}<li>{{ f }}</li>{% endfor %}</ul></div></div>
-    <div class="dest"><h3>{{ t.b.alumni_t }}</h3>{% include alumni.html %}</div></div>
-    <div>{% include people.html role='Ph.D. Student' brief=true %}{% include people.html role='M.S. Student' brief=true %}</div>
-  </div>
+  {% include chart.html %}
+  <p class="note">{{ t.b.chart_note }}</p>
 </section>

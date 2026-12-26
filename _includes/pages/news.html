@@ -1,22 +1,2 @@
 {%- include vars.html -%}{% include subnav.html on='year' %}
-{%- comment -%} "Past year" counts back from the day the site is built. Dates are written YYYY.MM.DD, so they compare as text. {%- endcomment -%}
-{%- assign y = site.time | date: '%Y' | minus: 1 -%}{%- assign since = site.time | date: '.%m.%d' | prepend: y -%}
-<section class="band digest">
-  <div>
-    <div class="head"><h2>{{ t.news }}</h2><a href="{{ root | append: '/news/all/' | relative_url }}">{{ t.b.all_news }}</a></div>
-    {% include news_list.html limit=1000 since=since %}
-  </div>
-  <div class="clips">
-    <div class="head"><h2>{{ t.media }}</h2><a href="{{ root | append: '/media/' | relative_url }}">{{ t.b.all_media }}</a></div>
-    {%- for m in site.data.media limit: 3 %}
-    {% include media_item.html m=m %}
-    {%- endfor %}
-  </div>
-  <div class="events">
-    <div class="head"><h2>{{ t.b.album }}</h2><a href="{{ root | append: '/album/' | relative_url }}">{{ t.b.all_photos }}</a></div>
-    {%- for e in site.data.album %}{% if e.date_ko < since %}{% break %}{% endif %}
-    <article><h3>{% if lang == 'ko' %}{{ e.title_ko | default: e.title }}{% else %}{{ e.title }}{% endif %}</h3><p class="meta">{% if lang == 'ko' %}{{ e.date_ko }}{% else %}{{ e.date }}{% endif %}</p>
-    <div class="n{% if e.images.size > 3 %}3{% else %}{{ e.images.size }}{% endif %}">{% for i in e.images limit: 3 %}<img src="{{ '/images/album/' | append: i | relative_url }}" alt="" loading="lazy">{% endfor %}</div></article>
-    {%- endfor %}
-  </div>
-</section>
+<section class="band">{% include digest.html news=1000 media=3 events=1000 %}</section>
