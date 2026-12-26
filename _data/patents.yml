@@ -1608,743 +1608,755 @@
   date: "Apr. 2016"
   year: 2016
 - region: domestic
-  no: "125"
+  no: "127"
   number: "10-3067527"
   title: "영상 부호화 방법 및 장치, 영상 복호화 방법 및 장치"
   date: "Dec. 2026"
   year: 2026
 - region: domestic
-  no: "124"
+  no: "126"
   number: "10-3054524"
   title: "비디오 복호화 방법 및 장치, 비디오 부호화 방법 및 장치"
   date: "Nov. 2026"
   year: 2026
 - region: domestic
-  no: "123"
+  no: "125"
   number: "10-3053156"
   title: "영상의 부호화 및 복호화를 위한 영상의 분할 방법 및 장치"
   date: "Nov. 2026"
   year: 2026
 - region: domestic
-  no: "122"
+  no: "124"
   number: "10-3034911"
   title: "작은 크기의 인트라 블록을 방지하기 위한 비디오 부호화 방법 및 장치, 비디오 복호화 방법 및 장치"
   date: "Oct. 2026"
   year: 2026
 - region: domestic
-  no: "121"
+  no: "123"
   number: "10-3032068"
   title: "양자화 파라미터를 획득하기 위한 비디오 복호화 방법 및 장치, 양자화 파라미터를 전송하기 위한 비디오 부호화 방법 및 장치"
   date: "Oct. 2026"
   year: 2026
 - region: domestic
-  no: "120"
+  no: "122"
   number: "10-3018156"
   title: "비디오 복호화 방법 및 장치, 비디오 부호화 방법 및 장치"
   date: "Sep. 2026"
   year: 2026
 - region: domestic
-  no: "119"
+  no: "121"
   number: "10-2992666"
   title: "부호화 방법 및 그 장치, 복호화 방법 및 그 장치"
   date: "Jul. 2026"
   year: 2026
 - region: domestic
-  no: "118"
+  no: "120"
   number: "10-2982323"
   title: "다중 코어 변환에 의한 비디오 복호화 방법 및 장치, 다중 코어 변환에 의한 비디오 부호화 방법 및 장치"
   date: "Jun. 2026"
   year: 2026
 - region: domestic
-  no: "117"
+  no: "119"
   number: "10-2980102"
   title: "계수 레벨의 엔트로피 부호화 방법 및 장치, 엔트로피 복호화 방법 및 장치"
   date: "Jun. 2026"
   year: 2026
 - region: domestic
-  no: "116"
+  no: "118"
   number: "10-2980096"
   title: "툴 세트를 이용하는 영상 복호화 장치 및 이에 의한 영상 복호화 방법, 및 영상 부호화 장치 및 이에 의한 영상 부호화 방법"
   date: "Jun. 2026"
   year: 2026
 - region: domestic
-  no: "115"
+  no: "117"
   number: "10-2977776"
   title: "툴 세트를 이용하는 영상 복호화 장치 및 이에 의한 영상 복호화 방법, 및 영상 부호화 장치 및 이에 의한 영상 부호화 방법"
   date: "Jun. 2026"
   year: 2026
 - region: domestic
-  no: "114"
+  no: "116"
   number: "10-2956343"
   title: "영상의 부호화 및 복호화 장치, 및 이에 의한 영상의 부호화 및 복호화 방법"
   date: "Apr. 2026"
   year: 2026
 - region: domestic
-  no: "113"
+  no: "115"
   number: "10-2954152"
   title: "영상 부호화 방법 및 장치, 영상 복호화 방법 및 장치"
   date: "Apr. 2026"
   year: 2026
 - region: domestic
-  no: "112"
+  no: "114"
   number: "10-2948200"
   title: "영상 부호화 방법 및 장치, 영상 복호화 방법 및 장치"
   date: "Mar. 2026"
   year: 2026
 - region: domestic
-  no: "111"
+  no: "113"
   number: "10-2929034"
   title: "영상 크기에 기반한 영상의 부호화 방법 및 장치, 영상의 복호화 방법 및 장치"
   date: "Feb. 2026"
   year: 2026
 - region: domestic
-  no: "110"
+  no: "112"
+  number: "10-2918193"
+  title: "특징량맵에 대한 프래임을 처리하기 위한 방법 및 이를 지원하는 장치"
+  date: "Jan. 2026"
+  year: 2026
+- region: domestic
+  no: "111"
   number: "10-2877088"
   title: "비디오 부호화 방법 및 장치, 비디오 복호화 방법 및 장치"
   date: "Oct. 2025"
   year: 2025
 - region: domestic
-  no: "109"
+  no: "110"
   number: "10-2871363"
   title: "크로마 성분을 예측하는 비디오 부호화 및 복호화 방법, 및 크로마 성분을 예측하는 비디오 부호화 및 복호화 장치"
   date: "Oct. 2025"
   year: 2025
 - region: domestic
-  no: "108"
+  no: "109"
   number: "10-2877089"
   title: "움직임 벡터의 부호화 장치 및 방법, 및 움직임 벡터의 복호화 장치 및 방법"
   date: "Oct. 2025"
   year: 2025
 - region: domestic
-  no: "107"
+  no: "108"
   number: "10-2859935"
   title: "크로마 다중 변환에 의한 비디오 복호화 방법 및 장치, 크로마 다중 변환에 의한 비디오 부호화 방법 및 장치"
   date: "Sep. 2025"
   year: 2025
 - region: domestic
-  no: "106"
+  no: "107"
   number: "10-2843212"
   title: "비디오 복호화 방법 및 장치, 비디오 부호화 방법 및 장치"
   date: "Aug. 2025"
   year: 2025
 - region: domestic
-  no: "105"
+  no: "106"
   number: "10-2842207"
   title: "부호화 방법 및 그 장치, 복호화 방법 및 그 장치"
   date: "Jul. 2025"
   year: 2025
 - region: domestic
-  no: "104"
+  no: "105"
   number: "10-2817086"
   title: "양자화 파라미터를 획득하기 위한 비디오 복호화 방법 및 장치, 양자화 파라미터를 전송하기 위한 비디오 부호화 방법 및 장치"
   date: "May 2025"
   year: 2025
 - region: domestic
-  no: "103"
+  no: "104"
   number: "10-2799313"
   title: "비디오 복호화 방법 및 장치, 비디오 부호화 방법 및 장치"
   date: "Apr. 2025"
   year: 2025
 - region: domestic
-  no: "102"
+  no: "103"
   number: "10-2793238"
   title: "영상 부호화 방법 및 장치, 영상 복호화 방법 및 장치"
   date: "Apr. 2025"
   year: 2025
 - region: domestic
-  no: "101"
+  no: "102"
   number: "10-2791196"
   title: "영상 부호화 방법 및 장치, 영상 복호화 방법 및 장치"
   date: "Mar. 2025"
   year: 2025
 - region: domestic
-  no: "100"
+  no: "101"
   number: "10-2779721"
   title: "적응적인 순서로 결정되는 블록을 이용하여 영상을 부호화 또는 복호화하는 방법 및 장치"
   date: "Mar. 2025"
   year: 2025
 - region: domestic
-  no: "099"
+  no: "100"
   number: "10-2779720"
   title: "영상 부호화 방법 및 장치, 영상 복호화 방법 및 장치"
   date: "Mar. 2025"
   year: 2025
 - region: domestic
-  no: "098"
+  no: "099"
   number: "10-2777284"
   title: "움직임 정보의 부호화 및 복호화 방법, 및 움직임 정보의 부호화 및 복호화 장치"
   date: "Feb. 2025"
   year: 2025
 - region: domestic
-  no: "097"
+  no: "098"
   number: "10-2776448"
   title: "주변 움직임 정보를 이용하여 움직임 정보를 부호화 및 복호화하는 장치, 및 방법"
   date: "Feb. 2025"
   year: 2025
 - region: domestic
-  no: "096"
+  no: "097"
   number: "10-2772307"
   title: "비디오 복호화 방법 및 장치, 비디오 부호화 방법 및 장치"
   date: "Feb. 2025"
   year: 2025
 - region: domestic
-  no: "095"
+  no: "096"
   number: "10-2770887"
   title: "영상 부호화 방법 및 장치, 영상 복호화 방법 및 장치"
   date: "Feb. 2025"
   year: 2025
 - region: domestic
-  no: "094"
+  no: "095"
   number: "10-2759159"
   title: "비디오 복호화 방법 및 장치, 비디오 부호화 방법 및 장치"
   date: "Jan. 2025"
   year: 2025
 - region: domestic
-  no: "093"
+  no: "094"
   number: "10-2757492"
   title: "블록 형태별로 블록 크기가 설정되는 비디오 부호화 방법 및 장치, 비디오 복호화 방법 및 장치"
   date: "Jan. 2025"
   year: 2025
 - region: domestic
-  no: "092"
+  no: "093"
   number: "10-2755299"
   title: "부호화 방법 및 그 장치, 복호화 방법 및 그 장치"
   date: "Jan. 2025"
   year: 2025
 - region: domestic
-  no: "091"
+  no: "092"
   number: "10-2748211"
   title: "작은 크기의 인트라 블록을 방지하기 위한 비디오 부호화 방법 및 장치, 비디오 복호화 방법 및 장치"
   date: "Dec. 2024"
   year: 2024
 - region: domestic
-  no: "090"
+  no: "091"
   number: "10-2742780"
   title: "계수 레벨의 엔트로피 부호화 방법 및 장치, 엔트로피 복호화 방법 및 장치"
   date: "Dec. 2024"
   year: 2024
 - region: domestic
-  no: "089"
+  no: "090"
   number: "10-2734953"
   title: "타일 및 슬라이스를 이용하는 비디오 부호화 방법 및 복호화 방법, 및 타일 및 슬라이스를 이용하는 비디오 부호화 장치 및 복호화 장치"
   date: "Nov. 2024"
   year: 2024
 - region: domestic
-  no: "088"
+  no: "089"
   number: "10-2728803"
   title: "양방향 예측을 이용한 영상의 부호화 및 복호화 방법, 및 영상의 부호화 및 복호화 장치"
   date: "Nov. 2024"
   year: 2024
 - region: domestic
-  no: "087"
+  no: "088"
   number: "10-2712746"
   title: "비디오 복호화 방법 및 장치, 비디오 부호화 방법 및 장치"
   date: "Sep. 2024"
   year: 2024
 - region: domestic
-  no: "086"
+  no: "087"
   number: "10-2709176"
   title: "영상 부호화 방법 및 장치, 영상 복호화 방법 및 장치"
   date: "Sep. 2024"
   year: 2024
 - region: domestic
-  no: "085"
+  no: "086"
   number: "10-2699070"
   title: "부호화 방법 및 그 장치, 복호화 방법 및 그 장치"
   date: "Aug. 2024"
   year: 2024
 - region: domestic
-  no: "084"
+  no: "085"
   number: "10-2696486"
   title: "타일 및 슬라이스를 이용하는 비디오 부호화 방법 및 복호화 방법, 및 타일 및 슬라이스를 이용하는 비디오 부호화 장치 및 복호화 장치"
   date: "Aug. 2024"
   year: 2024
 - region: domestic
-  no: "083"
+  no: "084"
   number: "10-2687291"
   title: "계수 레벨의 엔트로피 부호화 방법 및 장치, 엔트로피 복호화 방법 및 장치"
   date: "Jul. 2024"
   year: 2024
 - region: domestic
-  no: "082"
+  no: "083"
   number: "10-2677426"
   title: "움직임 벡터의 부호화 장치 및 방법, 및 움직임 벡터의 복호화 장치 및 방법"
   date: "Jun. 2024"
   year: 2024
 - region: domestic
-  no: "081"
+  no: "082"
   number: "10-2673736"
   title: "툴 세트를 이용하는 영상 복호화 장치 및 이에 의한 영상 복호화 방법, 및 영상 부호화 장치 및 이에 의한 영상 부호화 방법"
   date: "Jun. 2024"
   year: 2024
 - region: domestic
-  no: "080"
+  no: "081"
   number: "10-2672758"
   title: "툴 세트를 이용하는 영상 복호화 장치 및 이에 의한 영상 복호화 방법, 및 영상 부호화 장치 및 이에 의한 영상 부호화 방법"
   date: "May 2024"
   year: 2024
 - region: domestic
-  no: "079"
+  no: "080"
   number: "10-2665187"
   title: "영상 부호화 방법 및 장치, 영상 복호화 방법 및 장치"
   date: "May 2024"
   year: 2024
 - region: domestic
-  no: "078"
+  no: "079"
   number: "10-2660094"
   title: "적응적인 순서로 결정되는 블록을 이용하여 영상을 부호화 또는 복호화하는 방법 및 장치"
   date: "Apr. 2024"
   year: 2024
 - region: domestic
-  no: "077"
+  no: "078"
   number: "10-2658887"
   title: "움직임 벡터 차분값을 이용한 비디오 부호화 및 복호화 방법, 및 움직임 정보의 부호화 및 복호화 장치"
   date: "Apr. 2024"
   year: 2024
 - region: domestic
-  no: "076"
+  no: "077"
   number: "10-2658361"
   title: "부호화 방법 및 그 장치, 복호화 방법 및 그 장치"
   date: "Apr. 2024"
   year: 2024
 - region: domestic
-  no: "075"
+  no: "076"
   number: "10-2657549"
   title: "양자화 파라미터를 획득하기 위한 비디오 복호화 방법 및 장치, 양자화 파라미터를 전송하기 위한 비디오 부호화 방법 및 장치"
   date: "Apr. 2024"
   year: 2024
 - region: domestic
-  no: "074"
+  no: "075"
   number: "10-2657548"
   title: "부호화 방법 및 그 장치, 복호화 방법 및 그 장치"
   date: "Apr. 2024"
   year: 2024
 - region: domestic
-  no: "073"
+  no: "074"
   number: "10-2654122"
   title: "비디오 복호화 방법 및 장치, 비디오 부호화 방법 및 장치"
   date: "Mar. 2024"
   year: 2024
 - region: domestic
-  no: "072"
+  no: "073"
   number: "10-2648308"
   title: "계수 레벨의 엔트로피 부호화 방법 및 장치, 엔트로피 복호화 방법 및 장치"
   date: "Mar. 2024"
   year: 2024
 - region: domestic
-  no: "071"
+  no: "072"
   number: "10-2633784"
   title: "영상 부호화 방법 및 장치, 영상 복호화 방법 및 장치"
   date: "Jan. 2024"
   year: 2024
 - region: domestic
-  no: "070"
+  no: "071"
   number: "10-2628127"
   title: "특징량맵에 대한 영상 신호를 처리하기 위한 방법 및 이를 지원하는 장치"
   date: "Jan. 2024"
   year: 2024
 - region: domestic
-  no: "069"
+  no: "070"
   number: "10-2625144"
   title: "다중 코어 변환에 의한 비디오 복호화 방법 및 장치, 다중 코어 변환에 의한 비디오 부호화 방법 및 장치"
   date: "Jan. 2024"
   year: 2024
 - region: domestic
-  no: "068"
+  no: "069"
   number: "10-2617359"
   title: "비디오 부호화 방법 및 장치, 비디오 복호화 방법 및 장치"
   date: "Dec. 2023"
   year: 2023
 - region: domestic
-  no: "067"
+  no: "068"
   number: "10-2615093"
   title: "작은 크기의 인트라 블록을 방지하기 위한 비디오 부호화 방법 및 장치, 비디오 복호화 방법 및 장치"
   date: "Dec. 2023"
   year: 2023
 - region: domestic
-  no: "066"
+  no: "067"
   number: "10-2606290"
   title: "영상 부호화 방법 및 장치, 영상 복호화 방법 및 장치"
   date: "Nov. 2023"
   year: 2023
 - region: domestic
-  no: "065"
+  no: "066"
   number: "10-2584502"
   title: "영상의 부호화 및 복호화를 위한 영상의 분할 방법 및 장치"
   date: "Sep. 2023"
   year: 2023
 - region: domestic
-  no: "064"
+  no: "065"
   number: "10-2570564"
   title: "적응적인 순서로 결정되는 블록을 이용하여 영상을 부호화 또는 복호화하는 방법 및 장치"
   date: "Aug. 2023"
   year: 2023
 - region: domestic
-  no: "063"
+  no: "064"
   number: "10-2553148"
   title: "블록 형태별로 블록 크기가 설정되는 비디오 부호화 방법 및 장치, 비디오 복호화 방법 및 장치"
   date: "Jul. 2023"
   year: 2023
 - region: domestic
-  no: "062"
+  no: "063"
   number: "10-2552290"
   title: "부호화 방법 및 그 장치, 복호화 방법 및 그 장치"
   date: "Jul. 2023"
   year: 2023
 - region: domestic
-  no: "061"
+  no: "062"
   number: "10-2551361"
   title: "부호화 방법 및 그 장치, 복호화 방법 및 그 장치"
   date: "Jun. 2023"
   year: 2023
 - region: domestic
-  no: "060"
+  no: "061"
   number: "10-2547938"
   title: "타일 및 슬라이스를 이용하는 비디오 부호화 방법 및 복호화 방법, 및 타일 및 슬라이스를 이용하는 비디오 부호화 장치 및 복호화 장치"
   date: "Jun. 2023"
   year: 2023
 - region: domestic
-  no: "059"
+  no: "060"
   number: "10-2546695"
   title: "주변 움직임 정보를 이용하여 움직임 정보를 부호화 및 복호화하는 장치, 및 방법"
   date: "Jun. 2023"
   year: 2023
 - region: domestic
-  no: "058"
+  no: "059"
   number: "10-2546694"
   title: "영상 부호화 방법 및 장치, 영상 복호화 방법 및 장치"
   date: "Jun. 2023"
   year: 2023
 - region: domestic
-  no: "057"
+  no: "058"
   number: "10-2499384"
   title: "영상 부호화 방법 및 장치, 영상 복호화 방법 및 장치"
   date: "Feb. 2023"
   year: 2023
 - region: domestic
-  no: "056"
+  no: "057"
   number: "10-2499383"
   title: "영상 부호화 방법 및 장치, 영상 복호화 방법 및 장치"
   date: "Feb. 2023"
   year: 2023
 - region: domestic
-  no: "055"
+  no: "056"
   number: "10-2496622"
   title: "부호화 방법 및 그 장치, 복호화 방법 및 그 장치"
   date: "Feb. 2023"
   year: 2023
 - region: domestic
-  no: "054"
+  no: "055"
   number: "10-2493125"
   title: "툴 세트를 이용하는 영상 복호화 장치 및 이에 의한 영상 복호화 방법, 및 영상 부호화 장치 및 이에 의한 영상 부호화 방법"
   date: "Jan. 2023"
   year: 2023
 - region: domestic
-  no: "053"
+  no: "054"
   number: "10-2492522"
   title: "툴 세트를 이용하는 영상 복호화 장치 및 이에 의한 영상 복호화 방법, 및 영상 부호화 장치 및 이에 의한 영상 부호화 방법"
   date: "Jan. 2023"
   year: 2023
 - region: domestic
-  no: "052"
+  no: "053"
   number: "10-2482893"
   title: "비디오 복호화 방법 및 장치, 비디오 부호화 방법 및 장치"
   date: "Dec. 2022"
   year: 2022
 - region: domestic
-  no: "051"
+  no: "052"
   number: "10-2479494"
   title: "부호화 방법 및 그 장치, 복호화 방법 및 그 장치"
   date: "Dec. 2022"
   year: 2022
 - region: domestic
-  no: "050"
+  no: "051"
   number: "10-2474249"
   title: "적응적인 순서로 결정되는 블록을 이용하여 영상을 부호화 또는 복호화하는 방법 및 장치"
   date: "Nov. 2022"
   year: 2022
 - region: domestic
-  no: "049"
+  no: "050"
   number: "10-2464910"
   title: "크로마 성분을 예측하는 비디오 부호화 및 복호화 방법, 및 크로마 성분을 예측하는 비디오 부호화 및 복호화 장치"
   date: "Nov. 2022"
   year: 2022
 - region: domestic
-  no: "048"
+  no: "049"
   number: "10-2444294"
   title: "부호화 방법 및 그 장치, 복호화 방법 및 그 장치"
   date: "Sep. 2022"
   year: 2022
 - region: domestic
-  no: "047"
+  no: "048"
   number: "10-2427330"
   title: "주변 움직임 정보를 이용하여 움직임 정보를 부호화 및 복호화하는 장치, 및 방법"
   date: "Jul. 2022"
   year: 2022
 - region: domestic
-  no: "046"
+  no: "047"
   number: "10-2427329"
   title: "주변 움직임 정보를 이용하여 움직임 정보를 부호화 및 복호화하는 장치, 및 방법"
   date: "Jul. 2022"
   year: 2022
 - region: domestic
-  no: "045"
+  no: "046"
   number: "10-2416440"
   title: "영상 부호화 방법 및 장치, 영상 복호화 방법 및 장치"
   date: "Jun. 2022"
   year: 2022
 - region: domestic
-  no: "044"
+  no: "045"
   number: "10-2412123"
   title: "영상 부호화 방법 및 장치, 영상 복호화 방법 및 장치"
   date: "Jun. 2022"
   year: 2022
 - region: domestic
-  no: "043"
+  no: "044"
   number: "10-2389869"
   title: "다중 코어 변환에 의한 비디오 복호화 방법 및 장치, 다중 코어 변환에 의한 비디오 부호화 방법 및 장치"
   date: "Apr. 2022"
   year: 2022
 - region: domestic
-  no: "042"
+  no: "043"
   number: "10-2376389"
   title: "비디오 복호화 방법 및 장치, 비디오 부호화 방법 및 장치"
   date: "Mar. 2022"
   year: 2022
 - region: domestic
-  no: "041"
+  no: "042"
   number: "10-2370375"
   title: "적응적인 순서로 결정되는 블록을 이용하여 영상을 부호화 또는 복호화하는 방법 및 장치"
   date: "Feb. 2022"
   year: 2022
 - region: domestic
-  no: "040"
+  no: "041"
   number: "10-2368623"
   title: "비디오 복호화 방법 및 장치, 비디오 부호화 방법 및 장치"
   date: "Feb. 2022"
   year: 2022
 - region: domestic
-  no: "039"
+  no: "040"
   number: "10-2368622"
   title: "비디오 복호화 방법 및 장치, 비디오 부호화 방법 및 장치"
   date: "Feb. 2022"
   year: 2022
 - region: domestic
-  no: "038"
+  no: "039"
   number: "10-2368621"
   title: "비디오 복호화 방법 및 장치, 비디오 부호화 방법 및 장치"
   date: "Feb. 2022"
   year: 2022
 - region: domestic
-  no: "037"
+  no: "038"
   number: "10-2368620"
   title: "비디오 복호화 방법 및 장치, 비디오 부호화 방법 및 장치"
   date: "Feb. 2022"
   year: 2022
 - region: domestic
-  no: "036"
+  no: "037"
   number: "10-2366765"
   title: "영상 부호화 방법 및 장치, 영상 복호화 방법 및 장치"
   date: "Feb. 2022"
   year: 2022
 - region: domestic
-  no: "035"
+  no: "036"
   number: "10-2366262"
   title: "영상 부호화 방법 및 장치, 영상 복호화 방법 및 장치"
   date: "Feb. 2022"
   year: 2022
 - region: domestic
-  no: "034"
+  no: "035"
   number: "10-2355792"
   title: "비디오 복호화 방법 및 장치, 비디오 부호화 방법 및 장치"
   date: "Jan. 2022"
   year: 2022
 - region: domestic
-  no: "033"
+  no: "034"
   number: "10-2349456"
   title: "계수 레벨의 엔트로피 부호화 방법 및 장치, 엔트로피 복호화 방법 및 장치"
   date: "Jan. 2022"
   year: 2022
 - region: domestic
-  no: "032"
+  no: "033"
   number: "10-2345660"
   title: "비디오 복호화 방법 및 장치, 그 부호화 방법 및 장치"
   date: "Dec. 2021"
   year: 2021
 - region: domestic
-  no: "031"
+  no: "032"
   number: "10-2341858"
   title: "영상 부호화 방법 및 장치, 영상 복호화 방법 및 장치"
   date: "Dec. 2021"
   year: 2021
 - region: domestic
-  no: "030"
+  no: "031"
   number: "10-2332529"
   title: "주변 움직임 정보를 이용하여 움직임 정보를 부호화 및 복호화하는 장치, 및 방법"
   date: "Nov. 2021"
   year: 2021
 - region: domestic
-  no: "029"
+  no: "030"
   number: "10-2332528"
   title: "움직임 벡터 차분값을 이용한 비디오 부호화 및 복호화 방법, 및 움직임 정보의 부호화 및 복호화 장치"
   date: "Nov. 2021"
   year: 2021
 - region: domestic
-  no: "028"
+  no: "029"
   number: "10-2330704"
   title: "비디오 복호화 방법 및 장치, 비디오 부호화 방법 및 장치"
   date: "Nov. 2021"
   year: 2021
 - region: domestic
-  no: "027"
+  no: "028"
   number: "10-2329129"
   title: "샘플값 보상을 위한 영상 부호화 방법과 그 장치, 및 샘플값 보상을 위한 영상 복호화 방법과 그 장치"
   date: "Nov. 2021"
   year: 2021
 - region: domestic
-  no: "026"
+  no: "027"
   number: "10-2311029"
   title: "다중 코어 변환에 의한 비디오 복호화 방법 및 장치, 다중 코어 변환에 의한 비디오 부호화 방법 및 장치"
   date: "Oct. 2021"
   year: 2021
 - region: domestic
-  no: "025"
+  no: "026"
   number: "10-2304703"
   title: "양자화 파라미터를 획득하기 위한 비디오 복호화 방법 및 장치, 양자화 파라미터를 전송하기 위한 비디오 부호화 방법 및 장치"
   date: "Sep. 2021"
   year: 2021
 - region: domestic
-  no: "024"
+  no: "025"
   number: "10-2297479"
   title: "움직임 벡터의 부호화 장치 및 방법, 및 움직임 벡터의 복호화 장치 및 방법"
   date: "Aug. 2021"
   year: 2021
 - region: domestic
-  no: "023"
+  no: "024"
   number: "10-2292620"
   title: "움직임 정보의 부호화 및 복호화 방법, 및 움직임 정보의 부호화 및 복호화 장치"
   date: "Aug. 2021"
   year: 2021
 - region: domestic
-  no: "022"
+  no: "023"
   number: "10-2281281"
   title: "비디오 복호화 방법 및 장치, 비디오 부호화 방법 및 장치"
   date: "Jul. 2021"
   year: 2021
 - region: domestic
-  no: "021"
+  no: "022"
   number: "10-2269036"
   title: "부호화 방법 및 그 장치, 복호화 방법 및 그 장치"
   date: "Jun. 2021"
   year: 2021
 - region: domestic
-  no: "020"
+  no: "021"
   number: "10-2268089"
   title: "비디오 복호화 방법 및 장치, 비디오 부호화 방법 및 장치"
   date: "Jun. 2021"
   year: 2021
 - region: domestic
-  no: "019"
+  no: "020"
   number: "10-2264680"
   title: "영상을 부호화/복호화 하는 방법 및 그 장치"
   date: "Jun. 2021"
   year: 2021
 - region: domestic
-  no: "018"
+  no: "019"
   number: "10-2252323"
   title: "비디오 부호화 방법 및 장치, 비디오 복호화 방법 및 장치"
   date: "May 2021"
   year: 2021
 - region: domestic
-  no: "017"
+  no: "018"
   number: "10-2247665"
   title: "비디오 부호화 방법 및 장치, 비디오 복호화 방법 및 장치"
   date: "Apr. 2021"
   year: 2021
 - region: domestic
-  no: "016"
+  no: "017"
   number: "10-2247664"
   title: "영상의 부호화 및 복호화를 위한 영상의 분할 방법 및 장치"
   date: "Apr. 2021"
   year: 2021
 - region: domestic
-  no: "015"
+  no: "016"
   number: "10-2230265"
   title: "주변 움직임 정보를 이용하여 움직임 정보를 부호화 및 복호화하는 장치, 및 방법"
   date: "Mar. 2021"
   year: 2021
 - region: domestic
-  no: "014"
+  no: "015"
   number: "10-2222480"
   title: "영상 부호화 방법 및 장치, 영상 복호화 방법 및 장치"
   date: "Feb. 2021"
   year: 2021
 - region: domestic
-  no: "013"
+  no: "014"
   number: "10-2220230"
   title: "주변 움직임 정보를 이용하여 움직임 정보를 부호화 및 복호화하는 장치, 및 방법"
   date: "Feb. 2021"
   year: 2021
 - region: domestic
-  no: "012"
+  no: "013"
   number: "10-2213901"
   title: "블록 형태별로 블록 크기가 설정되는 비디오 부호화 방법 및 장치, 비디오 복호화 방법 및 장치"
   date: "Feb. 2021"
   year: 2021
 - region: domestic
-  no: "011"
+  no: "012"
   number: "10-2211000"
   title: "비디오 복호화 방법 및 장치, 비디오 부호화 방법 및 장치"
   date: "Jan. 2021"
   year: 2021
 - region: domestic
-  no: "010"
+  no: "011"
   number: "10-2186463"
   title: "부호화 방법 및 그 장치, 복호화 방법 및 그 장치"
   date: "Nov. 2020"
   year: 2020
 - region: domestic
-  no: "009"
+  no: "010"
   number: "10-1619306"
   title: "부호화/복호화 장치 및 그 방법과 이를 구현하기 위한 프로그램이 기록된 기록매체"
   date: "May 2016"
   year: 2016
 - region: domestic
-  no: "008"
+  no: "009"
   number: "10-1436575"
   title: "복호화 장치 및 이산여현역변환 처리 방법"
   date: "Aug. 2014"
   year: 2014
 - region: domestic
-  no: "007"
+  no: "008"
   number: "10-1337990"
   title: "부호화 장치 및 부호화 유닛 레벨의 적응적 루프 필터 적용 여부 결정 방법"
   date: "Dec. 2013"
   year: 2013
 - region: domestic
-  no: "006"
+  no: "007"
   number: "10-1337345"
   title: "부호화기 및 서브펠 움직임 추정 생략 방법"
   date: "Nov. 2013"
   year: 2013
 - region: domestic
-  no: "005"
+  no: "006"
   number: "10-1307431"
   title: "부호화 장치 및 프레임 기반 적응적 루프 필터의 사용 여부 결정 방법"
   date: "Sep. 2013"
   year: 2013
 - region: domestic
-  no: "004"
+  no: "005"
   number: "10-1305093"
   title: "변환 단위의 크기 결정 방법 및 그 부호화 장치"
   date: "Sep. 2013"
   year: 2013
 - region: domestic
-  no: "003"
+  no: "004"
   number: "10-1252043"
   title: "통합 모듈을 구비한 복호화 장치 및 복호화 처리 방법"
   date: "Apr. 2013"
   year: 2013
+- region: domestic
+  no: "003"
+  number: "10-1199861"
+  title: "부호화/복호화 장치 및 그 방법과 이를 구현하기 위한 프로그램이 기록된 기록매체"
+  date: "Nov. 2012"
+  year: 2012
 - region: domestic
   no: "002"
   number: "10-0991138"
