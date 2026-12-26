@@ -79,6 +79,7 @@ en:
     prof_line: "Assistant Professor, Department of Electronic Engineering, Kyung Hee University"
     prof_facts: ["Lead editor of the MPEG-5 Part 1 Essential Video Coding standard", "ISO and IEC Excellence Award, 2022", "Samsung Research, 2014–2021"]
     students: "Students"
+    play: "Play video"
     all_people: "All members"
     results_lead: "Papers, patents and standard contributions in one list. Filter by type or year, or search by title, author or number."
     all: "All"
@@ -194,6 +195,7 @@ ko:
     prof_line: "경희대학교 전자공학과 조교수"
     prof_facts: ["MPEG-5 Part 1 Essential Video Coding 표준 대표 에디터", "ISO·IEC Excellence Award 수상 (2022)", "삼성리서치 재직 (2014–2021)"]
     students: "학생"
+    play: "영상 재생"
     all_people: "전체 구성원 보기"
     results_lead: "논문, 특허, 표준 기고서를 한 목록에 모았습니다. 종류와 연도로 좁히거나 제목, 저자, 번호로 검색하세요."
     all: "전체"

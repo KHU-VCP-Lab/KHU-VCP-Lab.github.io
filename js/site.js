@@ -74,6 +74,24 @@
     all('.area video').forEach(function (v) { seen.observe(v); });
   }
 
+  // YouTube: swap the still for the player on click. YouTube refuses players on pages
+  // opened from disk, so there the link simply opens youtube.com.
+  function videos() {
+    all('[data-yt]').forEach(function (a) {
+      var img = $('img', a); img.addEventListener('error', function () { img.remove(); });
+      if (!/^https?:$/.test(location.protocol)) return;
+      a.addEventListener('click', function (e) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+        e.preventDefault();
+        var f = document.createElement('iframe');
+        f.src = 'https://www.youtube-nocookie.com/embed/' + a.dataset.yt + '?autoplay=1&rel=0&playsinline=1';
+        f.title = a.getAttribute('aria-label'); f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        f.allowFullscreen = true; f.referrerPolicy = 'strict-origin-when-cross-origin';
+        a.replaceWith(f); f.focus();
+      });
+    });
+  }
+
   // People page: the professor and student tabs follow the address (#professor, #students).
   function tabs() {
     var links = all('[data-tab]'); if (!links.length) return;
@@ -85,5 +103,5 @@
     addEventListener('hashchange', fromHash); fromHash();
   }
 
-  tips(); results(); demos(); tabs();
+  tips(); results(); demos(); tabs(); videos();
 })();
