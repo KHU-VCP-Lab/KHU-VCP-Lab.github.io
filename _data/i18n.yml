@@ -157,7 +157,7 @@ ko:
     contact: "문의"
   # Draft B
   b:
-    nav: {research: 연구, members: 구성원, projects: 연구 과제, results: 연구실적, news: 소식, openings: 학생 모집}
+    nav: {research: 연구분야, members: 구성원, projects: 연구 과제, results: 연구실적, news: 소식, openings: 학생 모집}
     lead: "국제 표준과 연계된 비디오, 영상, 미디어 기술을 연구합니다."
     search: "논문, 특허, 표준 기고서 검색"
     search_btn: "검색"
