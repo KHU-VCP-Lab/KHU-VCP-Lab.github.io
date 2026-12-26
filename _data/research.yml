@@ -1,0 +1,66 @@
+# Research introduction page (/research/ and /ko/research/).
+# Each area uses videos/research/<id>.mp4 and the still images/research/<id>.jpg.
+
+- id: signal-processing
+  title: "Signal Processing-Based Video and Image Compression"
+  title_ko: "신호처리 기반 영상·이미지 압축"
+  text: "Neighboring pixels and consecutive frames look very much alike. We study prediction, transform and quantization methods that remove this redundancy, cutting data while preserving quality."
+  text_ko: "영상은 이웃한 화소끼리, 그리고 앞뒤 화면끼리 매우 비슷합니다. 이 중복을 예측과 변환, 양자화로 덜어 내어 화질은 지키고 데이터는 줄이는 기술을 연구합니다."
+  topics:
+    - "Intra and inter prediction"
+    - "Block partitioning, transform and quantization"
+    - "Low-complexity coding and parallel processing"
+  topics_ko:
+    - "화면 내·화면 간 예측"
+    - "블록 분할과 변환, 양자화"
+    - "저복잡도 부호화와 병렬 처리"
+  caption: "Footage shot in 4K is split into blocks, predicted from motion, transformed and quantized, then reconstructed. Computed with a simple codec written for this demo."
+  caption_ko: "4K로 촬영한 영상을 블록으로 나누고, 움직임을 예측하고, 변환·양자화한 뒤 복원하는 과정입니다. 원리를 보여 주려고 만든 간단한 부호화기의 계산 결과입니다."
+
+- id: ai-compression
+  title: "AI-Based Video and Image Compression"
+  title_ko: "인공지능 기반 영상·이미지 압축"
+  text: "Instead of relying only on hand-designed rules, neural networks learn compact representations from data. We work on neural filters inside conventional codecs and on neural coding tools for next-generation standards."
+  text_ko: "사람이 설계한 규칙 대신, 신경망이 데이터에서 직접 효율적인 표현을 학습하게 합니다. 기존 코덱 안에 신경망 필터를 결합하는 방법과 차세대 표준을 위한 신경망 부호화 도구를 함께 연구합니다."
+  topics:
+    - "Neural in-loop filters"
+    - "Neural post-filters"
+    - "Learned image and video compression"
+  topics_ko:
+    - "신경망 기반 인루프 필터"
+    - "신경망 기반 후처리 필터"
+    - "학습 기반 이미지·비디오 압축"
+  caption: "A small network learns to represent frames with little data. It is an illustrative model trained on the clip shown; the early frames are blurry because training has only just begun."
+  caption_ko: "작은 신경망이 학습을 거치며 화면을 적은 데이터로 표현하는 법을 익히는 과정입니다. 보이는 영상으로 직접 학습한 설명용 소형 모델이며, 앞부분이 흐린 것은 아직 학습이 덜 된 단계이기 때문입니다."
+
+- id: enhancement-vision
+  title: "Video and Image Enhancement and Computer Vision"
+  title_ko: "영상·이미지 개선 및 컴퓨터 비전"
+  text: "We restore video degraded by compression or low resolution, and analyze the motion and objects in it. Applications range from enhancing compressed video to medical image analysis."
+  text_ko: "압축이나 낮은 해상도로 손상된 영상을 더 선명하게 되살리고, 영상 속 움직임과 물체를 이해하는 기술을 연구합니다. 압축 영상 화질 개선부터 의료 영상 분석까지 응용 범위를 넓히고 있습니다."
+  topics:
+    - "Compressed-video enhancement and super-resolution"
+    - "Object detection"
+    - "Medical image analysis"
+  topics_ko:
+    - "압축 영상 화질 개선과 초해상도"
+    - "객체 검출"
+    - "의료 영상 분석"
+  caption: "A clip reduced to 640×360 on purpose is restored to Full HD by a network and compared with simple enlargement. Motion is then tracked and the buildings are segmented on the original clip. The network was trained on other frames of the same clip; the building regions were marked once and carried along with the motion."
+  caption_ko: "일부러 작게 줄인 영상(640×360)을 신경망으로 Full HD로 복원해 단순 확대와 비교하고, 이어서 원본 영상에서 움직임을 추적하고 건물을 분리합니다. 복원 모델은 같은 영상의 다른 프레임으로 학습했고, 건물 영역은 한 장면에서 한 번 지정한 뒤 움직임을 따라 이어 붙였습니다."
+
+- id: standards
+  title: "International Multimedia Standards"
+  title_ko: "국제 표준 멀티미디어 기술"
+  text: "For research to reach devices worldwide, it has to become a standard. We propose and verify technologies in ISO/IEC MPEG and JVET, and work with industry toward the next generation of video standards."
+  text_ko: "연구 결과가 전 세계 기기에서 쓰이려면 국제 표준이 되어야 합니다. ISO/IEC MPEG과 ITU‑T가 함께하는 JVET 등에서 기술을 제안하고 검증하며, 산업체와 협력해 차세대 비디오 표준을 준비합니다."
+  topics:
+    - "JVET neural network-based and next-generation video coding"
+    - "MPEG-5 Essential Video Coding (EVC)"
+    - "Standard contributions and cross-checks"
+  topics_ko:
+    - "JVET 신경망 비디오 코딩과 차세대 압축 기술"
+    - "MPEG-5 Essential Video Coding (EVC)"
+    - "표준화 기고서 제안과 교차 검증"
+  caption: "How each generation of standards improves quality at the same data rate. The clips are compressed very strongly on purpose so the difference is visible. Measured on one clip with publicly available encoders; results vary with content and settings."
+  caption_ko: "표준이 발전하면서 같은 데이터로 얼마나 더 좋은 화질을 얻는지 비교합니다. 차이가 잘 보이도록 일부러 아주 강하게 압축했습니다. 영상 한 편을 공개 부호화기로 압축해 직접 측정한 값이며, 영상과 설정에 따라 달라집니다."

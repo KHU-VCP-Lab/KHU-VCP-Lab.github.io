@@ -14,7 +14,7 @@
     <div class="collapse navbar-collapse" id="navbarNav">
       <ul class="navbar-nav ms-auto">
         <li class="nav-item"><a class="nav-link" href="{{ root | append: '/' | relative_url }}">{{ t.nav.home }}</a></li>
-        {% assign nav_pages = "professor,members,projects,publications,patents,standardization,media,album,openings" | split: "," %}
+        {% assign nav_pages = "professor,members,research,projects,publications,patents,standardization,media,album,openings" | split: "," %}
         {% for p in nav_pages %}
         <li class="nav-item"><a class="nav-link" href="{{ root | append: '/' | append: p | append: '/' | relative_url }}">{{ t.nav[p] }}</a></li>
         {% endfor %}

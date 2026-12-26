@@ -1,0 +1,41 @@
+{% assign lang = page.lang | default: 'en' %}{% assign t = site.data.i18n[lang] %}
+<div class="page-header">
+  <div class="container">
+    <h1>{{ t.research }}</h1>
+    <p class="research-lead">{{ t.research_intro }}</p>
+  </div>
+</div>
+
+<div class="content-section">
+  <div class="container">
+    {% for area in site.data.research %}
+    {% if lang == 'ko' %}{% assign title = area.title_ko | default: area.title %}{% assign text = area.text_ko | default: area.text %}{% assign topics = area.topics_ko | default: area.topics %}{% assign caption = area.caption_ko | default: area.caption %}{% else %}{% assign title = area.title %}{% assign text = area.text %}{% assign topics = area.topics %}{% assign caption = area.caption %}{% endif %}
+    <section class="research-area" id="{{ area.id }}">
+      <h2>{{ title }}</h2>
+      <div class="research-text">
+        <p>{{ text }}</p>
+        <ul>
+          {% for topic in topics %}
+          <li>{{ topic }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+      <video class="research-video" controls muted loop playsinline preload="none" width="1920" height="1080" aria-label="{{ t.demo }}: {{ title }}" poster="{{ '/images/research/' | append: area.id | append: '.jpg' | relative_url }}" src="{{ '/videos/research/' | append: area.id | append: '.mp4' | relative_url }}"></video>
+      <p class="research-caption"><strong>{{ t.demo }}</strong> {{ caption }}</p>
+    </section>
+    {% endfor %}
+    <p class="research-caption">{{ t.demo_note }} {{ t.demo_source }} <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  </div>
+</div>
+
+<script>
+  // Load and play each demo only while it is on screen.
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var seen = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.play().catch(function () {}); } else { e.target.pause(); }
+      });
+    }, { threshold: 0.35 });
+    document.querySelectorAll('.research-video').forEach(function (v) { seen.observe(v); });
+  }
+</script>
