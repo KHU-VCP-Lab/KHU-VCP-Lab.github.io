@@ -89,8 +89,7 @@ footer{background:var(--ink);color:#d9d8ee;display:grid;grid-template-columns:1f
 .types i{margin-right:5px}
 .yr{grid-template-columns:minmax(0,1fr)}.yr li{grid-template-columns:minmax(0,1fr);gap:2px}
 .projects{grid-template-columns:minmax(0,1fr)}.projects li{grid-template-columns:84px minmax(0,1fr);gap:16px}.now li{padding:18px}.now .mark{height:68px;padding:8px}.now h3{font-size:18px}
-.profile{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start;padding-top:20px}.profile img{width:100%}.profile h2{font-size:clamp(30px,3.8vw,44px)}.role{font-size:19px;color:var(--mute);margin:8px 0 18px}.profile .plain{margin-top:20px}.profile .plain li{padding:10px 0}.profile .plain strong{display:inline}
-.cv{padding-top:0}.cv .row{display:grid;grid-template-columns:320px minmax(0,1fr);gap:12px 40px;padding-block:28px;border-top:2px solid var(--ink)}.cv h2{font-size:25px}.cv li{padding:5px 0}
+.cv .row,.profile{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:420px){html[lang=en] .types button{font-size:14px;padding:0 6px;white-space:normal;line-height:1.2}}
 /* news: past year at a glance */
@@ -98,4 +97,4 @@ footer{background:var(--ink);color:#d9d8ee;display:grid;grid-template-columns:1f
 .digest .news li{grid-template-columns:minmax(0,1fr);gap:0;font-size:15px}.digest article{border-top:1px solid var(--line);padding:14px 0 18px}.digest h3,.clips h2+*{font-size:16px}.clips article h2{font-size:16px;margin:10px 0 4px;letter-spacing:0;line-height:1.4}.clips article a{font-size:14px;margin-right:14px}.clips article img{width:100%;aspect-ratio:16/9;object-fit:cover}
 .events article>div{display:grid;gap:6px;margin-top:10px}.events .n2{grid-template-columns:repeat(2,minmax(0,1fr))}.events .n3{grid-template-columns:repeat(3,minmax(0,1fr))}.events img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 35%;background:#e9f6fc}.events .n1 img{aspect-ratio:16/9}
 @media(max-width:1000px){.digest{grid-template-columns:repeat(2,minmax(0,1fr))}.digest>:first-child{grid-column:1/-1}}
-@media(max-width:700px){.digest{grid-template-columns:minmax(0,1fr)}.events{order:-1}.sub{gap:6px}.sub a{padding:0 12px;font-size:15px}}
+@media(max-width:700px){.digest{grid-template-columns:minmax(0,1fr)}.sub{gap:6px}.sub a{padding:0 12px;font-size:15px}}
