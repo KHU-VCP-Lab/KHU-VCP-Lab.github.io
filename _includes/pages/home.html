@@ -10,7 +10,6 @@
     <a href="{{ root | append: '/research/' | relative_url }}#{{ a.id }}"><img src="{{ '/images/research/' | append: a.id | append: '-card.jpg' | relative_url }}" alt="" width="640" height="320"><div><h3>{{ title }}</h3><ul>{% for x in topics %}<li>{{ x }}</li>{% endfor %}</ul></div></a>
   {%- endfor %}
   </div>
-  <p class="note">{% include demo_note.html %}</p>
 </section>
 
 <section class="band rule">{% include digest.html news=5 media=2 events=3 %}</section>
