@@ -71,5 +71,16 @@
     all('.area video').forEach(function (v) { seen.observe(v); });
   }
 
-  tips(); results(); demos();
+  // People page: the professor and student tabs follow the address (#professor, #students).
+  function tabs() {
+    var links = all('[data-tab]'); if (!links.length) return;
+    function fromHash() {
+      var h = location.hash.slice(1), on = links.some(function (a) { return a.dataset.tab === h; }) ? h : links[0].dataset.tab;
+      links.forEach(function (a) { if (a.dataset.tab === on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+      all('[data-panel]').forEach(function (p) { p.hidden = p.dataset.panel !== on; });
+    }
+    addEventListener('hashchange', fromHash); fromHash();
+  }
+
+  tips(); results(); demos(); tabs();
 })();

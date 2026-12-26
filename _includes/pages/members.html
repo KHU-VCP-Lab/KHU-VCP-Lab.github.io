@@ -1,6 +1,12 @@
-{%- include vars.html -%}
-<div class="band title"><h1>{{ t.b.nav.members }}</h1></div>
-<section class="band sky"><div class="prof big"><img src="{{ '/images/member/Prof.jpg' | relative_url }}" alt="{{ t.b.prof_name }}" width="596" height="640"><div><h2>{{ t.b.prof_name }}</h2><p>{{ t.b.prof_line }}</p><ul>{% for f in t.b.prof_facts %}<li>{{ f }}</li>{% endfor %}</ul><a class="btn" href="{{ root | append: '/professor/' | relative_url }}">{{ t.b.prof_more }}</a></div></div></section>
+{%- include vars.html -%}{%- assign here = root | append: '/members/' | relative_url -%}
+<div class="band title"><h1>{{ t.b.nav.members }}</h1><nav class="sub" aria-label="{{ t.b.nav.members }}"><a href="{{ here }}#professor" data-tab="professor">{{ t.b.prof }}</a><a href="{{ here }}#students" data-tab="students">{{ t.b.students }}</a></nav></div>
+<div data-panel="professor">
+<section class="band sky"><div class="prof big"><img src="{{ '/images/member/Prof.jpg' | relative_url }}" alt="{{ t.b.prof_name }}" width="596" height="640"><div><h2>{{ t.b.prof_name }}</h2><p>{{ t.b.prof_line }}</p><ul>{% for f in t.b.prof_facts %}<li>{{ f }}</li>{% endfor %}</ul><a class="btn" href="mailto:aikiho@khu.ac.kr">aikiho@khu.ac.kr</a></div></div></section>
+<div class="band cv">
+{% if lang == 'ko' %}{% include professor_ko.html %}{% else %}{% include professor_en.html %}{% endif %}
+</div>
+</div>
+<div data-panel="students">
 <section class="band">
   <h2>{{ t.roles['Ph.D. Student'] | default: 'Ph.D. students' }}</h2>{% include people.html role='Ph.D. Student' %}
   <h2>{{ t.roles['M.S. Student'] | default: 'M.S. students' }}</h2>{% include people.html role='M.S. Student' %}
@@ -10,3 +16,4 @@
   <div><h2>{{ t.undergrad_alumni }}</h2>
   <ul class="plain">{% assign list = site.data.team | where: 'role', 'Undergraduate Research Assistant Alumni' %}{% for m in list %}<li><strong>{{ m.name }}</strong><span>{% if lang == 'ko' %}{{ m.info_ko | remove: '연구 분야: ' }}{% else %}{{ m.info | remove: 'Research Interest: ' }}{% endif %}</span></li>{% endfor %}</ul></div>
 </section>
+</div>
