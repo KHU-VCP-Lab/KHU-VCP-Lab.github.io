@@ -1,1 +1,5 @@
-<div class="band title"><h1>{{ t.b.nav.news }}</h1><nav class="sub">{% assign subs = 'news,media,album' | split: ',' %}{% for s in subs %}<a href="{{ root | append: '/' | append: s | append: '/' | relative_url }}"{% if include.on == s %} aria-current="page"{% endif %}>{% if s == 'album' %}{{ t.b.album }}{% else %}{{ t[s] }}{% endif %}</a>{% endfor %}</nav></div>
+<div class="band title"><h1>{{ t.b.nav.news }}</h1><nav class="sub" aria-label="{{ t.b.nav.news }}">
+<a href="{{ root | append: '/news/' | relative_url }}"{% if include.on == 'year' %} aria-current="page"{% endif %}>{{ t.b.year1 }}</a>
+<a href="{{ root | append: '/news/all/' | relative_url }}"{% if include.on == 'news' %} aria-current="page"{% endif %}>{{ t.news }}</a>
+<a href="{{ root | append: '/media/' | relative_url }}"{% if include.on == 'media' %} aria-current="page"{% endif %}>{{ t.media }}</a>
+<a href="{{ root | append: '/album/' | relative_url }}"{% if include.on == 'album' %} aria-current="page"{% endif %}>{{ t.b.album }}</a></nav></div>
