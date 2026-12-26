@@ -62,5 +62,14 @@
     addEventListener('hashchange', fromHash); fromHash();
   }
 
-  tips(); results();
+  // Research demos load and play only while they are on screen.
+  function demos() {
+    if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var seen = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) e.target.play().catch(function () {}); else e.target.pause(); });
+    }, { threshold: 0.35 });
+    all('.area video').forEach(function (v) { seen.observe(v); });
+  }
+
+  tips(); results(); demos();
 })();

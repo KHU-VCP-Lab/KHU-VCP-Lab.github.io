@@ -7,5 +7,5 @@
 </section>
 <section class="band rule">
   <div class="head"><h2>{{ t.b.areas }}</h2><a href="{{ root | append: '/research/' | relative_url }}">{{ t.b.more_research }}</a></div>
-  <ul class="plain cols">{% for a in site.data.research %}<li><strong><a href="{{ root | append: '/research/' | relative_url }}#{{ a.id }}">{% if lang == 'ko' %}{{ a.title_ko }}{% else %}{{ a.title }}{% endif %}</a></strong><span>{% if lang == 'ko' %}{{ a.short_ko }}{% else %}{{ a.short }}{% endif %}</span></li>{% endfor %}</ul>
+  <ul class="plain cols">{% for a in site.data.research %}<li><strong><a href="{{ root | append: '/research/' | relative_url }}#{{ a.id }}">{% if lang == 'ko' %}{{ a.title_ko }}{% else %}{{ a.title }}{% endif %}</a></strong><span>{% if lang == 'ko' %}{{ a.topics_ko | join: ', ' }}{% else %}{{ a.topics | join: ', ' }}{% endif %}</span></li>{% endfor %}</ul>
 </section>

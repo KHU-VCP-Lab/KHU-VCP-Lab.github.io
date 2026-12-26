@@ -1,19 +1,21 @@
 {%- include vars.html -%}
-<div class="band title"><h1>{{ t.b.nav.research }}</h1></div>
+<div class="band title"><h1>{{ t.b.nav.research }}</h1><p>{{ t.b.research_intro }}</p>
+<nav class="jump" aria-label="{{ t.b.areas }}">{% for a in site.data.research %}<a href="{{ root | append: '/research/' | relative_url }}#{{ a.id }}">{% if lang == 'ko' %}{{ a.title_ko }}{% else %}{{ a.title }}{% endif %}</a>{% endfor %}<a href="{{ root | append: '/research/' | relative_url }}#projects">{{ t.projects }}</a></nav></div>
 {%- for a in site.data.research %}
-<section class="band area" id="{{ a.id }}">
-  <figure><img src="{{ '/images/research/' | append: a.image | relative_url }}" alt="" width="960" height="600"{% unless forloop.first %} loading="lazy"{% endunless %}><figcaption>{% if lang == 'ko' %}{{ a.caption_ko }}{% else %}{{ a.caption }}{% endif %} {{ t.b.illus_one }}</figcaption></figure>
-  <div>
-    <h2>{% if lang == 'ko' %}{{ a.title_ko }}{% else %}{{ a.title }}{% endif %}</h2>
-    <p class="body">{% if lang == 'ko' %}{{ a.body_ko }}{% else %}{{ a.body }}{% endif %}</p>
-    <h3>{{ t.b.key_papers }}</h3>
-    {%- for id in a.papers %}{% assign p = site.data.publist | where: 'id', id | first %}{% include paper.html p=p %}{% endfor %}
-  </div>
-  {%- if a.id == 'enhancement' %}
+{%- if lang == 'ko' %}{% assign title = a.title_ko %}{% assign text = a.text_ko %}{% assign topics = a.topics_ko %}{% assign caption = a.caption_ko %}{% else %}{% assign title = a.title %}{% assign text = a.text %}{% assign topics = a.topics %}{% assign caption = a.caption %}{% endif %}
+<section class="band area rule" id="{{ a.id }}">
+  <h2>{{ title }}</h2>
+  <div class="about"><p>{{ text }}</p><ul>{% for x in topics %}<li>{{ x }}</li>{% endfor %}</ul></div>
+  <figure><video controls muted loop playsinline preload="none" width="1920" height="1080" aria-label="{{ t.b.demo }}: {{ title }}" poster="{{ '/images/research/' | append: a.id | append: '.jpg' | relative_url }}" src="{{ '/videos/research/' | append: a.id | append: '.mp4' | relative_url }}"></video>
+  <figcaption><strong>{{ t.b.demo }}</strong> {{ caption }}</figcaption></figure>
+  <h3>{{ t.b.related }}</h3>
+  <div class="papers">{% for id in a.papers %}{% assign p = site.data.publist | where: 'id', id | first %}{% include paper.html p=p %}{% endfor %}</div>
+  {%- if a.id == 'enhancement-vision' %}
   <figure class="wide"><div class="scroll"><img src="{{ '/images/pubpic/ghmsa_net.png' | relative_url }}" alt="{{ t.b.figure }}" loading="lazy" width="2009" height="374"></div><figcaption>{{ t.b.figure }}</figcaption></figure>
   {%- endif %}
 </section>
 {%- endfor %}
+<div class="band credits"><p class="note">{% include demo_note.html %}</p></div>
 <section class="band rule" id="projects">
   <h2>{{ t.projects_active }}</h2>
   <ul class="projects">{% assign ps = site.data.projects | where: 'status', 'in_progress' %}{% for p in ps %}{% include project.html p=p %}{% endfor %}</ul>
