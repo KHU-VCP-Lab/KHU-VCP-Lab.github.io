@@ -1,0 +1,2 @@
+{%- assign p = include.p -%}
+<div class="paper"><span class="ttl">{% if p.url %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</span><span class="meta">{{ p.authors }}. <em>{{ p.journal | strip }}</em>, {{ p.year }}</span></div>

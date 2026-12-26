@@ -1,0 +1,66 @@
+(function () {
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var all = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
+
+  // Hover or focus a year in the chart to read its counts.
+  function tips() {
+    all('.chart').forEach(function (chart) {
+      var names = all('a', chart)[0].getAttribute('aria-label').replace(/^\d+: /, '').split(', ').map(function (s) { return s.replace(/ \d+$/, ''); });
+      function hide() { var t = $('.tip'); if (t) t.remove(); }
+      function show(e) {
+        var a = e.target.closest('a'); hide(); if (!a) return;
+        var tip = document.createElement('div'), n = a.dataset.n.split(','); tip.className = 'tip';
+        var y = document.createElement('div'); y.textContent = a.dataset.year; tip.appendChild(y);
+        ['a', 'p', 's'].forEach(function (c, i) {
+          var row = document.createElement('div'), k = document.createElement('i'), b = document.createElement('b');
+          k.className = c; b.textContent = n[i]; row.append(k, b, names[i]); tip.appendChild(row);
+        });
+        document.body.appendChild(tip);
+        var r = a.getBoundingClientRect(), w = tip.offsetWidth;
+        tip.style.left = Math.max(8, Math.min(innerWidth - w - 8, r.left + r.width / 2 - w / 2)) + 'px';
+        tip.style.top = Math.max(scrollY + 4, r.top + scrollY - tip.offsetHeight - 8) + 'px';
+      }
+      if (matchMedia('(hover:hover)').matches) { chart.addEventListener('mouseover', show); chart.addEventListener('mouseleave', hide); }
+      chart.addEventListener('focusin', function (e) { if (e.target.matches(':focus-visible')) show(e); });
+      chart.addEventListener('focusout', hide); chart.addEventListener('click', hide);
+    });
+  }
+
+  // Results page: type, year and text filters over the static list.
+  function results() {
+    var box = $('#results'); if (!box) return;
+    var st = { t: '', y: '', q: '' }, types = { papers: 'a', patents: 'p', standards: 's' };
+    var rows = all('.yr li', box).map(function (li) { return { li: li, t: li.dataset.t, y: li.closest('.yr').dataset.y, s: li.textContent.toLowerCase() }; });
+    function draw() {
+      var words = st.q.toLowerCase().split(/\s+/).filter(Boolean), n = 0;
+      rows.forEach(function (r) {
+        var ok = (!st.t || r.t === st.t) && (!st.y || r.y === st.y) && words.every(function (w) { return r.s.indexOf(w) >= 0; });
+        r.li.hidden = !ok; if (ok) n++;
+      });
+      all('.yr', box).forEach(function (s) { s.hidden = !$('li:not([hidden])', s); });
+      $('#count').textContent = n; $('#none').hidden = n > 0; $('#clear').hidden = !(st.t || st.y || st.q);
+      all('[data-type]', box).forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.type === st.t); });
+      $('.chart', box).classList.toggle('on', !!st.y);
+      all('.chart a', box).forEach(function (a) { if (a.dataset.year === st.y) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      $('#year').value = st.y; if ($('#q').value !== st.q) $('#q').value = st.q;
+    }
+    function fromHash() {
+      var h = location.hash.slice(1);
+      if (types[h]) { st.t = types[h]; st.y = ''; } else if (/^y\d{4}$/.test(h)) { st.y = h.slice(1); st.t = ''; }
+      draw();
+    }
+    box.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-type]'), a = e.target.closest('.chart a');
+      if (b) { st.t = b.dataset.type; draw(); }
+      if (a) { e.preventDefault(); st.y = st.y === a.dataset.year ? '' : a.dataset.year; draw(); }
+      if (e.target.id === 'clear') { st = { t: '', y: '', q: '' }; draw(); $('#q').focus(); }
+    });
+    $('#year').addEventListener('change', function () { st.y = this.value; draw(); });
+    $('#q').addEventListener('input', function () { st.q = this.value; draw(); });
+    $('.filters').addEventListener('submit', function (e) { e.preventDefault(); });
+    st.q = new URLSearchParams(location.search).get('q') || '';
+    addEventListener('hashchange', fromHash); fromHash();
+  }
+
+  tips(); results();
+})();

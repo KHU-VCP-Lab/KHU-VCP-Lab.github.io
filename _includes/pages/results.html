@@ -1,0 +1,39 @@
+{%- include vars.html -%}
+{%- assign last = site.time | date: '%Y' | plus: 0 -%}
+<div class="band title"><h1>{{ t.b.nav.results }}</h1><p>{{ t.b.results_lead }}</p></div>
+<section class="band" id="results">
+  {% include chart.html %}
+  <form class="filters" role="search">
+    <div class="types" role="group">
+      <button type="button" data-type="" aria-pressed="true">{{ t.b.all }}</button>
+      <button type="button" data-type="a" aria-pressed="false"><i class="a"></i>{{ t.b.papers }}</button>
+      <button type="button" data-type="p" aria-pressed="false"><i class="p"></i>{{ t.b.patents }}</button>
+      <button type="button" data-type="s" aria-pressed="false"><i class="s"></i>{{ t.b.standards }}</button>
+    </div>
+    <label class="sr" for="year">{{ t.b.year }}</label>
+    <select id="year"><option value="">{{ t.b.all_years }}</option>{% for y in (2008..last) reversed %}<option>{{ y }}</option>{% endfor %}</select>
+    <label class="sr" for="q">{{ t.b.search }}</label>
+    <input id="q" type="search" placeholder="{{ t.b.search }}">
+  </form>
+  <p class="count"><span aria-live="polite"><b id="count">{{ site.data.publist.size | plus: site.data.patents.size | plus: site.data.standardization.size }}</b>{% if lang == 'en' %} {% endif %}{{ t.b.found }}</span> <button type="button" id="clear" hidden>{{ t.b.clear }}</button></p>
+  <p id="none" hidden>{{ t.b.none }}</p>
+  {%- for y in (2008..last) reversed %}
+  {%- assign ys = y | append: '' -%}
+  {%- capture rows -%}
+    {%- assign list = site.data.publist | where: 'year', y -%}
+    {%- for p in list %}
+    <li data-t="a"><span class="tag a">{{ t.b.paper }}</span><div><span class="ttl">{% if p.url %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</span><span class="meta">{{ p.authors }}</span><span class="meta"><em>{{ p.journal | strip }}</em>{% if p.volume %}, vol. {{ p.volume }}{% endif %}{% if p.pages %}, {{ p.pages }}{% endif %} · {{ t.categories[p.category] | default: p.category }}{% if p.pdf %} · <a href="{{ p.pdf }}" target="_blank" rel="noopener">PDF</a>{% endif %}</span>{% if p.description or p.bibtex %}<div class="more">{% if p.description %}<details><summary>{{ t.b.abstract }}</summary><p>{{ p.description }}</p></details>{% endif %}{% if p.bibtex %}<details><summary>BibTeX</summary><pre>{{ p.bibtex | escape }}</pre></details>{% endif %}</div>{% endif %}</div></li>
+    {%- endfor -%}
+    {%- for s in site.data.standardization -%}{%- assign w = s | strip | split: ' ' | last -%}{%- if w == ys -%}
+    <li data-t="s"><span class="tag s">{{ t.b.standard }}</span><div>{{ s | strip | slice: 6, 2000 }}</div></li>
+    {%- endif -%}{%- endfor -%}
+    {%- assign list = site.data.patents | where: 'year', y -%}
+    {%- for p in list %}
+    <li data-t="p"><span class="tag p">{{ t.b.patent }}</span><div>{{ p.title }}<span class="meta">{{ p.number }}, {{ p.date }}</span></div></li>
+    {%- endfor -%}
+  {%- endcapture -%}
+  {%- if rows contains '<li' %}
+  <section class="yr" data-y="{{ y }}"><h2>{{ y }}</h2><ul>{{ rows }}</ul></section>
+  {%- endif -%}
+  {%- endfor %}
+</section>

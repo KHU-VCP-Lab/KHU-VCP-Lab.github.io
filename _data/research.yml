@@ -1,0 +1,45 @@
+# The four research areas. papers: ids from publist.yml, docs: standard contributions.
+- id: signal
+  image: area-1.jpg
+  title: "Signal-processing-based video and image compression"
+  title_ko: "신호처리 기반 영상/이미지 압축"
+  short: "Block partitioning, prediction and transform tools that carry the same picture in fewer bits."
+  short_ko: "블록 분할, 예측, 변환 기술로 같은 화면을 더 적은 비트에 담습니다."
+  body: "A video codec splits each picture into blocks, predicts them, and sends only what the prediction missed. We design coding tools for these steps and fast, low-complexity algorithms that make them practical, working with codecs such as VVC, EVC and the ECM reference software."
+  body_ko: "비디오 코덱은 화면을 블록으로 나누어 예측하고, 예측하지 못한 부분만 전송합니다. 우리는 이 과정에 쓰이는 부호화 도구와 이를 실제로 쓸 수 있게 하는 고속·저복잡도 알고리즘을 연구합니다. VVC, EVC, ECM 등의 코덱을 다룹니다."
+  caption: "A picture split into blocks: small blocks where there is detail, large blocks where it is flat."
+  caption_ko: "블록으로 나눈 화면. 복잡한 곳은 작게, 단순한 곳은 크게 나눕니다."
+  papers: [DJ08, IJ17, IJ16, IJ18]
+- id: ai
+  image: area-2.jpg
+  title: "AI-based video and image compression"
+  title_ko: "인공지능 기반 영상/이미지 압축"
+  short: "Neural networks inside and alongside the codec."
+  short_ko: "코덱 안팎에서 신경망으로 압축 효율을 높입니다."
+  body: "Neural networks can replace or assist parts of a conventional codec. We work on neural in-loop filters and super-resolution-based coding, and on compressing features for machines rather than people. Part of this work is contributed to neural network-based video coding (NNVC) in JVET."
+  body_ko: "신경망은 기존 코덱의 일부를 대신하거나 도울 수 있습니다. 신경망 기반 인루프 필터, 초해상도 기반 부호화, 그리고 사람이 아닌 기계를 위한 특징 압축을 연구합니다. 연구 결과의 일부는 JVET의 신경망 기반 비디오 코딩(NNVC) 활동에 기고합니다."
+  caption: "A picture, its feature maps, and the picture restored from them."
+  caption_ko: "입력 화면, 화면에서 뽑은 특징 지도, 다시 복원한 화면."
+  papers: [IJ21, IJ19, IC18, DJ04]
+- id: enhancement
+  image: area-3.jpg
+  title: "Video and image enhancement, and computer vision"
+  title_ko: "영상/이미지 개선 및 컴퓨터 비전"
+  short: "Restoring compressed pictures, and finding what matters in them."
+  short_ko: "압축으로 손상된 화면을 되살리고, 화면에서 중요한 것을 찾아냅니다."
+  body: "Compression leaves blocking, blur and lost texture. We design deep networks that restore the quality of VVC and AV1 video after decoding, and apply detection networks to medical images such as X-ray and MRI."
+  body_ko: "압축된 영상에는 블록 경계, 흐려짐, 질감 손실이 남습니다. VVC와 AV1 영상의 화질을 복호화 이후에 되살리는 심층 신경망을 설계하고, X선과 MRI 같은 의료 영상에 객체 검출 기술을 적용합니다."
+  caption: "Heavily compressed on the left, the original on the right."
+  caption_ko: "왼쪽은 강하게 압축한 화면, 오른쪽은 원본."
+  papers: [IJ28, IJ27, IJ25, IJ30, IJ24]
+- id: standards
+  image: area-4.jpg
+  title: "International multimedia standards"
+  title_ko: "국제 표준 멀티미디어 기술 연구"
+  short: "Contributing to MPEG and JVET, where video standards are written."
+  short_ko: "비디오 표준이 만들어지는 MPEG과 JVET에 직접 기고합니다."
+  body: "A video plays on every device because its format is an international standard. We bring our research to ISO/IEC MPEG and JVET meetings as contribution documents. Prof. Choi is a lead editor of the MPEG-5 Part 1 Essential Video Coding standard."
+  body_ko: "하나의 영상이 어느 기기에서나 재생되는 것은 형식이 국제 표준으로 정해져 있기 때문입니다. 연구 결과를 기고서로 작성해 ISO/IEC MPEG과 JVET 회의에 제출합니다. 최기호 교수는 MPEG-5 Part 1 Essential Video Coding 표준의 대표 에디터입니다."
+  caption: "One standard stream, played on different devices."
+  caption_ko: "하나의 표준 영상이 여러 기기에서 재생됩니다."
+  papers: [IJ13, IJ14, IJ10, IJ11]

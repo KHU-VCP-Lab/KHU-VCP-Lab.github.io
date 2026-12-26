@@ -1,0 +1,1 @@
+<ul class="plain">{% assign list = site.data.team | where: 'role', 'Alumni' %}{% for m in list %}<li><strong>{{ m.name }}</strong>{% if lang == 'ko' %}{% assign ds = m.details_ko %}{% else %}{% assign ds = m.details %}{% endif %}{% for d in ds %}<span>{{ d }}</span>{% endfor %}</li>{% endfor %}</ul>

@@ -1,28 +1,46 @@
+{%- assign lang = page.lang | default: 'en' -%}{%- assign t = site.data.i18n[lang] -%}
+{%- if lang == 'ko' -%}{%- assign root = '/ko' -%}{%- assign en_url = page.url | remove_first: '/ko' -%}{%- assign ko_url = page.url -%}
+{%- else -%}{%- assign root = '' -%}{%- assign en_url = page.url -%}{%- assign ko_url = page.url | prepend: '/ko' -%}{%- endif -%}
 <!DOCTYPE html>
-{% assign lang = page.lang | default: 'en' %}{% assign t = site.data.i18n[lang] %}{% if lang == 'ko' %}{% assign en_url = page.url | remove_first: '/ko' %}{% assign ko_url = page.url %}{% else %}{% assign en_url = page.url %}{% assign ko_url = page.url | prepend: '/ko' %}{% endif %}
 <html lang="{{ lang }}">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>{% if page.title %}{{ page.title }} — {% endif %}{{ site.title }}</title>
-  <meta name="description" content="{{ t.description }}" />
-  <link rel="alternate" hreflang="en" href="{{ site.url }}{{ en_url }}" />
-  <link rel="alternate" hreflang="ko" href="{{ site.url }}{{ ko_url }}" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" />
-  {% if lang == 'ko' %}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;600;700&display=swap" />{% endif %}
-  <link rel="stylesheet" href="{{ site.baseurl }}/css/main.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.section == 'home' %}{{ t.site_name }} (VCP-Lab){% else %}{{ page.title }} | VCP-Lab{% endif %}</title>
+<meta name="description" content="{{ t.description }}">
+<link rel="alternate" hreflang="en" href="{{ site.url }}{{ en_url }}">
+<link rel="alternate" hreflang="ko" href="{{ site.url }}{{ ko_url }}">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="{{ '/css/site.css' | relative_url }}">
 </head>
 <body>
-
-{% include navbar.html %}
-
-<div class="container-fluid main-wrap">
-  {{ content }}
-</div>
-
-{% include footer.html %}
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<a class="skip" href="#main">{{ t.b.skip }}</a>
+<header class="band top">
+  <a class="logo" href="{{ root | append: '/' | relative_url }}"><img src="{{ '/images/logopic/vcp_logo.png' | relative_url }}" alt="VCP-Lab" width="1171" height="402"></a>
+  <nav aria-label="{{ t.menu }}">
+    {%- assign items = 'research,results,members,news,openings' | split: ',' -%}
+    {%- for p in items %}
+    <a href="{{ root | append: '/' | append: p | append: '/' | relative_url }}"{% if page.section == p %} aria-current="page"{% endif %}>{{ t.b.nav[p] }}</a>
+    {%- endfor %}
+  </nav>
+  {% if lang == 'ko' %}<a class="lang" href="{{ en_url | relative_url }}" lang="en" hreflang="en">English</a>{% else %}<a class="lang" href="{{ ko_url | relative_url }}" lang="ko" hreflang="ko">한국어</a>{% endif %}
+</header>
+<main id="main">
+{{ content }}
+</main>
+<footer class="band">
+  <div>
+    <strong>{{ t.site_name }}</strong>
+    <p>{{ t.footer.university }} {{ t.footer.department }}</p>
+    <p class="credit">© {{ site.time | date: '%Y' }} VCP-Lab. Built with <a href="https://jekyllrb.com">Jekyll</a>, originally adapted from <a href="https://uslc-lab.github.io">USLC-Lab</a> and <a href="https://www.allanlab.org">Allan Lab</a> (MIT License).</p>
+  </div>
+  <address>
+    <a href="mailto:aikiho@khu.ac.kr">aikiho@khu.ac.kr</a>
+    <a href="tel:+82312012566">{% if lang == 'ko' %}031-201-2566{% else %}+82-31-201-2566{% endif %}</a>
+    <span>{{ t.b.address }}</span>
+  </address>
+</footer>
+<script src="{{ '/js/site.js' | relative_url }}"></script>
 </body>
 </html>

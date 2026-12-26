@@ -1,0 +1,33 @@
+{%- comment -%} One square per result, stacked by year. Counts come from the data files, so it updates itself. {%- endcomment -%}
+{%- assign last = site.time | date: '%Y' | plus: 0 -%}
+{%- assign cols = '5,3' | split: ',' -%}
+{%- assign counts = '' -%}{%- assign peak = 0 -%}
+{%- for y in (2008..last) -%}
+  {%- assign ys = y | append: '' -%}
+  {%- assign a = site.data.publist | where: 'year', y | size -%}
+  {%- assign b = site.data.patents | where: 'year', y | size -%}
+  {%- assign c = 0 -%}
+  {%- for s in site.data.standardization -%}{%- assign w = s | strip | split: ' ' | last -%}{%- if w == ys -%}{%- assign c = c | plus: 1 -%}{%- endif -%}{%- endfor -%}
+  {%- assign sum = a | plus: b | plus: c -%}{%- if sum > peak -%}{%- assign peak = sum -%}{%- endif -%}
+  {%- assign counts = counts | append: y | append: ',' | append: c | append: ',' | append: b | append: ',' | append: a | append: ';' -%}
+{%- endfor -%}
+{%- assign yearsets = counts | split: ';' -%}
+<div class="chart" role="group" aria-label="{{ t.b.chart }}">
+{%- for ystr in yearsets -%}
+  {%- assign v = ystr | split: ',' -%}
+  {%- assign c1 = v[1] | plus: 0 -%}{%- assign c2 = v[2] | plus: c1 -%}{%- assign total = v[3] | plus: c2 -%}
+  <a href="{{ root | append: '/results/' | relative_url }}#y{{ v[0] }}" data-year="{{ v[0] }}" data-n="{{ v[3] }},{{ v[2] }},{{ v[1] }}" aria-label="{{ v[0] }}: {{ t.b.papers }} {{ v[3] }}, {{ t.b.patents }} {{ v[2] }}, {{ t.b.standards }} {{ v[1] }}">
+  {%- for cs in cols -%}
+    {%- assign cn = cs | plus: 0 -%}{%- assign rows = peak | plus: cn | minus: 1 | divided_by: cn -%}
+    {%- assign p1 = '' -%}{%- assign p2 = '' -%}{%- assign p3 = '' -%}
+    {%- if total > 0 -%}{%- assign end = total | minus: 1 -%}
+    {%- for i in (0..end) -%}
+      {%- assign x = i | modulo: cn -%}{%- assign r = i | divided_by: cn | plus: 1 -%}{%- assign yy = rows | minus: r -%}
+      {%- capture sq -%}M{{ x }} {{ yy }}h.86v.86h-.86z{%- endcapture -%}
+      {%- if i < c1 -%}{%- assign p1 = p1 | append: sq -%}{%- elsif i < c2 -%}{%- assign p2 = p2 | append: sq -%}{%- else -%}{%- assign p3 = p3 | append: sq -%}{%- endif -%}
+    {%- endfor -%}{%- endif -%}
+    <svg class="c{{ cn }}" viewBox="0 0 {{ cn }} {{ rows }}" aria-hidden="true"><path class="s" d="{{ p1 }}"/><path class="p" d="{{ p2 }}"/><path class="a" d="{{ p3 }}"/></svg>
+  {%- endfor -%}
+  <span aria-hidden="true">{{ v[0] | slice: 2, 2 }}</span></a>
+{%- endfor -%}
+</div>

@@ -1,0 +1,7 @@
+{%- include vars.html -%}{% include subnav.html on='album' %}
+<section class="band album">
+{%- for e in site.data.album %}
+  <article><h2>{% if lang == 'ko' %}{{ e.title_ko | default: e.title }}{% else %}{{ e.title }}{% endif %}</h2><p class="meta">{% if lang == 'ko' %}{{ e.date_ko | default: e.date }}, {{ e.venue_ko | default: e.venue }}{% else %}{{ e.date }}, {{ e.venue }}{% endif %}</p>
+  <div>{% for i in e.images %}<img src="{{ '/images/album/' | append: i | relative_url }}" alt="" loading="lazy">{% endfor %}</div></article>
+{%- endfor %}
+</section>

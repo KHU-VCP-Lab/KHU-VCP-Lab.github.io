@@ -1,0 +1,8 @@
+<ul class="news">
+{%- assign prev = '' -%}
+{%- for item in site.data.news limit: include.limit %}
+  {%- assign yr = item.date | slice: 0, 4 -%}
+  {%- if include.years and yr != prev %}</ul><h2 class="year" id="n{{ yr }}">{{ yr }}</h2><ul class="news">{% assign prev = yr %}{% endif %}
+  <li{% if item.category == 'news1' %} class="key"{% endif %}><time>{{ item.date }}</time><div>{% if lang == 'ko' and item.headline_ko %}{{ item.headline_ko | markdownify }}{% else %}{{ item.headline | markdownify }}{% endif %}</div></li>
+{%- endfor %}
+</ul>

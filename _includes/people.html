@@ -1,0 +1,6 @@
+<div class="people">
+{%- assign list = site.data.team | where: 'role', include.role -%}
+{%- for m in list %}
+  <div>{% if m.photo %}<img src="{{ '/images/member/' | append: m.photo | relative_url }}" alt="" loading="lazy" width="160" height="180">{% endif %}<strong>{{ m.name }}</strong><span>{{ t.roles[m.role] | default: m.role }}</span>{% unless include.brief %}{% if lang == 'ko' %}{% assign info = m.info_ko %}{% else %}{% assign info = m.info | remove: 'Research Interest: ' %}{% endif %}<p>{{ info | remove: '연구 분야: ' | replace: ',AI', ', AI' }}</p>{% endunless %}</div>
+{%- endfor %}
+</div>

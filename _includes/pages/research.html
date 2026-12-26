@@ -1,0 +1,22 @@
+{%- include vars.html -%}
+<div class="band title"><h1>{{ t.b.nav.research }}</h1></div>
+{%- for a in site.data.research %}
+<section class="band area" id="{{ a.id }}">
+  <figure><img src="{{ '/images/research/' | append: a.image | relative_url }}" alt="" width="960" height="600"{% unless forloop.first %} loading="lazy"{% endunless %}><figcaption>{% if lang == 'ko' %}{{ a.caption_ko }}{% else %}{{ a.caption }}{% endif %} {{ t.b.illus_one }}</figcaption></figure>
+  <div>
+    <h2>{% if lang == 'ko' %}{{ a.title_ko }}{% else %}{{ a.title }}{% endif %}</h2>
+    <p class="body">{% if lang == 'ko' %}{{ a.body_ko }}{% else %}{{ a.body }}{% endif %}</p>
+    <h3>{{ t.b.key_papers }}</h3>
+    {%- for id in a.papers %}{% assign p = site.data.publist | where: 'id', id | first %}{% include paper.html p=p %}{% endfor %}
+  </div>
+  {%- if a.id == 'enhancement' %}
+  <figure class="wide"><div class="scroll"><img src="{{ '/images/pubpic/ghmsa_net.png' | relative_url }}" alt="{{ t.b.figure }}" loading="lazy" width="2009" height="374"></div><figcaption>{{ t.b.figure }}</figcaption></figure>
+  {%- endif %}
+</section>
+{%- endfor %}
+<section class="band rule" id="projects">
+  <h2>{{ t.projects_active }}</h2>
+  <ul class="projects">{% assign ps = site.data.projects | where: 'status', 'in_progress' %}{% for p in ps %}{% include project.html p=p %}{% endfor %}</ul>
+  <h2>{{ t.projects_done }}</h2>
+  <ul class="projects">{% assign ps = site.data.projects | where: 'status', 'completed' %}{% for p in ps %}{% include project.html p=p %}{% endfor %}</ul>
+</section>
