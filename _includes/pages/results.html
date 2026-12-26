@@ -26,8 +26,15 @@
       <button type="button" data-kind="international" aria-pressed="false">{{ t.b.patent_int }} <span>{{ site.data.patents | where: 'region', 'international' | size }}</span></button>
       <button type="button" data-kind="domestic" aria-pressed="false">{{ t.b.patent_dom }} <span>{{ site.data.patents | where: 'region', 'domestic' | size }}</span></button>
     </div>
+    <div class="kinds" data-for="p" data-under="international" role="group" aria-label="{{ t.b.country }}" hidden>
+      {%- assign abroad = site.data.patents | where: 'region', 'international' %}
+      <button type="button" data-country="" aria-pressed="true">{{ t.b.all_countries }}</button>
+      {%- for c in t.b.countries %}{% assign n = 0 %}{% for p in abroad %}{% assign code = p.number | slice: 0, 2 %}{% if code == c[0] %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}{% if n > 0 %}
+      <button type="button" data-country="{{ c[0] }}" aria-pressed="false">{{ c[1] }} <span>{{ n }}</span></button>
+      {%- endif %}{% endfor %}
+    </div>
   </form>
-  <p class="count"><span aria-live="polite"><b id="count">{{ site.data.publist.size | plus: site.data.patents.size | plus: site.data.standardization.size }}</b>{% if lang == 'en' %} {% endif %}{{ t.b.found }}</span> <button type="button" id="clear" hidden>{{ t.b.clear }}</button></p>
+  <p class="count"><span aria-live="polite"><b id="count">{{ site.data.publist.size | plus: site.data.patents.size | plus: site.data.standardization.size }}</b>{% if lang == 'en' %}&nbsp;{% endif %}{{ t.b.found }}</span> <button type="button" id="clear" hidden>{{ t.b.clear }}</button></p>
   <p id="none" hidden>{{ t.b.none }}</p>
   {%- for y in (2008..last) reversed %}
   {%- assign ys = y | append: '' -%}
@@ -41,7 +48,7 @@
     {%- endif -%}{%- endfor -%}
     {%- assign list = site.data.patents | where: 'year', y -%}
     {%- for p in list %}
-    <li data-t="p" data-k="{{ p.region }}"><span class="tag p">{{ t.b.patent }}</span><div>{{ p.title }}<span class="meta">{{ p.number }}, {{ p.date }}</span></div></li>
+    <li data-t="p" data-k="{{ p.region }}" data-c="{{ p.number | slice: 0, 2 }}"><span class="tag p">{{ t.b.patent }}</span><div>{{ p.title }}<span class="meta">{{ p.number }}, {{ p.date }}</span></div></li>
     {%- endfor -%}
   {%- endcapture -%}
   {%- if rows contains '<li' %}

@@ -29,34 +29,36 @@
   // Results page: type, kind, year and text filters over the static list.
   function results() {
     var box = $('#results'); if (!box) return;
-    var st = { t: '', k: '', y: '', q: '' }, types = { papers: 'a', patents: 'p', standards: 's' };
-    var rows = all('.yr li', box).map(function (li) { return { li: li, t: li.dataset.t, k: li.dataset.k, y: li.closest('.yr').dataset.y, s: li.textContent.toLowerCase() }; });
+    var st = { t: '', k: '', c: '', y: '', q: '' }, types = { papers: 'a', patents: 'p', standards: 's' };
+    var rows = all('.yr li', box).map(function (li) { return { li: li, t: li.dataset.t, k: li.dataset.k, c: li.dataset.c, y: li.closest('.yr').dataset.y, s: li.textContent.toLowerCase() }; });
     function draw() {
       var words = st.q.toLowerCase().split(/\s+/).filter(Boolean), n = 0;
       rows.forEach(function (r) {
-        var ok = (!st.t || r.t === st.t) && (!st.k || r.k === st.k) && (!st.y || r.y === st.y) && words.every(function (w) { return r.s.indexOf(w) >= 0; });
+        var ok = (!st.t || r.t === st.t) && (!st.k || r.k === st.k) && (!st.c || r.c === st.c) && (!st.y || r.y === st.y) && words.every(function (w) { return r.s.indexOf(w) >= 0; });
         r.li.hidden = !ok; if (ok) n++;
       });
       all('.yr', box).forEach(function (s) { s.hidden = !$('li:not([hidden])', s); });
       $('#count').textContent = n; $('#none').hidden = n > 0; $('#clear').hidden = !(st.t || st.y || st.q);
       all('[data-type]', box).forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.type === st.t); });
-      all('.kinds', box).forEach(function (g) { g.hidden = g.dataset.for !== st.t; });
+      all('.kinds', box).forEach(function (g) { g.hidden = g.dataset.for !== st.t || (!!g.dataset.under && g.dataset.under !== st.k); });
       all('[data-kind]', box).forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.kind === st.k); });
+      all('[data-country]', box).forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.country === st.c); });
       $('.chart', box).classList.toggle('on', !!st.y);
       all('.chart a', box).forEach(function (a) { if (a.dataset.year === st.y) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
       $('#year').value = st.y; if ($('#q').value !== st.q) $('#q').value = st.q;
     }
     function fromHash() {
       var h = location.hash.slice(1);
-      if (types[h]) { st.t = types[h]; st.k = ''; st.y = ''; } else if (/^y\d{4}$/.test(h)) { st.y = h.slice(1); st.t = st.k = ''; }
+      if (types[h]) { st.t = types[h]; st.k = st.c = ''; st.y = ''; } else if (/^y\d{4}$/.test(h)) { st.y = h.slice(1); st.t = st.k = st.c = ''; }
       draw();
     }
     box.addEventListener('click', function (e) {
-      var b = e.target.closest('[data-type]'), a = e.target.closest('.chart a'), k = e.target.closest('[data-kind]');
-      if (b) { st.t = b.dataset.type; st.k = ''; draw(); }
-      if (k) { st.k = k.dataset.kind; draw(); }
+      var b = e.target.closest('[data-type]'), a = e.target.closest('.chart a'), k = e.target.closest('[data-kind]'), c = e.target.closest('[data-country]');
+      if (b) { st.t = b.dataset.type; st.k = st.c = ''; draw(); }
+      if (k) { st.k = k.dataset.kind; st.c = ''; draw(); }
+      if (c) { st.c = c.dataset.country; draw(); }
       if (a) { e.preventDefault(); st.y = st.y === a.dataset.year ? '' : a.dataset.year; draw(); }
-      if (e.target.id === 'clear') { st = { t: '', k: '', y: '', q: '' }; draw(); $('#q').focus(); }
+      if (e.target.id === 'clear') { st = { t: '', k: '', c: '', y: '', q: '' }; draw(); $('#q').focus(); }
     });
     $('#year').addEventListener('change', function () { st.y = this.value; draw(); });
     $('#q').addEventListener('input', function () { st.q = this.value; draw(); });

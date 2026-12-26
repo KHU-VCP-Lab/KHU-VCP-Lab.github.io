@@ -48,6 +48,9 @@ en:
     paper: "Paper"
     patent_int: "International patents"
     patent_dom: "Korean patents"
+    country: Country
+    all_countries: All countries
+    countries: {US: United States, CN: China, AU: Australia, EP: Europe, JP: Japan, ES: Spain, CA: Canada, RU: Russia}
     patent: "Patent"
     standard: "Standard"
     chart: "Results by year"
@@ -164,6 +167,9 @@ ko:
     paper: "논문"
     patent_int: "국외 특허"
     patent_dom: "국내 특허"
+    country: 나라
+    all_countries: 모든 나라
+    countries: {US: 미국, CN: 중국, AU: 호주, EP: 유럽, JP: 일본, ES: 스페인, CA: 캐나다, RU: 러시아}
     patent: "특허"
     standard: "표준"
     chart: "연도별 실적"
