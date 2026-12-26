@@ -1,7 +1,13 @@
 {%- include vars.html -%}{% include subnav.html on='album' %}
 <section class="band album">
 {%- for e in site.data.album %}
-  <article><h2>{% if lang == 'ko' %}{{ e.title_ko | default: e.title }}{% else %}{{ e.title }}{% endif %}</h2><p class="meta">{% if lang == 'ko' %}{{ e.date_ko | default: e.date }}, {{ e.venue_ko | default: e.venue }}{% else %}{{ e.date }}, {{ e.venue }}{% endif %}</p>
-  <div>{% for i in e.images %}<img src="{{ '/images/album/' | append: i | relative_url }}" alt="" loading="lazy">{% endfor %}</div></article>
+  {%- assign title = e.title %}{% assign date = e.date %}{% assign venue = e.venue %}{% assign text = e.description %}
+  {%- if lang == 'ko' %}{% assign title = e.title_ko | default: title %}{% assign date = e.date_ko | default: date %}{% assign venue = e.venue_ko | default: venue %}{% assign text = e.description_ko | default: text %}{% endif %}
+  <article><div><h2>{{ title }}</h2><p class="meta">{{ date }}<br>{{ venue }}</p>{% if text %}<p class="meta">{{ text }}</p>{% endif %}</div>
+  <div class="shots">{% for i in e.images %}<a href="{{ '/images/album/' | append: i | relative_url }}" data-photo="{{ title | escape }}, {{ date }}"><img src="{{ '/images/album/' | append: i | relative_url }}" alt="{{ title | escape }} ({{ forloop.index }})" loading="lazy"></a>{% endfor %}</div></article>
 {%- endfor %}
 </section>
+<dialog class="viewer" aria-label="{{ t.b.album }}">
+  <img alt=""><p></p>
+  <div><button type="button" data-prev>{{ t.b.prev }}</button><button type="button" data-next>{{ t.b.next }}</button><button type="button" data-close>{{ t.b.close }}</button></div>
+</dialog>

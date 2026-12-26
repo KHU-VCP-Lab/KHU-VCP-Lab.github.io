@@ -105,5 +105,16 @@
     addEventListener('hashchange', fromHash); fromHash();
   }
 
-  tips(); results(); demos(); tabs(); videos();
+  function photos() {
+    var box = $('dialog.viewer'); if (!box || !box.showModal) return;
+    var shots = all('[data-photo]'), img = $('img', box), cap = $('p', box), at = 0;
+    function show(i) { at = (i + shots.length) % shots.length; img.src = shots[at].href; img.alt = cap.textContent = shots[at].dataset.photo; }
+    shots.forEach(function (s, i) { s.addEventListener('click', function (e) { e.preventDefault(); show(i); box.showModal(); }); });
+    $('[data-prev]', box).addEventListener('click', function () { show(at - 1); });
+    $('[data-next]', box).addEventListener('click', function () { show(at + 1); });
+    $('[data-close]', box).addEventListener('click', function () { box.close(); });
+    box.addEventListener('click', function (e) { if (e.target === box) box.close(); });
+    box.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') show(at - 1); if (e.key === 'ArrowRight') show(at + 1); });
+  }
+  tips(); results(); demos(); tabs(); videos(); photos();
 })();
