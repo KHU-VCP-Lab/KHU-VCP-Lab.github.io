@@ -106,7 +106,7 @@ en:
 ko:
   site_name: "비디오 코딩 및 처리 연구실"
   description: "경희대학교 비디오 코딩 및 처리 연구실(VCP-Lab)"
-  nav: {home: 홈, professor: 교수 소개, members: 구성원, projects: 연구과제, publications: 논문, patents: 특허, standardization: 표준화, media: 미디어, album: 앨범, openings: 학생 모집}
+  nav: {home: 홈, professor: 교수 소개, members: 구성원, projects: 연구과제, publications: 논문, patents: 특허, standardization: 표준화, media: 미디어, album: 앨범, openings: 학생모집}
   menu: "메뉴"
   news: "소식"
   all_news: "전체 소식 보기 →"
@@ -159,7 +159,7 @@ ko:
     contact: "문의"
   # Draft B
   b:
-    nav: {research: 연구분야, members: 구성원, projects: 연구 과제, results: 연구실적, news: 소식, openings: 학생 모집}
+    nav: {research: 연구분야, members: 구성원, projects: 연구과제, results: 연구실적, news: 소식, openings: 학생모집}
     lead: "국제 표준과 연계된 비디오, 영상, 미디어 기술을 연구합니다."
     search: "논문, 특허, 표준 기고서 검색"
     search_btn: "검색"
@@ -189,13 +189,13 @@ ko:
     how: "지원 방법"
     how_text: "최기호 교수에게 이메일을 보내 주세요."
     more_join: "모집 안내 보기"
-    areas: "연구 분야"
+    areas: "연구분야"
     research_intro: "VCP-Lab은 영상과 이미지를 더 작게, 더 선명하게 전달하는 기술을 연구합니다. 신호처리와 인공지능을 바탕으로 새로운 압축·개선 기술을 만들고, 이를 국제 표준으로 연결합니다."
     demo: "설명용 데모"
     demo_note: "데모는 연구 분야를 설명하려고 만든 것으로, 연구실의 논문이나 과제 결과가 아닙니다."
     demo_source: "데모 영상 출처: Netflix Open Content. 자르기, 크기 조정, 색 보정과 설명 표시를 더했습니다. 라이선스:"
     related: "관련 논문"
-    more_research: "연구 분야 자세히 보기"
+    more_research: "연구분야 자세히 보기"
     key_papers: "주요 논문"
     all_results: "전체 실적 보기"
     all_news: "전체 소식 보기"
