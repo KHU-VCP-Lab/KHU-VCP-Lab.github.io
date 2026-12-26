@@ -14,6 +14,18 @@
     <select id="year"><option value="">{{ t.b.all_years }}</option>{% for y in (2008..last) reversed %}<option>{{ y }}</option>{% endfor %}</select>
     <label class="sr" for="q">{{ t.b.search }}</label>
     <input id="q" type="search" placeholder="{{ t.b.search }}">
+    <div class="kinds" data-for="a" role="group" aria-label="{{ t.b.papers }}" hidden>
+      {%- assign cats = 'International Journal|International Conference|Domestic Journal|Domestic Conference' | split: '|' -%}
+      <button type="button" data-kind="" aria-pressed="true">{{ t.b.all }}</button>
+      {%- for c in cats %}{% assign n = site.data.publist | where: 'category', c | size %}
+      <button type="button" data-kind="{{ c | slugify }}" aria-pressed="false">{{ t.categories[c] | default: c }} <span>{{ n }}</span></button>
+      {%- endfor %}
+    </div>
+    <div class="kinds" data-for="p" role="group" aria-label="{{ t.b.patents }}" hidden>
+      <button type="button" data-kind="" aria-pressed="true">{{ t.b.all }}</button>
+      <button type="button" data-kind="international" aria-pressed="false">{{ t.b.patent_int }} <span>{{ site.data.patents | where: 'region', 'international' | size }}</span></button>
+      <button type="button" data-kind="domestic" aria-pressed="false">{{ t.b.patent_dom }} <span>{{ site.data.patents | where: 'region', 'domestic' | size }}</span></button>
+    </div>
   </form>
   <p class="count"><span aria-live="polite"><b id="count">{{ site.data.publist.size | plus: site.data.patents.size | plus: site.data.standardization.size }}</b>{% if lang == 'en' %} {% endif %}{{ t.b.found }}</span> <button type="button" id="clear" hidden>{{ t.b.clear }}</button></p>
   <p id="none" hidden>{{ t.b.none }}</p>
@@ -22,14 +34,14 @@
   {%- capture rows -%}
     {%- assign list = site.data.publist | where: 'year', y -%}
     {%- for p in list %}
-    <li data-t="a"><span class="tag a">{{ t.b.paper }}</span><div><span class="ttl">{% if p.url %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</span><span class="meta">{{ p.authors }}</span><span class="meta"><em>{{ p.journal | strip }}</em>{% if p.volume %}, vol. {{ p.volume }}{% endif %}{% if p.pages %}, {{ p.pages }}{% endif %} · {{ t.categories[p.category] | default: p.category }}{% if p.pdf %} · <a href="{{ p.pdf }}" target="_blank" rel="noopener">PDF</a>{% endif %}</span>{% if p.description or p.bibtex %}<div class="more">{% if p.description %}<details><summary>{{ t.b.abstract }}</summary><p>{{ p.description }}</p></details>{% endif %}{% if p.bibtex %}<details><summary>BibTeX</summary><pre>{{ p.bibtex | escape }}</pre></details>{% endif %}</div>{% endif %}</div></li>
+    <li data-t="a" data-k="{{ p.category | slugify }}"><span class="tag a">{{ t.b.paper }}</span><div><span class="ttl">{% if p.url %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</span><span class="meta">{{ p.authors }}</span><span class="meta"><em>{{ p.journal | strip }}</em>{% if p.volume %}, vol. {{ p.volume }}{% endif %}{% if p.pages %}, {{ p.pages }}{% endif %} · {{ t.categories[p.category] | default: p.category }}{% if p.pdf %} · <a href="{{ p.pdf }}" target="_blank" rel="noopener">PDF</a>{% endif %}</span>{% if p.description or p.bibtex %}<div class="more">{% if p.description %}<details><summary>{{ t.b.abstract }}</summary><p>{{ p.description }}</p></details>{% endif %}{% if p.bibtex %}<details><summary>BibTeX</summary><pre>{{ p.bibtex | escape }}</pre></details>{% endif %}</div>{% endif %}</div></li>
     {%- endfor -%}
     {%- for s in site.data.standardization -%}{%- assign w = s | strip | split: ' ' | last -%}{%- if w == ys -%}
     <li data-t="s"><span class="tag s">{{ t.b.standard }}</span><div>{{ s | strip | slice: 6, 2000 }}</div></li>
     {%- endif -%}{%- endfor -%}
     {%- assign list = site.data.patents | where: 'year', y -%}
     {%- for p in list %}
-    <li data-t="p"><span class="tag p">{{ t.b.patent }}</span><div>{{ p.title }}<span class="meta">{{ p.number }}, {{ p.date }}</span></div></li>
+    <li data-t="p" data-k="{{ p.region }}"><span class="tag p">{{ t.b.patent }}</span><div>{{ p.title }}<span class="meta">{{ p.number }}, {{ p.date }}</span></div></li>
     {%- endfor -%}
   {%- endcapture -%}
   {%- if rows contains '<li' %}
